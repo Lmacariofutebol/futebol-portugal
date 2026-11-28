@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:07:45.732Z",
+  "updatedAt": "2026-11-28T23:25:23.350Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -39,6 +39,18 @@
         },
         {
           "pos": 3,
+          "team": "Santa Clara Açores Sad",
+          "points": 24,
+          "played": 12,
+          "wins": 7,
+          "draws": 3,
+          "losses": 2,
+          "gf": 18,
+          "ga": 8,
+          "gd": 10
+        },
+        {
+          "pos": 3,
           "team": "Sporting Cp, Sad",
           "points": 24,
           "played": 11,
@@ -50,40 +62,28 @@
           "gd": 13
         },
         {
-          "pos": 4,
-          "team": "Santa Clara Açores Sad",
-          "points": 21,
-          "played": 11,
-          "wins": 6,
-          "draws": 3,
-          "losses": 2,
-          "gf": 16,
-          "ga": 8,
-          "gd": 8
-        },
-        {
-          "pos": 5,
-          "team": "Académico Viseu Fc, Futebol Sad",
-          "points": 20,
-          "played": 11,
-          "wins": 6,
-          "draws": 2,
-          "losses": 3,
-          "gf": 15,
-          "ga": 13,
-          "gd": 2
-        },
-        {
           "pos": 5,
           "team": "Fc Arouca, Sduq",
-          "points": 20,
-          "played": 11,
+          "points": 21,
+          "played": 12,
           "wins": 6,
-          "draws": 2,
+          "draws": 3,
           "losses": 3,
           "gf": 13,
           "ga": 8,
           "gd": 5
+        },
+        {
+          "pos": 6,
+          "team": "Académico Viseu Fc, Futebol Sad",
+          "points": 20,
+          "played": 12,
+          "wins": 6,
+          "draws": 2,
+          "losses": 4,
+          "gf": 16,
+          "ga": 15,
+          "gd": 1
         },
         {
           "pos": 7,
@@ -111,18 +111,30 @@
         },
         {
           "pos": 9,
-          "team": "Moreirense Fc, Sad",
-          "points": 14,
-          "played": 11,
+          "team": "Alverca Sad",
+          "points": 15,
+          "played": 12,
           "wins": 4,
-          "draws": 2,
+          "draws": 3,
           "losses": 5,
-          "gf": 13,
-          "ga": 18,
-          "gd": -5
+          "gf": 16,
+          "ga": 16,
+          "gd": 0
         },
         {
           "pos": 10,
+          "team": "Moreirense Fc, Sad",
+          "points": 14,
+          "played": 12,
+          "wins": 4,
+          "draws": 2,
+          "losses": 6,
+          "gf": 13,
+          "ga": 20,
+          "gd": -7
+        },
+        {
+          "pos": 11,
           "team": "Cd Nacional, Sad",
           "points": 13,
           "played": 12,
@@ -134,7 +146,7 @@
           "gd": -7
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "Fc Famalicão Sad",
           "points": 13,
           "played": 11,
@@ -144,18 +156,6 @@
           "gf": 15,
           "ga": 14,
           "gd": 1
-        },
-        {
-          "pos": 12,
-          "team": "Alverca Sad",
-          "points": 12,
-          "played": 11,
-          "wins": 3,
-          "draws": 3,
-          "losses": 5,
-          "gf": 14,
-          "ga": 15,
-          "gd": -1
         },
         {
           "pos": 13,
@@ -206,12 +206,12 @@
           "gd": -13
         },
         {
-          "pos": 17,
+          "pos": 15,
           "team": "Rio Ave F.C. - Sad",
-          "points": 7,
-          "played": 11,
+          "points": 8,
+          "played": 12,
           "wins": 2,
-          "draws": 1,
+          "draws": 2,
           "losses": 8,
           "gf": 9,
           "ga": 24,
@@ -241,6 +241,30 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Lusitânia Lourosa Fc",
+          "points": 25,
+          "played": 12,
+          "wins": 7,
+          "draws": 4,
+          "losses": 1,
+          "gf": 19,
+          "ga": 11,
+          "gd": 8
+        },
+        {
+          "pos": 1,
+          "team": "Sporting Cp, Sad",
+          "points": 25,
+          "played": 11,
+          "wins": 8,
+          "draws": 1,
+          "losses": 2,
+          "gf": 18,
+          "ga": 9,
+          "gd": 9
+        },
+        {
+          "pos": 3,
           "team": "F.C. Penafiel - Sad",
           "points": 22,
           "played": 11,
@@ -252,28 +276,16 @@
           "gd": 11
         },
         {
-          "pos": 1,
-          "team": "Lusitânia Lourosa Fc",
-          "points": 22,
-          "played": 11,
+          "pos": 4,
+          "team": "Cd Tondela, Sad",
+          "points": 20,
+          "played": 12,
           "wins": 6,
-          "draws": 4,
-          "losses": 1,
-          "gf": 17,
-          "ga": 10,
-          "gd": 7
-        },
-        {
-          "pos": 1,
-          "team": "Sporting Cp, Sad",
-          "points": 22,
-          "played": 10,
-          "wins": 7,
-          "draws": 1,
-          "losses": 2,
+          "draws": 2,
+          "losses": 4,
           "gf": 16,
-          "ga": 8,
-          "gd": 8
+          "ga": 12,
+          "gd": 4
         },
         {
           "pos": 4,
@@ -288,18 +300,6 @@
           "gd": 6
         },
         {
-          "pos": 5,
-          "team": "Cd Tondela, Sad",
-          "points": 19,
-          "played": 11,
-          "wins": 6,
-          "draws": 1,
-          "losses": 4,
-          "gf": 15,
-          "ga": 11,
-          "gd": 4
-        },
-        {
           "pos": 6,
           "team": "Portimonense Futebol Sad",
           "points": 18,
@@ -312,7 +312,19 @@
           "gd": -2
         },
         {
-          "pos": 7,
+          "pos": 6,
+          "team": "Sc Farense Sad",
+          "points": 18,
+          "played": 12,
+          "wins": 5,
+          "draws": 3,
+          "losses": 4,
+          "gf": 18,
+          "ga": 16,
+          "gd": 2
+        },
+        {
+          "pos": 8,
           "team": "Académica Coimbra/Oaf Sduq",
           "points": 17,
           "played": 11,
@@ -324,76 +336,64 @@
           "gd": 3
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Ud Leiria, Sad",
           "points": 17,
-          "played": 10,
+          "played": 11,
           "wins": 5,
           "draws": 2,
-          "losses": 3,
+          "losses": 4,
           "gf": 16,
-          "ga": 13,
-          "gd": 3
-        },
-        {
-          "pos": 9,
-          "team": "Fc Vizela, Sad",
-          "points": 16,
-          "played": 11,
-          "wins": 4,
-          "draws": 4,
-          "losses": 3,
-          "gf": 14,
-          "ga": 13,
-          "gd": 1
+          "ga": 14,
+          "gd": 2
         },
         {
           "pos": 10,
-          "team": "Sc Farense Sad",
-          "points": 15,
-          "played": 11,
+          "team": "Fc Vizela, Sad",
+          "points": 16,
+          "played": 12,
           "wins": 4,
-          "draws": 3,
+          "draws": 4,
           "losses": 4,
-          "gf": 17,
-          "ga": 16,
-          "gd": 1
+          "gf": 15,
+          "ga": 15,
+          "gd": 0
         },
         {
           "pos": 11,
           "team": "Leixões S.C. - Sad",
-          "points": 14,
-          "played": 11,
+          "points": 15,
+          "played": 12,
           "wins": 4,
-          "draws": 2,
+          "draws": 3,
           "losses": 5,
-          "gf": 15,
-          "ga": 17,
+          "gf": 18,
+          "ga": 20,
           "gd": -2
         },
         {
           "pos": 12,
           "team": "Avs - Futebol Sad",
-          "points": 13,
-          "played": 10,
+          "points": 14,
+          "played": 11,
           "wins": 3,
-          "draws": 4,
+          "draws": 5,
           "losses": 3,
-          "gf": 13,
-          "ga": 12,
+          "gf": 16,
+          "ga": 15,
           "gd": 1
         },
         {
           "pos": 13,
           "team": "Amarante F.C.",
           "points": 10,
-          "played": 11,
+          "played": 12,
           "wins": 2,
           "draws": 4,
-          "losses": 5,
-          "gf": 10,
-          "ga": 14,
-          "gd": -4
+          "losses": 6,
+          "gf": 11,
+          "ga": 16,
+          "gd": -5
         },
         {
           "pos": 13,
@@ -420,7 +420,19 @@
           "gd": -3
         },
         {
-          "pos": 16,
+          "pos": 15,
+          "team": "Gd Chaves, Sad",
+          "points": 9,
+          "played": 12,
+          "wins": 2,
+          "draws": 3,
+          "losses": 7,
+          "gf": 12,
+          "ga": 24,
+          "gd": -12
+        },
+        {
+          "pos": 17,
           "team": "F.C. Porto - Sad",
           "points": 8,
           "played": 10,
@@ -430,18 +442,6 @@
           "gf": 8,
           "ga": 18,
           "gd": -10
-        },
-        {
-          "pos": 16,
-          "team": "Gd Chaves, Sad",
-          "points": 8,
-          "played": 11,
-          "wins": 2,
-          "draws": 2,
-          "losses": 7,
-          "gf": 11,
-          "ga": 23,
-          "gd": -12
         },
         {
           "pos": 18,
@@ -479,6 +479,18 @@
         },
         {
           "pos": 2,
+          "team": "Ad Marco 09 Sad",
+          "points": 15,
+          "played": 10,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "gf": 10,
+          "ga": 9,
+          "gd": 1
+        },
+        {
+          "pos": 3,
           "team": "Leça Fc Sad",
           "points": 14,
           "played": 9,
@@ -488,18 +500,6 @@
           "gf": 11,
           "ga": 9,
           "gd": 2
-        },
-        {
-          "pos": 3,
-          "team": "Ad Marco 09 Sad",
-          "points": 14,
-          "played": 9,
-          "wins": 4,
-          "draws": 2,
-          "losses": 3,
-          "gf": 9,
-          "ga": 8,
-          "gd": 1
         },
         {
           "pos": 4,
@@ -529,16 +529,28 @@
           "pos": 6,
           "team": "Varzim Sc Sduq",
           "points": 12,
-          "played": 9,
+          "played": 10,
           "wins": 4,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "gf": 13,
-          "ga": 13,
-          "gd": 0
+          "ga": 14,
+          "gd": -1
         },
         {
           "pos": 7,
+          "team": "Fc Paços Ferreira Sduq",
+          "points": 12,
+          "played": 10,
+          "wins": 3,
+          "draws": 3,
+          "losses": 4,
+          "gf": 13,
+          "ga": 17,
+          "gd": -4
+        },
+        {
+          "pos": 8,
           "team": "Sc Vianense Sad",
           "points": 11,
           "played": 9,
@@ -548,18 +560,6 @@
           "gf": 12,
           "ga": 13,
           "gd": -1
-        },
-        {
-          "pos": 8,
-          "team": "Fc Paços Ferreira Sduq",
-          "points": 11,
-          "played": 9,
-          "wins": 3,
-          "draws": 2,
-          "losses": 4,
-          "gf": 12,
-          "ga": 16,
-          "gd": -4
         },
         {
           "pos": 9,
@@ -576,14 +576,14 @@
         {
           "pos": 10,
           "team": "Cd Trofense Sad",
-          "points": 5,
-          "played": 9,
-          "wins": 1,
+          "points": 8,
+          "played": 10,
+          "wins": 2,
           "draws": 2,
           "losses": 6,
-          "gf": 7,
+          "gf": 8,
           "ga": 19,
-          "gd": -12
+          "gd": -11
         }
       ]
     },
@@ -729,36 +729,36 @@
           "pos": 1,
           "team": "Ad Os Limianos",
           "points": 18,
-          "played": 8,
+          "played": 9,
           "wins": 5,
           "draws": 3,
+          "losses": 1,
+          "gf": 19,
+          "ga": 13,
+          "gd": 6
+        },
+        {
+          "pos": 2,
+          "team": "Sc Braga \"B\" Sad",
+          "points": 17,
+          "played": 9,
+          "wins": 4,
+          "draws": 5,
           "losses": 0,
           "gf": 18,
           "ga": 11,
           "gd": 7
         },
         {
-          "pos": 2,
-          "team": "Sc Braga \"B\" Sad",
-          "points": 16,
-          "played": 8,
-          "wins": 4,
-          "draws": 4,
-          "losses": 0,
-          "gf": 15,
-          "ga": 8,
-          "gd": 7
-        },
-        {
           "pos": 3,
           "team": "Gd Bragança",
-          "points": 16,
-          "played": 8,
+          "points": 17,
+          "played": 9,
           "wins": 5,
-          "draws": 1,
+          "draws": 2,
           "losses": 2,
-          "gf": 10,
-          "ga": 6,
+          "gf": 11,
+          "ga": 7,
           "gd": 4
         },
         {
@@ -775,30 +775,42 @@
         },
         {
           "pos": 5,
-          "team": "Gd Chaves \"B\" Sad",
-          "points": 12,
-          "played": 8,
+          "team": "Fc Maia Lidador",
+          "points": 14,
+          "played": 9,
           "wins": 4,
-          "draws": 0,
-          "losses": 4,
-          "gf": 9,
-          "ga": 7,
+          "draws": 2,
+          "losses": 3,
+          "gf": 12,
+          "ga": 10,
           "gd": 2
         },
         {
           "pos": 6,
           "team": "Cdc Montalegre",
-          "points": 12,
-          "played": 8,
+          "points": 13,
+          "played": 9,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 2,
-          "gf": 10,
-          "ga": 6,
+          "gf": 11,
+          "ga": 7,
           "gd": 4
         },
         {
           "pos": 7,
+          "team": "Gd Chaves \"B\" Sad",
+          "points": 13,
+          "played": 9,
+          "wins": 4,
+          "draws": 1,
+          "losses": 4,
+          "gf": 10,
+          "ga": 8,
+          "gd": 2
+        },
+        {
+          "pos": 8,
           "team": "Cd Celoricense",
           "points": 12,
           "played": 8,
@@ -810,31 +822,31 @@
           "gd": 2
         },
         {
-          "pos": 8,
-          "team": "Fc Maia Lidador",
-          "points": 11,
-          "played": 8,
-          "wins": 3,
-          "draws": 2,
-          "losses": 3,
-          "gf": 10,
-          "ga": 9,
-          "gd": 1
-        },
-        {
           "pos": 9,
           "team": "Rebordosa Ac",
-          "points": 10,
-          "played": 8,
+          "points": 11,
+          "played": 9,
           "wins": 2,
-          "draws": 4,
+          "draws": 5,
           "losses": 2,
-          "gf": 11,
-          "ga": 4,
+          "gf": 14,
+          "ga": 7,
           "gd": 7
         },
         {
           "pos": 10,
+          "team": "Atl. C. Vila Meã",
+          "points": 10,
+          "played": 9,
+          "wins": 2,
+          "draws": 4,
+          "losses": 3,
+          "gf": 11,
+          "ga": 10,
+          "gd": 1
+        },
+        {
+          "pos": 11,
           "team": "Ad Ponte Barca",
           "points": 10,
           "played": 8,
@@ -844,18 +856,6 @@
           "gf": 8,
           "ga": 12,
           "gd": -4
-        },
-        {
-          "pos": 11,
-          "team": "Atl. C. Vila Meã",
-          "points": 9,
-          "played": 8,
-          "wins": 2,
-          "draws": 3,
-          "losses": 3,
-          "gf": 10,
-          "ga": 9,
-          "gd": 1
         },
         {
           "pos": 12,
@@ -906,77 +906,89 @@
         {
           "pos": 1,
           "team": "Ad Ovarense Sad",
-          "points": 22,
-          "played": 8,
-          "wins": 7,
+          "points": 25,
+          "played": 9,
+          "wins": 8,
           "draws": 1,
           "losses": 0,
-          "gf": 17,
+          "gf": 21,
           "ga": 4,
-          "gd": 13
+          "gd": 17
         },
         {
           "pos": 2,
           "team": "Ad Machico",
           "points": 16,
-          "played": 8,
+          "played": 9,
           "wins": 4,
           "draws": 4,
-          "losses": 0,
+          "losses": 1,
           "gf": 11,
-          "ga": 3,
-          "gd": 8
+          "ga": 4,
+          "gd": 7
         },
         {
           "pos": 3,
           "team": "Ad Camacha",
-          "points": 15,
-          "played": 8,
+          "points": 16,
+          "played": 9,
           "wins": 4,
-          "draws": 3,
+          "draws": 4,
           "losses": 1,
-          "gf": 11,
-          "ga": 6,
+          "gf": 12,
+          "ga": 7,
           "gd": 5
         },
         {
           "pos": 4,
           "team": "Ad Castro Daire",
-          "points": 13,
-          "played": 8,
+          "points": 14,
+          "played": 9,
           "wins": 3,
-          "draws": 4,
+          "draws": 5,
           "losses": 1,
-          "gf": 10,
-          "ga": 6,
+          "gf": 11,
+          "ga": 7,
           "gd": 4
         },
         {
           "pos": 5,
-          "team": "Ad Sanjoanense Sad",
-          "points": 12,
-          "played": 8,
+          "team": "Sc Salgueiros Sad",
+          "points": 14,
+          "played": 9,
           "wins": 3,
-          "draws": 3,
-          "losses": 2,
-          "gf": 10,
-          "ga": 9,
-          "gd": 1
+          "draws": 5,
+          "losses": 1,
+          "gf": 8,
+          "ga": 6,
+          "gd": 2
         },
         {
           "pos": 6,
-          "team": "Sc Salgueiros Sad",
-          "points": 11,
-          "played": 8,
-          "wins": 2,
-          "draws": 5,
-          "losses": 1,
-          "gf": 6,
-          "ga": 6,
-          "gd": 0
+          "team": "Ad Sanjoanense Sad",
+          "points": 13,
+          "played": 9,
+          "wins": 3,
+          "draws": 4,
+          "losses": 2,
+          "gf": 11,
+          "ga": 10,
+          "gd": 1
         },
         {
           "pos": 7,
+          "team": "Cf U. Lamas",
+          "points": 12,
+          "played": 9,
+          "wins": 3,
+          "draws": 3,
+          "losses": 3,
+          "gf": 10,
+          "ga": 12,
+          "gd": -2
+        },
+        {
+          "pos": 8,
           "team": "Florgrade Fc",
           "points": 11,
           "played": 8,
@@ -988,28 +1000,16 @@
           "gd": -2
         },
         {
-          "pos": 8,
-          "team": "Cd Cinfães",
-          "points": 9,
-          "played": 8,
-          "wins": 2,
-          "draws": 3,
-          "losses": 3,
-          "gf": 7,
-          "ga": 8,
-          "gd": -1
-        },
-        {
           "pos": 9,
-          "team": "Cf U. Lamas",
-          "points": 9,
-          "played": 8,
+          "team": "Cd Cinfães",
+          "points": 10,
+          "played": 9,
           "wins": 2,
-          "draws": 3,
+          "draws": 4,
           "losses": 3,
-          "gf": 9,
-          "ga": 12,
-          "gd": -3
+          "gf": 8,
+          "ga": 9,
+          "gd": -1
         },
         {
           "pos": 10,
@@ -1027,13 +1027,13 @@
           "pos": 11,
           "team": "Sc Beira-Mar",
           "points": 7,
-          "played": 8,
+          "played": 9,
           "wins": 0,
           "draws": 7,
-          "losses": 1,
+          "losses": 2,
           "gf": 9,
-          "ga": 11,
-          "gd": -2
+          "ga": 13,
+          "gd": -4
         },
         {
           "pos": 12,
@@ -1051,13 +1051,13 @@
           "pos": 13,
           "team": "Guarda Fc Sad",
           "points": 4,
-          "played": 8,
+          "played": 9,
           "wins": 1,
           "draws": 1,
-          "losses": 6,
+          "losses": 7,
           "gf": 3,
-          "ga": 9,
-          "gd": -6
+          "ga": 13,
+          "gd": -10
         },
         {
           "pos": 14,
@@ -1084,170 +1084,170 @@
         {
           "pos": 1,
           "team": "Os Marialvas Sad",
-          "points": 19,
-          "played": 8,
+          "points": 20,
+          "played": 9,
           "wins": 6,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
-          "gf": 15,
-          "ga": 4,
+          "gf": 18,
+          "ga": 7,
           "gd": 11
         },
         {
           "pos": 2,
-          "team": "Fc Oliveira Hospital Sad",
-          "points": 17,
-          "played": 8,
-          "wins": 5,
-          "draws": 2,
-          "losses": 1,
-          "gf": 15,
-          "ga": 10,
-          "gd": 5
-        },
-        {
-          "pos": 3,
           "team": "O Elvas Sad",
-          "points": 16,
-          "played": 8,
-          "wins": 5,
+          "points": 19,
+          "played": 9,
+          "wins": 6,
           "draws": 1,
           "losses": 2,
-          "gf": 14,
-          "ga": 9,
-          "gd": 5
-        },
-        {
-          "pos": 4,
-          "team": "Mortágua Fc",
-          "points": 15,
-          "played": 8,
-          "wins": 4,
-          "draws": 3,
-          "losses": 1,
-          "gf": 11,
-          "ga": 5,
+          "gf": 16,
+          "ga": 10,
           "gd": 6
         },
         {
-          "pos": 5,
-          "team": "Ac Malveira",
-          "points": 12,
-          "played": 8,
-          "wins": 3,
+          "pos": 3,
+          "team": "Mortágua Fc",
+          "points": 18,
+          "played": 9,
+          "wins": 5,
           "draws": 3,
+          "losses": 1,
+          "gf": 12,
+          "ga": 5,
+          "gd": 7
+        },
+        {
+          "pos": 4,
+          "team": "Fc Oliveira Hospital Sad",
+          "points": 17,
+          "played": 9,
+          "wins": 5,
+          "draws": 2,
+          "losses": 2,
+          "gf": 15,
+          "ga": 11,
+          "gd": 4
+        },
+        {
+          "pos": 5,
+          "team": "Ud Serra",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "losses": 2,
+          "gf": 14,
+          "ga": 11,
+          "gd": 3
+        },
+        {
+          "pos": 6,
+          "team": "Cd Fátima",
+          "points": 14,
+          "played": 9,
+          "wins": 4,
+          "draws": 2,
+          "losses": 3,
+          "gf": 21,
+          "ga": 14,
+          "gd": 7
+        },
+        {
+          "pos": 7,
+          "team": "Ac Malveira",
+          "points": 13,
+          "played": 9,
+          "wins": 3,
+          "draws": 4,
           "losses": 2,
           "gf": 12,
           "ga": 11,
           "gd": 1
         },
         {
-          "pos": 6,
-          "team": "Ud Serra",
-          "points": 12,
-          "played": 8,
-          "wins": 3,
-          "draws": 3,
-          "losses": 2,
-          "gf": 11,
-          "ga": 10,
-          "gd": 1
-        },
-        {
-          "pos": 7,
-          "team": "Cd Fátima",
+          "pos": 8,
+          "team": "Fc Alverca \"B\"",
           "points": 11,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 2,
-          "losses": 3,
-          "gf": 17,
-          "ga": 12,
-          "gd": 5
-        },
-        {
-          "pos": 8,
-          "team": "Sport Benf. Cast. Branco",
-          "points": 10,
-          "played": 8,
-          "wins": 3,
-          "draws": 1,
-          "losses": 4,
-          "gf": 11,
-          "ga": 17,
-          "gd": -6
-        },
-        {
-          "pos": 9,
-          "team": "Fc Alverca \"B\"",
-          "points": 10,
-          "played": 8,
-          "wins": 3,
-          "draws": 1,
           "losses": 4,
           "gf": 13,
           "ga": 8,
           "gd": 5
         },
         {
+          "pos": 9,
+          "team": "Sport Benf. Cast. Branco",
+          "points": 10,
+          "played": 9,
+          "wins": 3,
+          "draws": 1,
+          "losses": 5,
+          "gf": 13,
+          "ga": 21,
+          "gd": -8
+        },
+        {
           "pos": 10,
           "team": "Ad Nogueirense",
           "points": 9,
-          "played": 8,
+          "played": 9,
           "wins": 1,
           "draws": 6,
-          "losses": 1,
-          "gf": 11,
-          "ga": 13,
-          "gd": -2
+          "losses": 2,
+          "gf": 12,
+          "ga": 15,
+          "gd": -3
         },
         {
           "pos": 11,
-          "team": "Gd Nazarenos",
+          "team": "Sertanense Fc",
           "points": 8,
-          "played": 8,
-          "wins": 2,
-          "draws": 2,
-          "losses": 4,
+          "played": 9,
+          "wins": 1,
+          "draws": 5,
+          "losses": 3,
           "gf": 8,
-          "ga": 14,
-          "gd": -6
+          "ga": 11,
+          "gd": -3
         },
         {
           "pos": 12,
-          "team": "Naval 1893 Sdq",
-          "points": 7,
-          "played": 8,
+          "team": "Gd Nazarenos",
+          "points": 8,
+          "played": 9,
           "wins": 2,
-          "draws": 1,
+          "draws": 2,
           "losses": 5,
-          "gf": 7,
-          "ga": 11,
-          "gd": -4
+          "gf": 9,
+          "ga": 17,
+          "gd": -8
         },
         {
           "pos": 13,
-          "team": "Sertanense Fc",
-          "points": 5,
-          "played": 8,
-          "wins": 0,
-          "draws": 5,
-          "losses": 3,
-          "gf": 6,
-          "ga": 11,
-          "gd": -5
+          "team": "Naval 1893 Sdq",
+          "points": 8,
+          "played": 9,
+          "wins": 2,
+          "draws": 2,
+          "losses": 5,
+          "gf": 10,
+          "ga": 14,
+          "gd": -4
         },
         {
           "pos": 14,
           "team": "Ad Fazendense",
           "points": 1,
-          "played": 8,
+          "played": 9,
           "wins": 0,
           "draws": 1,
-          "losses": 7,
+          "losses": 8,
           "gf": 10,
-          "ga": 26,
-          "gd": -16
+          "ga": 28,
+          "gd": -18
         }
       ]
     },
@@ -1262,65 +1262,101 @@
         {
           "pos": 1,
           "team": "Su Sintrense Sad",
-          "points": 17,
-          "played": 8,
+          "points": 18,
+          "played": 9,
           "wins": 5,
-          "draws": 2,
+          "draws": 3,
           "losses": 1,
-          "gf": 16,
-          "ga": 7,
+          "gf": 17,
+          "ga": 8,
           "gd": 9
         },
         {
           "pos": 2,
           "team": "Imortal Dc",
-          "points": 14,
-          "played": 8,
+          "points": 15,
+          "played": 9,
           "wins": 4,
-          "draws": 2,
+          "draws": 3,
           "losses": 2,
-          "gf": 14,
-          "ga": 8,
+          "gf": 15,
+          "ga": 9,
           "gd": 6
         },
         {
           "pos": 3,
           "team": "Gd Alcochetense Sad",
           "points": 14,
-          "played": 8,
+          "played": 9,
           "wins": 4,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "gf": 15,
-          "ga": 10,
-          "gd": 5
+          "ga": 11,
+          "gd": 4
         },
         {
           "pos": 4,
           "team": "Fc Serpa",
-          "points": 13,
-          "played": 8,
+          "points": 14,
+          "played": 9,
           "wins": 3,
-          "draws": 4,
+          "draws": 5,
           "losses": 1,
-          "gf": 15,
-          "ga": 9,
+          "gf": 16,
+          "ga": 10,
           "gd": 6
         },
         {
           "pos": 5,
           "team": "Real Sc Sad",
-          "points": 13,
-          "played": 8,
+          "points": 14,
+          "played": 9,
           "wins": 3,
-          "draws": 4,
+          "draws": 5,
           "losses": 1,
-          "gf": 16,
-          "ga": 12,
+          "gf": 17,
+          "ga": 13,
           "gd": 4
         },
         {
           "pos": 6,
+          "team": "Amora Fc Sad",
+          "points": 12,
+          "played": 9,
+          "wins": 3,
+          "draws": 3,
+          "losses": 3,
+          "gf": 10,
+          "ga": 8,
+          "gd": 2
+        },
+        {
+          "pos": 7,
+          "team": "Vitória Fc",
+          "points": 12,
+          "played": 9,
+          "wins": 3,
+          "draws": 3,
+          "losses": 3,
+          "gf": 12,
+          "ga": 13,
+          "gd": -1
+        },
+        {
+          "pos": 8,
+          "team": "Gd Lagoa",
+          "points": 12,
+          "played": 9,
+          "wins": 3,
+          "draws": 3,
+          "losses": 3,
+          "gf": 10,
+          "ga": 11,
+          "gd": -1
+        },
+        {
+          "pos": 9,
           "team": "Santa Clara \"B\" Sad",
           "points": 11,
           "played": 8,
@@ -1332,19 +1368,19 @@
           "gd": 4
         },
         {
-          "pos": 7,
+          "pos": 10,
           "team": "Su 1.º Dezembro",
           "points": 11,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 2,
-          "losses": 3,
+          "losses": 4,
           "gf": 7,
-          "ga": 13,
-          "gd": -6
+          "ga": 14,
+          "gd": -7
         },
         {
-          "pos": 8,
+          "pos": 11,
           "team": "Juventude Sc",
           "points": 11,
           "played": 8,
@@ -1356,7 +1392,7 @@
           "gd": 0
         },
         {
-          "pos": 9,
+          "pos": 12,
           "team": "Jd Lajense",
           "points": 10,
           "played": 9,
@@ -1366,42 +1402,6 @@
           "gf": 11,
           "ga": 15,
           "gd": -4
-        },
-        {
-          "pos": 10,
-          "team": "Amora Fc Sad",
-          "points": 9,
-          "played": 8,
-          "wins": 2,
-          "draws": 3,
-          "losses": 3,
-          "gf": 8,
-          "ga": 8,
-          "gd": 0
-        },
-        {
-          "pos": 11,
-          "team": "Vitória Fc",
-          "points": 9,
-          "played": 8,
-          "wins": 2,
-          "draws": 3,
-          "losses": 3,
-          "gf": 11,
-          "ga": 13,
-          "gd": -2
-        },
-        {
-          "pos": 12,
-          "team": "Gd Lagoa",
-          "points": 9,
-          "played": 8,
-          "wins": 2,
-          "draws": 3,
-          "losses": 3,
-          "gf": 9,
-          "ga": 11,
-          "gd": -2
         },
         {
           "pos": 13,
@@ -1419,13 +1419,13 @@
           "pos": 14,
           "team": "Sc Mineiro Aljustrelense",
           "points": 3,
-          "played": 8,
+          "played": 9,
           "wins": 0,
           "draws": 3,
-          "losses": 5,
+          "losses": 6,
           "gf": 3,
-          "ga": 19,
-          "gd": -16
+          "ga": 21,
+          "gd": -18
         }
       ]
     },
@@ -1439,146 +1439,146 @@
         {
           "pos": 1,
           "team": "Sc Olhanense",
-          "points": 21,
-          "played": 8,
-          "wins": 7,
+          "points": 24,
+          "played": 9,
+          "wins": 8,
           "draws": 0,
           "losses": 1,
-          "gf": 27,
+          "gf": 28,
           "ga": 4,
-          "gd": 23
+          "gd": 24
         },
         {
           "pos": 2,
           "team": "Lgc Moncarapachense",
-          "points": 19,
-          "played": 8,
-          "wins": 6,
+          "points": 22,
+          "played": 9,
+          "wins": 7,
           "draws": 1,
           "losses": 1,
-          "gf": 23,
+          "gf": 26,
           "ga": 4,
-          "gd": 19
+          "gd": 22
         },
         {
           "pos": 3,
           "team": "Fc Ferreiras",
-          "points": 17,
-          "played": 8,
-          "wins": 5,
+          "points": 20,
+          "played": 9,
+          "wins": 6,
           "draws": 2,
           "losses": 1,
-          "gf": 21,
-          "ga": 11,
-          "gd": 10
+          "gf": 25,
+          "ga": 13,
+          "gd": 12
         },
         {
           "pos": 4,
           "team": "Cf Esperança Lagos",
           "points": 16,
-          "played": 8,
+          "played": 9,
           "wins": 5,
           "draws": 1,
-          "losses": 2,
+          "losses": 3,
           "gf": 16,
-          "ga": 7,
-          "gd": 9
+          "ga": 8,
+          "gd": 8
         },
         {
           "pos": 5,
-          "team": "Cd Odiáxere",
-          "points": 13,
-          "played": 8,
+          "team": "Portimonense Sc",
+          "points": 15,
+          "played": 9,
           "wins": 4,
-          "draws": 1,
-          "losses": 3,
-          "gf": 12,
-          "ga": 13,
-          "gd": -1
+          "draws": 3,
+          "losses": 2,
+          "gf": 24,
+          "ga": 17,
+          "gd": 7
         },
         {
           "pos": 6,
-          "team": "Portimonense Sc",
-          "points": 12,
-          "played": 8,
-          "wins": 3,
-          "draws": 3,
-          "losses": 2,
-          "gf": 19,
-          "ga": 16,
-          "gd": 3
-        },
-        {
-          "pos": 7,
-          "team": "Silves Fc",
-          "points": 9,
-          "played": 8,
-          "wins": 2,
-          "draws": 3,
-          "losses": 3,
+          "team": "Cd Odiáxere",
+          "points": 13,
+          "played": 9,
+          "wins": 4,
+          "draws": 1,
+          "losses": 4,
           "gf": 14,
           "ga": 17,
           "gd": -3
         },
         {
-          "pos": 8,
+          "pos": 7,
           "team": "Cf \"Os Armacenenses\"",
-          "points": 8,
-          "played": 8,
-          "wins": 2,
+          "points": 11,
+          "played": 9,
+          "wins": 3,
           "draws": 2,
           "losses": 4,
-          "gf": 6,
+          "gf": 8,
           "ga": 13,
-          "gd": -7
+          "gd": -5
+        },
+        {
+          "pos": 8,
+          "team": "Silves Fc",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "losses": 4,
+          "gf": 14,
+          "ga": 19,
+          "gd": -5
         },
         {
           "pos": 9,
-          "team": "Louletano Dc",
-          "points": 7,
-          "played": 8,
+          "team": "Lusitano Fc",
+          "points": 9,
+          "played": 9,
           "wins": 2,
-          "draws": 1,
-          "losses": 5,
-          "gf": 15,
+          "draws": 3,
+          "losses": 4,
+          "gf": 11,
           "ga": 19,
-          "gd": -4
+          "gd": -8
         },
         {
           "pos": 10,
-          "team": "Lusitano Fc",
-          "points": 6,
-          "played": 8,
-          "wins": 1,
-          "draws": 3,
-          "losses": 4,
-          "gf": 8,
-          "ga": 17,
-          "gd": -9
+          "team": "Louletano Dc",
+          "points": 7,
+          "played": 9,
+          "wins": 2,
+          "draws": 1,
+          "losses": 6,
+          "gf": 15,
+          "ga": 22,
+          "gd": -7
         },
         {
           "pos": 11,
           "team": "Carvoeiro United Fccu",
           "points": 4,
-          "played": 8,
+          "played": 9,
           "wins": 1,
           "draws": 1,
-          "losses": 6,
-          "gf": 8,
-          "ga": 23,
-          "gd": -15
+          "losses": 7,
+          "gf": 9,
+          "ga": 28,
+          "gd": -19
         },
         {
           "pos": 12,
           "team": "Quarteirense Sad",
           "points": 3,
-          "played": 8,
+          "played": 9,
           "wins": 1,
           "draws": 0,
-          "losses": 7,
-          "gf": 7,
-          "ga": 32,
-          "gd": -25
+          "losses": 8,
+          "gf": 9,
+          "ga": 35,
+          "gd": -26
         }
       ]
     },
@@ -1603,6 +1603,18 @@
         },
         {
           "pos": 2,
+          "team": "Udr Sambrasense",
+          "points": 18,
+          "played": 8,
+          "wins": 6,
+          "draws": 0,
+          "losses": 2,
+          "gf": 22,
+          "ga": 13,
+          "gd": 9
+        },
+        {
+          "pos": 3,
           "team": "Ud Messinense",
           "points": 16,
           "played": 7,
@@ -1614,7 +1626,7 @@
           "gd": 9
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "Cu Culatrense",
           "points": 15,
           "played": 7,
@@ -1624,18 +1636,6 @@
           "gf": 15,
           "ga": 7,
           "gd": 8
-        },
-        {
-          "pos": 4,
-          "team": "Udr Sambrasense",
-          "points": 15,
-          "played": 7,
-          "wins": 5,
-          "draws": 0,
-          "losses": 2,
-          "gf": 16,
-          "ga": 11,
-          "gd": 5
         },
         {
           "pos": 5,
@@ -1749,13 +1749,13 @@
           "pos": 14,
           "team": "Ed Bensafrim",
           "points": 3,
-          "played": 7,
+          "played": 8,
           "wins": 0,
           "draws": 3,
-          "losses": 4,
-          "gf": 8,
-          "ga": 23,
-          "gd": -15
+          "losses": 5,
+          "gf": 10,
+          "ga": 29,
+          "gd": -19
         },
         {
           "pos": 15,
@@ -2877,13 +2877,13 @@
           "pos": 13,
           "team": "Sc Vista Alegre",
           "points": 11,
-          "played": 12,
+          "played": 13,
           "wins": 2,
           "draws": 5,
-          "losses": 5,
+          "losses": 6,
           "gf": 14,
-          "ga": 18,
-          "gd": -4
+          "ga": 20,
+          "gd": -6
         },
         {
           "pos": 14,
@@ -2899,6 +2899,18 @@
         },
         {
           "pos": 15,
+          "team": "Relâmpago Ufc Nogueirense",
+          "points": 10,
+          "played": 13,
+          "wins": 2,
+          "draws": 4,
+          "losses": 7,
+          "gf": 12,
+          "ga": 29,
+          "gd": -17
+        },
+        {
+          "pos": 16,
           "team": "Ad Valonguense",
           "points": 9,
           "played": 12,
@@ -2910,7 +2922,7 @@
           "gd": -9
         },
         {
-          "pos": 16,
+          "pos": 17,
           "team": "Ud Mourisquense",
           "points": 8,
           "played": 12,
@@ -2920,18 +2932,6 @@
           "gf": 14,
           "ga": 24,
           "gd": -10
-        },
-        {
-          "pos": 17,
-          "team": "Relâmpago Ufc Nogueirense",
-          "points": 7,
-          "played": 12,
-          "wins": 1,
-          "draws": 4,
-          "losses": 7,
-          "gf": 10,
-          "ga": 29,
-          "gd": -19
         },
         {
           "pos": 18,
@@ -3111,64 +3111,76 @@
           "pos": 1,
           "team": "Cdr Salvadense",
           "points": 25,
-          "played": 9,
+          "played": 10,
           "wins": 8,
           "draws": 1,
-          "losses": 0,
-          "gf": 31,
-          "ga": 9,
-          "gd": 22
+          "losses": 1,
+          "gf": 32,
+          "ga": 12,
+          "gd": 20
         },
         {
           "pos": 2,
           "team": "Gd Amarelejense",
-          "points": 22,
-          "played": 9,
+          "points": 23,
+          "played": 10,
           "wins": 7,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
-          "gf": 30,
-          "ga": 5,
+          "gf": 32,
+          "ga": 7,
           "gd": 25
         },
         {
           "pos": 3,
           "team": "Crd Cabeça Gorda",
-          "points": 19,
-          "played": 9,
-          "wins": 6,
+          "points": 22,
+          "played": 10,
+          "wins": 7,
           "draws": 1,
           "losses": 2,
-          "gf": 32,
-          "ga": 13,
-          "gd": 19
+          "gf": 35,
+          "ga": 14,
+          "gd": 21
         },
         {
           "pos": 4,
           "team": "Acd Penedo Gordo",
-          "points": 17,
-          "played": 9,
+          "points": 18,
+          "played": 10,
           "wins": 5,
-          "draws": 2,
+          "draws": 3,
           "losses": 2,
-          "gf": 27,
-          "ga": 14,
+          "gf": 29,
+          "ga": 16,
           "gd": 13
         },
         {
           "pos": 5,
-          "team": "Ccrd Santa Vitória",
+          "team": "Cf Guadiana",
           "points": 14,
-          "played": 9,
+          "played": 10,
           "wins": 4,
           "draws": 2,
-          "losses": 3,
-          "gf": 12,
-          "ga": 8,
+          "losses": 4,
+          "gf": 19,
+          "ga": 15,
           "gd": 4
         },
         {
           "pos": 6,
+          "team": "Ccrd Santa Vitória",
+          "points": 14,
+          "played": 10,
+          "wins": 4,
+          "draws": 2,
+          "losses": 4,
+          "gf": 12,
+          "ga": 11,
+          "gd": 1
+        },
+        {
+          "pos": 7,
           "team": "Gdr Faro Alentejo",
           "points": 14,
           "played": 9,
@@ -3180,7 +3192,7 @@
           "gd": 1
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Cd Beja",
           "points": 13,
           "played": 9,
@@ -3192,64 +3204,52 @@
           "gd": 6
         },
         {
-          "pos": 8,
-          "team": "Cf Guadiana",
-          "points": 11,
-          "played": 9,
-          "wins": 3,
-          "draws": 2,
-          "losses": 4,
-          "gf": 16,
-          "ga": 15,
-          "gd": 1
-        },
-        {
           "pos": 9,
           "team": "Louredense Fc",
-          "points": 5,
-          "played": 9,
-          "wins": 1,
-          "draws": 2,
-          "losses": 6,
-          "gf": 9,
-          "ga": 21,
-          "gd": -12
-        },
-        {
-          "pos": 9,
-          "team": "Udc Beringelense",
-          "points": 5,
-          "played": 9,
-          "wins": 1,
+          "points": 8,
+          "played": 10,
+          "wins": 2,
           "draws": 2,
           "losses": 6,
           "gf": 11,
-          "ga": 29,
-          "gd": -18
+          "ga": 21,
+          "gd": -10
         },
         {
-          "pos": 11,
+          "pos": 10,
+          "team": "São Domingos Fc",
+          "points": 5,
+          "played": 10,
+          "wins": 1,
+          "draws": 2,
+          "losses": 7,
+          "gf": 11,
+          "ga": 53,
+          "gd": -42
+        },
+        {
+          "pos": 10,
+          "team": "Udc Beringelense",
+          "points": 5,
+          "played": 10,
+          "wins": 1,
+          "draws": 2,
+          "losses": 7,
+          "gf": 11,
+          "ga": 31,
+          "gd": -20
+        },
+        {
+          "pos": 12,
           "team": "Aj Brinches",
           "points": 2,
-          "played": 9,
+          "played": 10,
           "wins": 0,
           "draws": 2,
-          "losses": 7,
-          "gf": 9,
-          "ga": 27,
-          "gd": -18
-        },
-        {
-          "pos": 11,
-          "team": "São Domingos Fc",
-          "points": 2,
-          "played": 9,
-          "wins": 0,
-          "draws": 2,
-          "losses": 7,
-          "gf": 8,
-          "ga": 51,
-          "gd": -43
+          "losses": 8,
+          "gf": 11,
+          "ga": 30,
+          "gd": -19
         }
       ]
     },
@@ -3299,14 +3299,14 @@
         {
           "pos": 4,
           "team": "Cd Praia Milfontes B",
-          "points": 18,
-          "played": 9,
-          "wins": 6,
+          "points": 21,
+          "played": 10,
+          "wins": 7,
           "draws": 0,
           "losses": 3,
-          "gf": 29,
+          "gf": 41,
           "ga": 11,
-          "gd": 18
+          "gd": 30
         },
         {
           "pos": 5,
@@ -3334,6 +3334,30 @@
         },
         {
           "pos": 7,
+          "team": "Gdc Sete",
+          "points": 11,
+          "played": 10,
+          "wins": 3,
+          "draws": 2,
+          "losses": 5,
+          "gf": 14,
+          "ga": 21,
+          "gd": -7
+        },
+        {
+          "pos": 8,
+          "team": "Fc São Marcos",
+          "points": 10,
+          "played": 10,
+          "wins": 3,
+          "draws": 1,
+          "losses": 6,
+          "gf": 18,
+          "ga": 27,
+          "gd": -9
+        },
+        {
+          "pos": 9,
           "team": "Fc Pereirense",
           "points": 10,
           "played": 9,
@@ -3345,19 +3369,7 @@
           "gd": -10
         },
         {
-          "pos": 8,
-          "team": "Gdc Sete",
-          "points": 10,
-          "played": 9,
-          "wins": 3,
-          "draws": 1,
-          "losses": 5,
-          "gf": 13,
-          "ga": 20,
-          "gd": -7
-        },
-        {
-          "pos": 9,
+          "pos": 10,
           "team": "Gdr Luzianes Gare",
           "points": 9,
           "played": 9,
@@ -3369,28 +3381,16 @@
           "gd": -4
         },
         {
-          "pos": 10,
-          "team": "Fc São Marcos",
-          "points": 9,
-          "played": 9,
-          "wins": 3,
-          "draws": 0,
-          "losses": 6,
-          "gf": 17,
-          "ga": 26,
-          "gd": -9
-        },
-        {
           "pos": 11,
           "team": "Bs- Gdcr Naverredondense",
           "points": 1,
-          "played": 9,
+          "played": 10,
           "wins": 0,
           "draws": 1,
-          "losses": 8,
+          "losses": 9,
           "gf": 5,
-          "ga": 30,
-          "gd": -25
+          "ga": 42,
+          "gd": -37
         },
         {
           "pos": 11,
@@ -3417,13 +3417,13 @@
           "pos": 1,
           "team": "Piense Sc",
           "points": 18,
-          "played": 7,
+          "played": 8,
           "wins": 6,
           "draws": 0,
-          "losses": 1,
-          "gf": 17,
-          "ga": 7,
-          "gd": 10
+          "losses": 2,
+          "gf": 18,
+          "ga": 10,
+          "gd": 8
         },
         {
           "pos": 2,
@@ -3439,6 +3439,18 @@
         },
         {
           "pos": 3,
+          "team": "Ccd Trindade",
+          "points": 16,
+          "played": 8,
+          "wins": 5,
+          "draws": 1,
+          "losses": 2,
+          "gf": 18,
+          "ga": 12,
+          "gd": 6
+        },
+        {
+          "pos": 4,
           "team": "Gd Messejanense",
           "points": 14,
           "played": 7,
@@ -3450,19 +3462,7 @@
           "gd": 8
         },
         {
-          "pos": 4,
-          "team": "Ccd Trindade",
-          "points": 13,
-          "played": 7,
-          "wins": 4,
-          "draws": 1,
-          "losses": 2,
-          "gf": 15,
-          "ga": 11,
-          "gd": 4
-        },
-        {
-          "pos": 4,
+          "pos": 5,
           "team": "Fc Serpa B",
           "points": 13,
           "played": 8,
@@ -3474,15 +3474,15 @@
           "gd": 0
         },
         {
-          "pos": 6,
+          "pos": 5,
           "team": "Sc Figueirense",
-          "points": 12,
-          "played": 7,
+          "points": 13,
+          "played": 8,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 1,
-          "gf": 16,
-          "ga": 9,
+          "gf": 19,
+          "ga": 12,
           "gd": 7
         },
         {
@@ -3500,38 +3500,38 @@
         {
           "pos": 8,
           "team": "Ca Aldenovense B",
-          "points": 7,
-          "played": 7,
+          "points": 8,
+          "played": 8,
           "wins": 2,
-          "draws": 1,
+          "draws": 2,
           "losses": 4,
-          "gf": 14,
-          "ga": 30,
+          "gf": 17,
+          "ga": 33,
           "gd": -16
         },
         {
           "pos": 9,
-          "team": "Gd Santa Luzia",
-          "points": 6,
+          "team": "Barrancos Fc",
+          "points": 7,
           "played": 8,
           "wins": 2,
-          "draws": 0,
-          "losses": 6,
-          "gf": 10,
+          "draws": 1,
+          "losses": 5,
+          "gf": 11,
           "ga": 21,
-          "gd": -11
+          "gd": -10
         },
         {
           "pos": 10,
-          "team": "Barrancos Fc",
-          "points": 4,
-          "played": 7,
-          "wins": 1,
-          "draws": 1,
-          "losses": 5,
-          "gf": 7,
-          "ga": 18,
-          "gd": -11
+          "team": "Gd Santa Luzia",
+          "points": 6,
+          "played": 9,
+          "wins": 2,
+          "draws": 0,
+          "losses": 7,
+          "gf": 13,
+          "ga": 25,
+          "gd": -12
         },
         {
           "pos": 11,
@@ -3580,6 +3580,18 @@
         },
         {
           "pos": 2,
+          "team": "Sequeirense Fc",
+          "points": 13,
+          "played": 6,
+          "wins": 4,
+          "draws": 1,
+          "losses": 1,
+          "gf": 9,
+          "ga": 6,
+          "gd": 3
+        },
+        {
+          "pos": 3,
           "team": "Antas Fc",
           "points": 11,
           "played": 5,
@@ -3591,19 +3603,19 @@
           "gd": 4
         },
         {
-          "pos": 3,
-          "team": "Fc Tadim",
+          "pos": 4,
+          "team": "Gfc Pousa",
           "points": 10,
-          "played": 4,
+          "played": 6,
           "wins": 3,
           "draws": 1,
-          "losses": 0,
-          "gf": 11,
-          "ga": 3,
-          "gd": 8
+          "losses": 2,
+          "gf": 13,
+          "ga": 6,
+          "gd": 7
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Cf Fão",
           "points": 10,
           "played": 4,
@@ -3615,40 +3627,28 @@
           "gd": 7
         },
         {
-          "pos": 5,
-          "team": "Sequeirense Fc",
+          "pos": 6,
+          "team": "Ad Carreira",
+          "points": 10,
+          "played": 6,
+          "wins": 3,
+          "draws": 1,
+          "losses": 2,
+          "gf": 11,
+          "ga": 10,
+          "gd": 1
+        },
+        {
+          "pos": 7,
+          "team": "Fc Tadim",
           "points": 10,
           "played": 5,
           "wins": 3,
           "draws": 1,
           "losses": 1,
-          "gf": 8,
+          "gf": 12,
           "ga": 6,
-          "gd": 2
-        },
-        {
-          "pos": 6,
-          "team": "Gfc Pousa",
-          "points": 9,
-          "played": 5,
-          "wins": 3,
-          "draws": 0,
-          "losses": 2,
-          "gf": 10,
-          "ga": 3,
-          "gd": 7
-        },
-        {
-          "pos": 7,
-          "team": "Ad Carreira",
-          "points": 7,
-          "played": 5,
-          "wins": 2,
-          "draws": 1,
-          "losses": 2,
-          "gf": 8,
-          "ga": 9,
-          "gd": -1
+          "gd": 6
         },
         {
           "pos": 8,
@@ -3666,13 +3666,13 @@
           "pos": 9,
           "team": "Realense Fc",
           "points": 7,
-          "played": 5,
+          "played": 6,
           "wins": 2,
           "draws": 1,
-          "losses": 2,
+          "losses": 3,
           "gf": 9,
-          "ga": 6,
-          "gd": 3
+          "ga": 7,
+          "gd": 2
         },
         {
           "pos": 10,
@@ -3737,13 +3737,13 @@
         {
           "pos": 15,
           "team": "Acd Parada Tibães",
-          "points": 0,
-          "played": 4,
+          "points": 1,
+          "played": 5,
           "wins": 0,
-          "draws": 0,
+          "draws": 1,
           "losses": 4,
-          "gf": 1,
-          "ga": 10,
+          "gf": 4,
+          "ga": 13,
           "gd": -9
         }
       ]
@@ -3757,6 +3757,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Adrc Terras Bouro",
+          "points": 14,
+          "played": 6,
+          "wins": 4,
+          "draws": 2,
+          "losses": 0,
+          "gf": 15,
+          "ga": 2,
+          "gd": 13
+        },
+        {
+          "pos": 2,
           "team": "Gd Adaúfe",
           "points": 12,
           "played": 5,
@@ -3766,18 +3778,6 @@
           "gf": 20,
           "ga": 5,
           "gd": 15
-        },
-        {
-          "pos": 2,
-          "team": "Adrc Terras Bouro",
-          "points": 11,
-          "played": 5,
-          "wins": 3,
-          "draws": 2,
-          "losses": 0,
-          "gf": 12,
-          "ga": 1,
-          "gd": 11
         },
         {
           "pos": 3,
@@ -3867,13 +3867,13 @@
           "pos": 10,
           "team": "Acdr Oleiros",
           "points": 6,
-          "played": 4,
+          "played": 5,
           "wins": 2,
           "draws": 0,
-          "losses": 2,
-          "gf": 8,
-          "ga": 7,
-          "gd": 1
+          "losses": 3,
+          "gf": 9,
+          "ga": 10,
+          "gd": -1
         },
         {
           "pos": 11,
@@ -3935,26 +3935,26 @@
         {
           "pos": 1,
           "team": "Ud Airão",
-          "points": 15,
-          "played": 5,
-          "wins": 5,
+          "points": 18,
+          "played": 6,
+          "wins": 6,
           "draws": 0,
           "losses": 0,
-          "gf": 28,
+          "gf": 34,
           "ga": 2,
-          "gd": 26
+          "gd": 32
         },
         {
           "pos": 2,
           "team": "Gd Serzedelo",
-          "points": 15,
-          "played": 5,
-          "wins": 5,
+          "points": 18,
+          "played": 6,
+          "wins": 6,
           "draws": 0,
           "losses": 0,
-          "gf": 19,
+          "gf": 22,
           "ga": 0,
-          "gd": 19
+          "gd": 22
         },
         {
           "pos": 3,
@@ -3983,38 +3983,38 @@
         {
           "pos": 5,
           "team": "Ruivanense Ac",
-          "points": 8,
-          "played": 5,
-          "wins": 2,
+          "points": 11,
+          "played": 6,
+          "wins": 3,
           "draws": 2,
           "losses": 1,
-          "gf": 8,
+          "gf": 9,
           "ga": 6,
-          "gd": 2
+          "gd": 3
         },
         {
           "pos": 6,
-          "team": "Ud Calendário",
-          "points": 7,
-          "played": 5,
-          "wins": 2,
-          "draws": 1,
-          "losses": 2,
-          "gf": 8,
+          "team": "Associação Ribeirão",
+          "points": 9,
+          "played": 6,
+          "wins": 3,
+          "draws": 0,
+          "losses": 3,
+          "gf": 11,
           "ga": 8,
-          "gd": 0
+          "gd": 3
         },
         {
           "pos": 7,
-          "team": "Associação Ribeirão",
-          "points": 6,
-          "played": 5,
+          "team": "Ud Calendário",
+          "points": 7,
+          "played": 6,
           "wins": 2,
-          "draws": 0,
+          "draws": 1,
           "losses": 3,
-          "gf": 8,
-          "ga": 8,
-          "gd": 0
+          "gf": 10,
+          "ga": 11,
+          "gd": -1
         },
         {
           "pos": 8,
@@ -4032,40 +4032,52 @@
           "pos": 9,
           "team": "Ad Gondifelos",
           "points": 6,
-          "played": 5,
+          "played": 6,
           "wins": 2,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "gf": 8,
-          "ga": 13,
-          "gd": -5
+          "ga": 16,
+          "gd": -8
         },
         {
           "pos": 10,
           "team": "Gd Fradelos",
           "points": 6,
-          "played": 5,
+          "played": 6,
           "wins": 2,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "gf": 5,
-          "ga": 17,
-          "gd": -12
+          "ga": 20,
+          "gd": -15
         },
         {
           "pos": 11,
           "team": "Cd Ponte \"B\"",
           "points": 3,
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 3,
-          "losses": 2,
+          "losses": 3,
           "gf": 3,
-          "ga": 5,
-          "gd": -2
+          "ga": 6,
+          "gd": -3
         },
         {
           "pos": 12,
+          "team": "Adj Mouquim",
+          "points": 3,
+          "played": 6,
+          "wins": 1,
+          "draws": 0,
+          "losses": 5,
+          "gf": 6,
+          "ga": 15,
+          "gd": -9
+        },
+        {
+          "pos": 13,
           "team": "Cd Lousado",
           "points": 2,
           "played": 5,
@@ -4077,28 +4089,16 @@
           "gd": -11
         },
         {
-          "pos": 13,
+          "pos": 14,
           "team": "Gd Louro",
           "points": 1,
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 1,
-          "losses": 4,
-          "gf": 3,
-          "ga": 14,
-          "gd": -11
-        },
-        {
-          "pos": 14,
-          "team": "Adj Mouquim",
-          "points": 0,
-          "played": 5,
-          "wins": 0,
-          "draws": 0,
           "losses": 5,
           "gf": 3,
-          "ga": 13,
-          "gd": -10
+          "ga": 20,
+          "gd": -17
         }
       ]
     },
@@ -4112,29 +4112,29 @@
         {
           "pos": 1,
           "team": "Ccr Montesinhos",
-          "points": 12,
-          "played": 4,
-          "wins": 4,
+          "points": 15,
+          "played": 5,
+          "wins": 5,
           "draws": 0,
           "losses": 0,
-          "gf": 16,
+          "gf": 17,
           "ga": 4,
-          "gd": 12
+          "gd": 13
         },
         {
           "pos": 2,
           "team": "Gcd Águias Negras Tabuadelo",
-          "points": 12,
-          "played": 5,
+          "points": 13,
+          "played": 6,
           "wins": 4,
-          "draws": 0,
+          "draws": 1,
           "losses": 1,
-          "gf": 13,
-          "ga": 7,
+          "gf": 15,
+          "ga": 9,
           "gd": 6
         },
         {
-          "pos": 2,
+          "pos": 3,
           "team": "Gd União Torcatense \"B\"",
           "points": 12,
           "played": 5,
@@ -4161,13 +4161,13 @@
           "pos": 5,
           "team": "Gdr Os Amigos Urgeses",
           "points": 9,
-          "played": 5,
+          "played": 6,
           "wins": 3,
           "draws": 0,
-          "losses": 2,
-          "gf": 11,
-          "ga": 8,
-          "gd": 3
+          "losses": 3,
+          "gf": 14,
+          "ga": 12,
+          "gd": 2
         },
         {
           "pos": 6,
@@ -4183,6 +4183,18 @@
         },
         {
           "pos": 7,
+          "team": "Gd Longos",
+          "points": 7,
+          "played": 6,
+          "wins": 2,
+          "draws": 1,
+          "losses": 3,
+          "gf": 11,
+          "ga": 12,
+          "gd": -1
+        },
+        {
+          "pos": 8,
           "team": "G.D. Gemeos",
           "points": 6,
           "played": 4,
@@ -4192,18 +4204,6 @@
           "gf": 7,
           "ga": 7,
           "gd": 0
-        },
-        {
-          "pos": 8,
-          "team": "Gd Longos",
-          "points": 6,
-          "played": 5,
-          "wins": 2,
-          "draws": 0,
-          "losses": 3,
-          "gf": 10,
-          "ga": 11,
-          "gd": -1
         },
         {
           "pos": 9,
@@ -4219,6 +4219,30 @@
         },
         {
           "pos": 10,
+          "team": "Ccr Infias",
+          "points": 5,
+          "played": 6,
+          "wins": 1,
+          "draws": 2,
+          "losses": 3,
+          "gf": 6,
+          "ga": 12,
+          "gd": -6
+        },
+        {
+          "pos": 11,
+          "team": "Ud Polvoreira",
+          "points": 5,
+          "played": 5,
+          "wins": 1,
+          "draws": 2,
+          "losses": 2,
+          "gf": 4,
+          "ga": 7,
+          "gd": -3
+        },
+        {
+          "pos": 12,
           "team": "Gd Souto Gondomar",
           "points": 4,
           "played": 4,
@@ -4230,7 +4254,7 @@
           "gd": -3
         },
         {
-          "pos": 11,
+          "pos": 13,
           "team": "Agrupamento Din. Cr",
           "points": 4,
           "played": 5,
@@ -4242,52 +4266,28 @@
           "gd": -6
         },
         {
-          "pos": 12,
+          "pos": 14,
           "team": "Gd Panteras Matamá",
           "points": 4,
-          "played": 5,
+          "played": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "gf": 10,
-          "ga": 16,
-          "gd": -6
-        },
-        {
-          "pos": 13,
-          "team": "Ud Polvoreira",
-          "points": 4,
-          "played": 4,
-          "wins": 1,
-          "draws": 1,
-          "losses": 2,
-          "gf": 3,
-          "ga": 6,
-          "gd": -3
-        },
-        {
-          "pos": 14,
-          "team": "Acrfc Tagilde",
-          "points": 3,
-          "played": 4,
-          "wins": 1,
-          "draws": 0,
-          "losses": 3,
-          "gf": 6,
-          "ga": 9,
-          "gd": -3
+          "ga": 17,
+          "gd": -7
         },
         {
           "pos": 15,
-          "team": "Ccr Infias",
-          "points": 2,
+          "team": "Acrfc Tagilde",
+          "points": 4,
           "played": 5,
-          "wins": 0,
-          "draws": 2,
+          "wins": 1,
+          "draws": 1,
           "losses": 3,
-          "gf": 2,
-          "ga": 9,
-          "gd": -7
+          "gf": 8,
+          "ga": 11,
+          "gd": -3
         }
       ]
     },
@@ -4300,42 +4300,54 @@
       "standings": [
         {
           "pos": 1,
-          "team": "Desp. Arco Baúlhe",
-          "points": 12,
-          "played": 4,
-          "wins": 4,
+          "team": "Fc Gandarela",
+          "points": 15,
+          "played": 6,
+          "wins": 5,
           "draws": 0,
-          "losses": 0,
-          "gf": 11,
-          "ga": 0,
-          "gd": 11
+          "losses": 1,
+          "gf": 21,
+          "ga": 3,
+          "gd": 18
         },
         {
           "pos": 2,
-          "team": "Fc Gandarela",
+          "team": "Gd Jb7",
+          "points": 14,
+          "played": 6,
+          "wins": 4,
+          "draws": 2,
+          "losses": 0,
+          "gf": 12,
+          "ga": 4,
+          "gd": 8
+        },
+        {
+          "pos": 3,
+          "team": "Desp. Arco Baúlhe",
           "points": 12,
           "played": 5,
           "wins": 4,
           "draws": 0,
           "losses": 1,
-          "gf": 19,
-          "ga": 3,
-          "gd": 16
-        },
-        {
-          "pos": 3,
-          "team": "Gd Jb7",
-          "points": 11,
-          "played": 5,
-          "wins": 3,
-          "draws": 2,
-          "losses": 0,
-          "gf": 9,
-          "ga": 3,
-          "gd": 6
+          "gf": 11,
+          "ga": 2,
+          "gd": 9
         },
         {
           "pos": 4,
+          "team": "Ad Fafe \"B\"",
+          "points": 11,
+          "played": 6,
+          "wins": 3,
+          "draws": 2,
+          "losses": 1,
+          "gf": 10,
+          "ga": 6,
+          "gd": 4
+        },
+        {
+          "pos": 5,
           "team": "Desp. Ases São Jorge",
           "points": 10,
           "played": 5,
@@ -4347,7 +4359,7 @@
           "gd": 2
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Gcd Regadas",
           "points": 8,
           "played": 5,
@@ -4359,31 +4371,31 @@
           "gd": 3
         },
         {
-          "pos": 6,
-          "team": "Ad Fafe \"B\"",
-          "points": 8,
-          "played": 5,
-          "wins": 2,
-          "draws": 2,
-          "losses": 1,
-          "gf": 7,
-          "ga": 6,
-          "gd": 1
-        },
-        {
           "pos": 7,
-          "team": "Gdc Mosteiro",
-          "points": 6,
-          "played": 4,
+          "team": "Sc Fermilense",
+          "points": 7,
+          "played": 6,
           "wins": 2,
-          "draws": 0,
-          "losses": 2,
-          "gf": 4,
-          "ga": 8,
-          "gd": -4
+          "draws": 1,
+          "losses": 3,
+          "gf": 6,
+          "ga": 9,
+          "gd": -3
         },
         {
           "pos": 8,
+          "team": "Gdc Mosteiro",
+          "points": 6,
+          "played": 5,
+          "wins": 2,
+          "draws": 0,
+          "losses": 3,
+          "gf": 4,
+          "ga": 10,
+          "gd": -6
+        },
+        {
+          "pos": 9,
           "team": "Gd Cavez",
           "points": 6,
           "played": 5,
@@ -4393,18 +4405,6 @@
           "gf": 8,
           "ga": 10,
           "gd": -2
-        },
-        {
-          "pos": 9,
-          "team": "Sr Cepanense",
-          "points": 5,
-          "played": 4,
-          "wins": 1,
-          "draws": 2,
-          "losses": 1,
-          "gf": 7,
-          "ga": 5,
-          "gd": 2
         },
         {
           "pos": 10,
@@ -4420,19 +4420,19 @@
         },
         {
           "pos": 11,
-          "team": "Gdc Serafão",
-          "points": 4,
+          "team": "Sr Cepanense",
+          "points": 5,
           "played": 5,
           "wins": 1,
-          "draws": 1,
-          "losses": 3,
-          "gf": 4,
-          "ga": 9,
-          "gd": -5
+          "draws": 2,
+          "losses": 2,
+          "gf": 7,
+          "ga": 8,
+          "gd": -1
         },
         {
-          "pos": 11,
-          "team": "Sc Fermilense",
+          "pos": 12,
+          "team": "Gdc Serafão",
           "points": 4,
           "played": 5,
           "wins": 1,
@@ -4470,13 +4470,13 @@
           "pos": 15,
           "team": "Gd S. Tiago Pinheiro",
           "points": 1,
-          "played": 4,
+          "played": 5,
           "wins": 0,
           "draws": 1,
-          "losses": 3,
-          "gf": 4,
-          "ga": 13,
-          "gd": -9
+          "losses": 4,
+          "gf": 5,
+          "ga": 16,
+          "gd": -11
         }
       ]
     },
@@ -4490,17 +4490,41 @@
         {
           "pos": 1,
           "team": "Acd Serzedelo",
-          "points": 13,
-          "played": 5,
-          "wins": 4,
+          "points": 16,
+          "played": 6,
+          "wins": 5,
           "draws": 1,
           "losses": 0,
-          "gf": 16,
+          "gf": 19,
           "ga": 3,
-          "gd": 13
+          "gd": 16
         },
         {
           "pos": 2,
+          "team": "Cd Maximinense",
+          "points": 14,
+          "played": 6,
+          "wins": 4,
+          "draws": 2,
+          "losses": 0,
+          "gf": 19,
+          "ga": 8,
+          "gd": 11
+        },
+        {
+          "pos": 3,
+          "team": "Fc Sobreposta",
+          "points": 12,
+          "played": 6,
+          "wins": 4,
+          "draws": 0,
+          "losses": 2,
+          "gf": 13,
+          "ga": 7,
+          "gd": 6
+        },
+        {
+          "pos": 4,
           "team": "Gdr Esporões",
           "points": 11,
           "played": 5,
@@ -4512,19 +4536,19 @@
           "gd": 7
         },
         {
-          "pos": 3,
-          "team": "Cd Maximinense",
+          "pos": 5,
+          "team": "S. Paio Arcos Fc",
           "points": 11,
-          "played": 5,
+          "played": 6,
           "wins": 3,
           "draws": 2,
-          "losses": 0,
-          "gf": 12,
-          "ga": 5,
-          "gd": 7
+          "losses": 1,
+          "gf": 6,
+          "ga": 4,
+          "gd": 2
         },
         {
-          "pos": 4,
+          "pos": 6,
           "team": "Gd Pedralva",
           "points": 9,
           "played": 5,
@@ -4536,19 +4560,7 @@
           "gd": 9
         },
         {
-          "pos": 5,
-          "team": "Fc Sobreposta",
-          "points": 9,
-          "played": 5,
-          "wins": 3,
-          "draws": 0,
-          "losses": 2,
-          "gf": 10,
-          "ga": 6,
-          "gd": 4
-        },
-        {
-          "pos": 6,
+          "pos": 7,
           "team": "Gd Os Alegrienses",
           "points": 8,
           "played": 5,
@@ -4558,18 +4570,6 @@
           "gf": 13,
           "ga": 7,
           "gd": 6
-        },
-        {
-          "pos": 7,
-          "team": "S. Paio Arcos Fc",
-          "points": 8,
-          "played": 5,
-          "wins": 2,
-          "draws": 2,
-          "losses": 1,
-          "gf": 5,
-          "ga": 4,
-          "gd": 1
         },
         {
           "pos": 8,
@@ -4586,73 +4586,73 @@
         {
           "pos": 9,
           "team": "Este Fc \"B\"",
-          "points": 4,
-          "played": 5,
+          "points": 5,
+          "played": 6,
           "wins": 1,
-          "draws": 1,
+          "draws": 2,
           "losses": 3,
-          "gf": 6,
-          "ga": 19,
+          "gf": 8,
+          "ga": 21,
           "gd": -13
         },
         {
           "pos": 10,
           "team": "Gd Guisande",
           "points": 4,
-          "played": 5,
+          "played": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "gf": 13,
-          "ga": 13,
-          "gd": 0
+          "ga": 16,
+          "gd": -3
         },
         {
           "pos": 11,
           "team": "S. Mamede D'este Fc",
           "points": 4,
-          "played": 5,
+          "played": 6,
           "wins": 1,
           "draws": 1,
-          "losses": 3,
-          "gf": 6,
-          "ga": 11,
-          "gd": -5
+          "losses": 4,
+          "gf": 7,
+          "ga": 14,
+          "gd": -7
         },
         {
           "pos": 12,
           "team": "Arsenal Devesa",
           "points": 3,
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 3,
-          "losses": 2,
+          "losses": 3,
           "gf": 8,
-          "ga": 12,
-          "gd": -4
+          "ga": 13,
+          "gd": -5
         },
         {
           "pos": 13,
           "team": "Gd Sete Fontes",
           "points": 2,
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 2,
-          "losses": 3,
-          "gf": 2,
-          "ga": 5,
-          "gd": -3
+          "losses": 4,
+          "gf": 5,
+          "ga": 12,
+          "gd": -7
         },
         {
           "pos": 14,
           "team": "Gd Peões",
-          "points": 0,
-          "played": 4,
+          "points": 1,
+          "played": 5,
           "wins": 0,
-          "draws": 0,
+          "draws": 1,
           "losses": 4,
-          "gf": 0,
-          "ga": 24,
+          "gf": 2,
+          "ga": 26,
           "gd": -24
         }
       ]
@@ -4667,38 +4667,38 @@
         {
           "pos": 1,
           "team": "Fc Roriz",
-          "points": 19,
-          "played": 8,
-          "wins": 6,
+          "points": 22,
+          "played": 9,
+          "wins": 7,
           "draws": 1,
           "losses": 1,
-          "gf": 20,
-          "ga": 11,
-          "gd": 9
+          "gf": 23,
+          "ga": 13,
+          "gd": 10
         },
         {
           "pos": 2,
           "team": "Sc Ucha",
-          "points": 17,
-          "played": 8,
-          "wins": 5,
+          "points": 20,
+          "played": 9,
+          "wins": 6,
           "draws": 2,
           "losses": 1,
-          "gf": 16,
+          "gf": 17,
           "ga": 10,
-          "gd": 6
+          "gd": 7
         },
         {
           "pos": 3,
           "team": "Académico Fc Martim",
-          "points": 16,
-          "played": 8,
-          "wins": 5,
+          "points": 19,
+          "played": 9,
+          "wins": 6,
           "draws": 1,
           "losses": 2,
-          "gf": 13,
+          "gf": 14,
           "ga": 9,
-          "gd": 4
+          "gd": 5
         },
         {
           "pos": 4,
@@ -4728,25 +4728,25 @@
           "pos": 6,
           "team": "Este Fc",
           "points": 14,
-          "played": 8,
+          "played": 9,
           "wins": 4,
           "draws": 2,
-          "losses": 2,
+          "losses": 3,
           "gf": 12,
-          "ga": 11,
-          "gd": 1
+          "ga": 12,
+          "gd": 0
         },
         {
           "pos": 7,
-          "team": "Vieira Sc",
-          "points": 12,
-          "played": 8,
-          "wins": 4,
-          "draws": 0,
-          "losses": 4,
+          "team": "Gcdr Lanhas",
+          "points": 13,
+          "played": 9,
+          "wins": 3,
+          "draws": 4,
+          "losses": 2,
           "gf": 17,
-          "ga": 11,
-          "gd": 6
+          "ga": 15,
+          "gd": 2
         },
         {
           "pos": 8,
@@ -4762,27 +4762,27 @@
         },
         {
           "pos": 9,
-          "team": "Gcdr Lanhas",
-          "points": 10,
-          "played": 8,
-          "wins": 2,
-          "draws": 4,
-          "losses": 2,
-          "gf": 16,
-          "ga": 15,
-          "gd": 1
+          "team": "Vieira Sc",
+          "points": 12,
+          "played": 9,
+          "wins": 4,
+          "draws": 0,
+          "losses": 5,
+          "gf": 17,
+          "ga": 12,
+          "gd": 5
         },
         {
           "pos": 10,
           "team": "Gd Porto Ave",
           "points": 8,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 2,
-          "losses": 4,
-          "gf": 14,
-          "ga": 11,
-          "gd": 3
+          "losses": 5,
+          "gf": 16,
+          "ga": 14,
+          "gd": 2
         },
         {
           "pos": 11,
@@ -4798,63 +4798,63 @@
         },
         {
           "pos": 12,
-          "team": "Gdr Ribeira Neiva",
+          "team": "Gd Figueiredo",
           "points": 7,
-          "played": 8,
-          "wins": 1,
-          "draws": 4,
-          "losses": 3,
-          "gf": 11,
-          "ga": 12,
-          "gd": -1
+          "played": 9,
+          "wins": 2,
+          "draws": 1,
+          "losses": 6,
+          "gf": 5,
+          "ga": 14,
+          "gd": -9
         },
         {
           "pos": 13,
-          "team": "Cdc Viatodos",
+          "team": "Ud S. Veríssimo",
           "points": 7,
-          "played": 8,
-          "wins": 1,
-          "draws": 4,
-          "losses": 3,
-          "gf": 5,
-          "ga": 7,
-          "gd": -2
+          "played": 9,
+          "wins": 2,
+          "draws": 1,
+          "losses": 6,
+          "gf": 13,
+          "ga": 27,
+          "gd": -14
         },
         {
           "pos": 14,
           "team": "Ud Vila Chã",
           "points": 7,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 1,
-          "losses": 5,
-          "gf": 10,
-          "ga": 20,
-          "gd": -10
-        },
-        {
-          "pos": 15,
-          "team": "Gd Figueiredo",
-          "points": 4,
-          "played": 8,
-          "wins": 1,
-          "draws": 1,
           "losses": 6,
-          "gf": 3,
-          "ga": 14,
+          "gf": 10,
+          "ga": 21,
           "gd": -11
         },
         {
-          "pos": 16,
-          "team": "Ud S. Veríssimo",
-          "points": 4,
-          "played": 8,
+          "pos": 15,
+          "team": "Gdr Ribeira Neiva",
+          "points": 7,
+          "played": 9,
           "wins": 1,
-          "draws": 1,
-          "losses": 6,
-          "gf": 12,
-          "ga": 27,
-          "gd": -15
+          "draws": 4,
+          "losses": 4,
+          "gf": 11,
+          "ga": 14,
+          "gd": -3
+        },
+        {
+          "pos": 16,
+          "team": "Cdc Viatodos",
+          "points": 7,
+          "played": 9,
+          "wins": 1,
+          "draws": 4,
+          "losses": 4,
+          "gf": 5,
+          "ga": 8,
+          "gd": -3
         }
       ]
     },
@@ -4868,13 +4868,13 @@
         {
           "pos": 1,
           "team": "Cc Taipas",
-          "points": 20,
-          "played": 8,
+          "points": 21,
+          "played": 9,
           "wins": 6,
-          "draws": 2,
+          "draws": 3,
           "losses": 0,
-          "gf": 13,
-          "ga": 6,
+          "gf": 14,
+          "ga": 7,
           "gd": 7
         },
         {
@@ -4892,17 +4892,53 @@
         {
           "pos": 3,
           "team": "Atl. Cabeceirense",
-          "points": 15,
-          "played": 7,
-          "wins": 5,
+          "points": 18,
+          "played": 8,
+          "wins": 6,
           "draws": 0,
           "losses": 2,
-          "gf": 12,
+          "gf": 17,
           "ga": 6,
-          "gd": 6
+          "gd": 11
         },
         {
           "pos": 4,
+          "team": "Operário Fc Antime",
+          "points": 17,
+          "played": 9,
+          "wins": 5,
+          "draws": 2,
+          "losses": 2,
+          "gf": 16,
+          "ga": 12,
+          "gd": 4
+        },
+        {
+          "pos": 5,
+          "team": "Acd Pica",
+          "points": 17,
+          "played": 9,
+          "wins": 5,
+          "draws": 2,
+          "losses": 2,
+          "gf": 18,
+          "ga": 10,
+          "gd": 8
+        },
+        {
+          "pos": 6,
+          "team": "Gd S. Cristóvão",
+          "points": 15,
+          "played": 9,
+          "wins": 4,
+          "draws": 3,
+          "losses": 2,
+          "gf": 17,
+          "ga": 10,
+          "gd": 7
+        },
+        {
+          "pos": 7,
           "team": "Operário Fc",
           "points": 15,
           "played": 8,
@@ -4914,76 +4950,40 @@
           "gd": 5
         },
         {
-          "pos": 5,
-          "team": "Operário Fc Antime",
-          "points": 14,
-          "played": 8,
-          "wins": 4,
-          "draws": 2,
-          "losses": 2,
-          "gf": 14,
-          "ga": 11,
-          "gd": 3
-        },
-        {
-          "pos": 6,
-          "team": "Acd Pica",
-          "points": 14,
-          "played": 8,
-          "wins": 4,
-          "draws": 2,
-          "losses": 2,
-          "gf": 15,
-          "ga": 9,
-          "gd": 6
-        },
-        {
-          "pos": 7,
-          "team": "Cl. Operário Campelos",
-          "points": 12,
-          "played": 8,
-          "wins": 3,
-          "draws": 3,
-          "losses": 2,
-          "gf": 19,
-          "ga": 13,
-          "gd": 6
-        },
-        {
           "pos": 8,
-          "team": "Gd S. Cristóvão",
-          "points": 12,
-          "played": 8,
+          "team": "Cl. Operário Campelos",
+          "points": 13,
+          "played": 9,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 2,
-          "gf": 14,
-          "ga": 9,
-          "gd": 5
+          "gf": 20,
+          "ga": 14,
+          "gd": 6
         },
         {
           "pos": 9,
           "team": "Desp. S. Cosme",
           "points": 10,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 4,
-          "losses": 2,
-          "gf": 12,
-          "ga": 13,
-          "gd": -1
+          "losses": 3,
+          "gf": 13,
+          "ga": 16,
+          "gd": -3
         },
         {
           "pos": 10,
           "team": "C.D. Abação",
           "points": 9,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 3,
-          "losses": 3,
+          "losses": 4,
           "gf": 13,
-          "ga": 15,
-          "gd": -2
+          "ga": 20,
+          "gd": -7
         },
         {
           "pos": 11,
@@ -5037,25 +5037,25 @@
           "pos": 15,
           "team": "Acd Ases Sta. Eufémia",
           "points": 7,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 1,
-          "losses": 5,
-          "gf": 9,
-          "ga": 18,
-          "gd": -9
+          "losses": 6,
+          "gf": 10,
+          "ga": 21,
+          "gd": -11
         },
         {
           "pos": 16,
           "team": "Gd Selho",
           "points": 0,
-          "played": 8,
+          "played": 9,
           "wins": 0,
           "draws": 0,
-          "losses": 8,
-          "gf": 4,
-          "ga": 25,
-          "gd": -21
+          "losses": 9,
+          "gf": 5,
+          "ga": 27,
+          "gd": -22
         }
       ]
     },
@@ -5093,29 +5093,41 @@
         {
           "pos": 3,
           "team": "Santa Maria Fc",
-          "points": 26,
-          "played": 10,
+          "points": 27,
+          "played": 11,
           "wins": 8,
-          "draws": 2,
+          "draws": 3,
           "losses": 0,
-          "gf": 26,
-          "ga": 7,
+          "gf": 27,
+          "ga": 8,
           "gd": 19
         },
         {
           "pos": 4,
           "team": "Santiago Mascotelos Fc",
-          "points": 23,
-          "played": 10,
-          "wins": 7,
+          "points": 26,
+          "played": 11,
+          "wins": 8,
           "draws": 2,
           "losses": 1,
-          "gf": 24,
+          "gf": 26,
           "ga": 10,
-          "gd": 14
+          "gd": 16
         },
         {
           "pos": 5,
+          "team": "Gd Joane",
+          "points": 19,
+          "played": 11,
+          "wins": 6,
+          "draws": 1,
+          "losses": 4,
+          "gf": 19,
+          "ga": 15,
+          "gd": 4
+        },
+        {
+          "pos": 6,
           "team": "Cd Ponte",
           "points": 19,
           "played": 10,
@@ -5127,79 +5139,79 @@
           "gd": 6
         },
         {
-          "pos": 6,
-          "team": "Gd Joane",
-          "points": 16,
-          "played": 10,
-          "wins": 5,
-          "draws": 1,
-          "losses": 4,
-          "gf": 16,
-          "ga": 13,
-          "gd": 3
-        },
-        {
           "pos": 7,
           "team": "Gd União Torcatense",
-          "points": 15,
-          "played": 10,
-          "wins": 4,
+          "points": 18,
+          "played": 11,
+          "wins": 5,
           "draws": 3,
           "losses": 3,
-          "gf": 13,
-          "ga": 8,
-          "gd": 5
+          "gf": 15,
+          "ga": 9,
+          "gd": 6
         },
         {
           "pos": 8,
           "team": "Berço Sdq",
-          "points": 15,
-          "played": 10,
+          "points": 16,
+          "played": 11,
           "wins": 4,
-          "draws": 3,
+          "draws": 4,
           "losses": 3,
-          "gf": 19,
-          "ga": 13,
+          "gf": 20,
+          "ga": 14,
           "gd": 6
         },
         {
           "pos": 9,
           "team": "Pevidem Sc Sad",
           "points": 14,
-          "played": 10,
+          "played": 11,
           "wins": 4,
           "draws": 2,
-          "losses": 4,
-          "gf": 22,
-          "ga": 17,
-          "gd": 5
+          "losses": 5,
+          "gf": 24,
+          "ga": 20,
+          "gd": 4
         },
         {
           "pos": 10,
           "team": "Ccd Santa Eulália",
-          "points": 13,
-          "played": 10,
+          "points": 14,
+          "played": 11,
           "wins": 4,
-          "draws": 1,
+          "draws": 2,
           "losses": 5,
-          "gf": 15,
-          "ga": 18,
+          "gf": 17,
+          "ga": 20,
           "gd": -3
         },
         {
           "pos": 11,
-          "team": "Gd Prado",
-          "points": 10,
-          "played": 10,
-          "wins": 2,
-          "draws": 4,
-          "losses": 4,
-          "gf": 14,
-          "ga": 14,
-          "gd": 0
+          "team": "Merelinense Fc",
+          "points": 11,
+          "played": 11,
+          "wins": 3,
+          "draws": 2,
+          "losses": 6,
+          "gf": 15,
+          "ga": 21,
+          "gd": -6
         },
         {
           "pos": 12,
+          "team": "Ad Ninense",
+          "points": 11,
+          "played": 11,
+          "wins": 3,
+          "draws": 2,
+          "losses": 6,
+          "gf": 10,
+          "ga": 22,
+          "gd": -12
+        },
+        {
+          "pos": 13,
           "team": "Fc Marinhas",
           "points": 10,
           "played": 10,
@@ -5211,19 +5223,19 @@
           "gd": -9
         },
         {
-          "pos": 13,
-          "team": "Ad Ninense",
+          "pos": 14,
+          "team": "Gd Prado",
           "points": 10,
-          "played": 10,
-          "wins": 3,
-          "draws": 1,
-          "losses": 6,
-          "gf": 10,
-          "ga": 22,
-          "gd": -12
+          "played": 11,
+          "wins": 2,
+          "draws": 4,
+          "losses": 5,
+          "gf": 15,
+          "ga": 16,
+          "gd": -1
         },
         {
-          "pos": 14,
+          "pos": 15,
           "team": "Ad Esposende",
           "points": 10,
           "played": 10,
@@ -5235,27 +5247,15 @@
           "gd": -4
         },
         {
-          "pos": 15,
-          "team": "Merelinense Fc",
-          "points": 10,
-          "played": 10,
-          "wins": 3,
-          "draws": 1,
-          "losses": 6,
-          "gf": 15,
-          "ga": 21,
-          "gd": -6
-        },
-        {
           "pos": 16,
           "team": "Forjães Sc",
-          "points": 5,
-          "played": 10,
+          "points": 6,
+          "played": 11,
           "wins": 1,
-          "draws": 2,
+          "draws": 3,
           "losses": 7,
-          "gf": 11,
-          "ga": 27,
+          "gf": 13,
+          "ga": 29,
           "gd": -16
         },
         {
@@ -5274,13 +5274,13 @@
           "pos": 18,
           "team": "Ad São Paio Sc",
           "points": 2,
-          "played": 10,
+          "played": 11,
           "wins": 0,
           "draws": 2,
-          "losses": 8,
+          "losses": 9,
           "gf": 7,
-          "ga": 25,
-          "gd": -18
+          "ga": 27,
+          "gd": -20
         }
       ]
     },
@@ -5752,6 +5752,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Académica Coimbra/Sf",
+          "points": 18,
+          "played": 9,
+          "wins": 5,
+          "draws": 3,
+          "losses": 1,
+          "gf": 24,
+          "ga": 8,
+          "gd": 16
+        },
+        {
+          "pos": 2,
           "team": "Ançã Fc",
           "points": 18,
           "played": 8,
@@ -5763,7 +5775,7 @@
           "gd": 13
         },
         {
-          "pos": 2,
+          "pos": 3,
           "team": "União 1919",
           "points": 18,
           "played": 8,
@@ -5775,19 +5787,19 @@
           "gd": 9
         },
         {
-          "pos": 3,
-          "team": "Académica Coimbra/Sf",
-          "points": 15,
-          "played": 8,
+          "pos": 4,
+          "team": "Ud Tocha",
+          "points": 14,
+          "played": 9,
           "wins": 4,
-          "draws": 3,
-          "losses": 1,
-          "gf": 20,
-          "ga": 7,
-          "gd": 13
+          "draws": 2,
+          "losses": 3,
+          "gf": 22,
+          "ga": 11,
+          "gd": 11
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Ad Poiares",
           "points": 13,
           "played": 8,
@@ -5799,7 +5811,7 @@
           "gd": -3
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Gd Sourense",
           "points": 13,
           "played": 8,
@@ -5811,7 +5823,7 @@
           "gd": 2
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Gd Tourizense",
           "points": 12,
           "played": 8,
@@ -5821,18 +5833,6 @@
           "gf": 13,
           "ga": 10,
           "gd": 3
-        },
-        {
-          "pos": 7,
-          "team": "Ud Tocha",
-          "points": 11,
-          "played": 8,
-          "wins": 3,
-          "draws": 2,
-          "losses": 3,
-          "gf": 16,
-          "ga": 9,
-          "gd": 7
         },
         {
           "pos": 8,
@@ -5860,30 +5860,18 @@
         },
         {
           "pos": 10,
-          "team": "União Fc",
-          "points": 9,
-          "played": 8,
+          "team": "Cd Lousanense",
+          "points": 10,
+          "played": 9,
           "wins": 2,
-          "draws": 3,
+          "draws": 4,
           "losses": 3,
-          "gf": 13,
-          "ga": 11,
-          "gd": 2
+          "gf": 9,
+          "ga": 13,
+          "gd": -4
         },
         {
           "pos": 11,
-          "team": "Gd Cova-Gala",
-          "points": 9,
-          "played": 8,
-          "wins": 2,
-          "draws": 3,
-          "losses": 3,
-          "gf": 12,
-          "ga": 15,
-          "gd": -3
-        },
-        {
-          "pos": 12,
           "team": "Gr Vigor Mocidade",
           "points": 9,
           "played": 8,
@@ -5895,27 +5883,39 @@
           "gd": 1
         },
         {
-          "pos": 13,
-          "team": "Cd Lousanense",
+          "pos": 12,
+          "team": "União Fc",
           "points": 9,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 3,
-          "losses": 3,
-          "gf": 7,
-          "ga": 11,
-          "gd": -4
+          "losses": 4,
+          "gf": 14,
+          "ga": 15,
+          "gd": -1
+        },
+        {
+          "pos": 13,
+          "team": "Gd Cova-Gala",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "losses": 4,
+          "gf": 14,
+          "ga": 21,
+          "gd": -7
         },
         {
           "pos": 14,
           "team": "Acr Seixo Mira",
-          "points": 7,
-          "played": 8,
+          "points": 8,
+          "played": 9,
           "wins": 2,
-          "draws": 1,
+          "draws": 2,
           "losses": 5,
-          "gf": 10,
-          "ga": 15,
+          "gf": 12,
+          "ga": 17,
           "gd": -5
         },
         {
@@ -6216,85 +6216,85 @@
           "pos": 5,
           "team": "Uc Eirense",
           "points": 13,
-          "played": 8,
+          "played": 9,
           "wins": 4,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "gf": 20,
-          "ga": 13,
-          "gd": 7
+          "ga": 14,
+          "gd": 6
         },
         {
           "pos": 6,
           "team": "Gd Moinhos",
           "points": 12,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 3,
-          "losses": 2,
+          "losses": 3,
           "gf": 19,
-          "ga": 10,
-          "gd": 9
+          "ga": 11,
+          "gd": 8
         },
         {
           "pos": 7,
-          "team": "Cl. Condeixa",
-          "points": 10,
-          "played": 6,
-          "wins": 3,
-          "draws": 1,
-          "losses": 2,
-          "gf": 16,
-          "ga": 9,
-          "gd": 7
+          "team": "Febres Sc",
+          "points": 12,
+          "played": 8,
+          "wins": 4,
+          "draws": 0,
+          "losses": 4,
+          "gf": 21,
+          "ga": 12,
+          "gd": 9
         },
         {
           "pos": 8,
-          "team": "Febres Sc",
-          "points": 9,
-          "played": 7,
+          "team": "Mocidade Fc",
+          "points": 11,
+          "played": 8,
           "wins": 3,
-          "draws": 0,
-          "losses": 4,
-          "gf": 19,
+          "draws": 2,
+          "losses": 3,
+          "gf": 12,
           "ga": 12,
-          "gd": 7
+          "gd": 0
         },
         {
           "pos": 9,
-          "team": "Mocidade Fc",
-          "points": 8,
+          "team": "Cl. Condeixa",
+          "points": 10,
           "played": 7,
-          "wins": 2,
-          "draws": 2,
+          "wins": 3,
+          "draws": 1,
           "losses": 3,
-          "gf": 11,
-          "ga": 12,
-          "gd": -1
+          "gf": 16,
+          "ga": 11,
+          "gd": 5
         },
         {
           "pos": 10,
-          "team": "União 1919",
-          "points": 7,
-          "played": 6,
-          "wins": 2,
+          "team": "Cd Carapinheirense",
+          "points": 10,
+          "played": 7,
+          "wins": 3,
           "draws": 1,
           "losses": 3,
-          "gf": 6,
-          "ga": 10,
-          "gd": -4
+          "gf": 11,
+          "ga": 14,
+          "gd": -3
         },
         {
           "pos": 11,
-          "team": "Cd Carapinheirense",
+          "team": "União 1919",
           "points": 7,
-          "played": 6,
+          "played": 7,
           "wins": 2,
           "draws": 1,
-          "losses": 3,
-          "gf": 10,
-          "ga": 14,
-          "gd": -4
+          "losses": 4,
+          "gf": 6,
+          "ga": 12,
+          "gd": -6
         },
         {
           "pos": 12,
@@ -6322,6 +6322,18 @@
         },
         {
           "pos": 14,
+          "team": "Ud Tocha",
+          "points": 4,
+          "played": 7,
+          "wins": 1,
+          "draws": 1,
+          "losses": 5,
+          "gf": 4,
+          "ga": 16,
+          "gd": -12
+        },
+        {
+          "pos": 15,
           "team": "Ca Gândaras",
           "points": 3,
           "played": 7,
@@ -6331,18 +6343,6 @@
           "gf": 1,
           "ga": 35,
           "gd": -34
-        },
-        {
-          "pos": 15,
-          "team": "Ud Tocha",
-          "points": 1,
-          "played": 6,
-          "wins": 0,
-          "draws": 1,
-          "losses": 5,
-          "gf": 2,
-          "ga": 16,
-          "gd": -14
         },
         {
           "pos": 16,
@@ -6379,6 +6379,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Calipolense Cd Vila Viçosa",
+          "points": 20,
+          "played": 8,
+          "wins": 6,
+          "draws": 2,
+          "losses": 0,
+          "gf": 27,
+          "ga": 5,
+          "gd": 22
+        },
+        {
+          "pos": 2,
           "team": "Gcd S. Bartolomeu Outeiro",
           "points": 19,
           "played": 7,
@@ -6390,28 +6402,16 @@
           "gd": 24
         },
         {
-          "pos": 2,
-          "team": "Calipolense Cd Vila Viçosa",
-          "points": 17,
-          "played": 7,
-          "wins": 5,
-          "draws": 2,
-          "losses": 0,
-          "gf": 25,
-          "ga": 4,
-          "gd": 21
-        },
-        {
           "pos": 3,
           "team": "Cf Estremoz",
           "points": 15,
-          "played": 6,
+          "played": 7,
           "wins": 5,
           "draws": 0,
-          "losses": 1,
-          "gf": 23,
-          "ga": 4,
-          "gd": 19
+          "losses": 2,
+          "gf": 24,
+          "ga": 6,
+          "gd": 18
         },
         {
           "pos": 4,
@@ -6440,14 +6440,14 @@
         {
           "pos": 6,
           "team": "Gd S. Manços",
-          "points": 8,
-          "played": 6,
-          "wins": 2,
+          "points": 11,
+          "played": 7,
+          "wins": 3,
           "draws": 2,
           "losses": 2,
-          "gf": 17,
+          "gf": 21,
           "ga": 12,
-          "gd": 5
+          "gd": 9
         },
         {
           "pos": 7,
@@ -6463,27 +6463,27 @@
         },
         {
           "pos": 8,
-          "team": "Cc Corval",
-          "points": 3,
-          "played": 6,
-          "wins": 1,
+          "team": "Sc Arcoense \"B\"",
+          "points": 6,
+          "played": 8,
+          "wins": 2,
           "draws": 0,
-          "losses": 5,
-          "gf": 7,
-          "ga": 22,
-          "gd": -15
+          "losses": 6,
+          "gf": 5,
+          "ga": 25,
+          "gd": -20
         },
         {
           "pos": 9,
-          "team": "Sc Arcoense \"B\"",
+          "team": "Cc Corval",
           "points": 3,
           "played": 7,
           "wins": 1,
           "draws": 0,
           "losses": 6,
-          "gf": 4,
-          "ga": 25,
-          "gd": -21
+          "gf": 7,
+          "ga": 23,
+          "gd": -16
         },
         {
           "pos": 10,
@@ -6501,13 +6501,13 @@
           "pos": 11,
           "team": "Gdc Oriolenses",
           "points": 0,
-          "played": 6,
+          "played": 7,
           "wins": 0,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "gf": 5,
-          "ga": 21,
-          "gd": -16
+          "ga": 25,
+          "gd": -20
         }
       ]
     },
@@ -9302,170 +9302,170 @@
         {
           "pos": 1,
           "team": "Csd Câmara De Lobos",
+          "points": 16,
+          "played": 6,
+          "wins": 5,
+          "draws": 1,
+          "losses": 0,
+          "gf": 16,
+          "ga": 8,
+          "gd": 8
+        },
+        {
+          "pos": 2,
+          "team": "Choupana Fc",
           "points": 13,
           "played": 5,
           "wins": 4,
           "draws": 1,
           "losses": 0,
-          "gf": 12,
-          "ga": 8,
-          "gd": 4
-        },
-        {
-          "pos": 2,
-          "team": "Choupana Fc",
-          "points": 10,
-          "played": 4,
-          "wins": 3,
-          "draws": 1,
-          "losses": 0,
-          "gf": 17,
+          "gf": 18,
           "ga": 7,
-          "gd": 10
+          "gd": 11
         },
         {
           "pos": 3,
-          "team": "Sporting Cm",
-          "points": 10,
-          "played": 5,
-          "wins": 3,
+          "team": "Grc Canicense",
+          "points": 13,
+          "played": 6,
+          "wins": 4,
           "draws": 1,
           "losses": 1,
-          "gf": 17,
-          "ga": 8,
-          "gd": 9
+          "gf": 16,
+          "ga": 11,
+          "gd": 5
         },
         {
           "pos": 4,
-          "team": "Grc Canicense",
-          "points": 10,
-          "played": 5,
+          "team": "Ad Machico \"B\"",
+          "points": 11,
+          "played": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
-          "gf": 12,
-          "ga": 9,
-          "gd": 3
+          "gf": 16,
+          "ga": 14,
+          "gd": 2
         },
         {
           "pos": 5,
-          "team": "Gd Estreito",
-          "points": 10,
-          "played": 5,
+          "team": "Acd São Vicente \"B\"",
+          "points": 11,
+          "played": 6,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 1,
-          "gf": 18,
-          "ga": 8,
-          "gd": 10
+          "gf": 9,
+          "ga": 7,
+          "gd": 2
         },
         {
           "pos": 6,
-          "team": "Estrela Da Calheta Fc \"B\"",
-          "points": 9,
-          "played": 5,
+          "team": "Gd Estreito",
+          "points": 11,
+          "played": 6,
           "wins": 3,
-          "draws": 0,
-          "losses": 2,
-          "gf": 14,
-          "ga": 7,
-          "gd": 7
+          "draws": 2,
+          "losses": 1,
+          "gf": 19,
+          "ga": 9,
+          "gd": 10
         },
         {
           "pos": 7,
-          "team": "Ad Machico \"B\"",
-          "points": 8,
-          "played": 5,
-          "wins": 2,
-          "draws": 2,
-          "losses": 1,
-          "gf": 11,
-          "ga": 10,
-          "gd": 1
+          "team": "Sporting Cm",
+          "points": 10,
+          "played": 6,
+          "wins": 3,
+          "draws": 1,
+          "losses": 2,
+          "gf": 21,
+          "ga": 13,
+          "gd": 8
         },
         {
           "pos": 8,
-          "team": "Acd São Vicente \"B\"",
-          "points": 8,
-          "played": 5,
-          "wins": 2,
-          "draws": 2,
-          "losses": 1,
-          "gf": 7,
-          "ga": 7,
-          "gd": 0
+          "team": "Estrela Da Calheta Fc \"B\"",
+          "points": 10,
+          "played": 6,
+          "wins": 3,
+          "draws": 1,
+          "losses": 2,
+          "gf": 15,
+          "ga": 8,
+          "gd": 7
         },
         {
           "pos": 9,
-          "team": "Sc Santacruzense \"B\"",
-          "points": 5,
-          "played": 4,
-          "wins": 1,
-          "draws": 2,
-          "losses": 1,
-          "gf": 5,
-          "ga": 5,
-          "gd": 0
+          "team": "Cd Nacional \"B\"",
+          "points": 6,
+          "played": 6,
+          "wins": 2,
+          "draws": 0,
+          "losses": 4,
+          "gf": 6,
+          "ga": 8,
+          "gd": -2
         },
         {
           "pos": 10,
-          "team": "Cd Nacional \"B\"",
-          "points": 3,
+          "team": "Sc Santacruzense \"B\"",
+          "points": 5,
           "played": 5,
           "wins": 1,
-          "draws": 0,
-          "losses": 4,
-          "gf": 4,
-          "ga": 8,
-          "gd": -4
+          "draws": 2,
+          "losses": 2,
+          "gf": 5,
+          "ga": 6,
+          "gd": -1
         },
         {
           "pos": 11,
           "team": "Adrc \"Os Xavelhas\" \"B\"",
           "points": 3,
-          "played": 4,
+          "played": 5,
           "wins": 1,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "gf": 6,
-          "ga": 11,
-          "gd": -5
+          "ga": 13,
+          "gd": -7
         },
         {
           "pos": 12,
           "team": "Cd Carvalheiro",
           "points": 2,
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 2,
-          "losses": 3,
+          "losses": 4,
           "gf": 3,
-          "ga": 8,
-          "gd": -5
+          "ga": 10,
+          "gd": -7
         },
         {
           "pos": 13,
           "team": "Cs Marítimo Da Madeira",
           "points": 1,
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 1,
-          "losses": 4,
-          "gf": 4,
-          "ga": 13,
-          "gd": -9
+          "losses": 5,
+          "gf": 6,
+          "ga": 17,
+          "gd": -11
         },
         {
           "pos": 14,
           "team": "Ad \"Os Profetas\"",
           "points": 0,
-          "played": 4,
+          "played": 5,
           "wins": 0,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "gf": 2,
-          "ga": 23,
-          "gd": -21
+          "ga": 27,
+          "gd": -25
         }
       ]
     },
@@ -9490,6 +9490,18 @@
         },
         {
           "pos": 2,
+          "team": "Associação Aura",
+          "points": 3,
+          "played": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "gf": 3,
+          "ga": 1,
+          "gd": 2
+        },
+        {
+          "pos": 2,
           "team": "Grc Canicense",
           "points": 3,
           "played": 1,
@@ -9501,7 +9513,7 @@
           "gd": 2
         },
         {
-          "pos": 3,
+          "pos": 2,
           "team": "União Da Bola Fc",
           "points": 3,
           "played": 1,
@@ -9513,7 +9525,7 @@
           "gd": 1
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Cd Carvalheiro",
           "points": 1,
           "played": 1,
@@ -9525,7 +9537,7 @@
           "gd": 0
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Cf Caniçal",
           "points": 1,
           "played": 1,
@@ -9537,7 +9549,7 @@
           "gd": 0
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Ad Pontassolense",
           "points": 0,
           "played": 0,
@@ -9549,19 +9561,7 @@
           "gd": 0
         },
         {
-          "pos": 6,
-          "team": "Associação Aura",
-          "points": 0,
-          "played": 0,
-          "wins": 0,
-          "draws": 0,
-          "losses": 0,
-          "gf": 0,
-          "ga": 0,
-          "gd": 0
-        },
-        {
-          "pos": 6,
+          "pos": 7,
           "team": "Cd Ribeira Brava",
           "points": 0,
           "played": 0,
@@ -9573,7 +9573,7 @@
           "gd": 0
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Choupana Fc",
           "points": 0,
           "played": 0,
@@ -9585,7 +9585,7 @@
           "gd": 0
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Cs Juventude Gaula",
           "points": 0,
           "played": 0,
@@ -9597,19 +9597,7 @@
           "gd": 0
         },
         {
-          "pos": 6,
-          "team": "Sc Santacruzense",
-          "points": 0,
-          "played": 0,
-          "wins": 0,
-          "draws": 0,
-          "losses": 0,
-          "gf": 0,
-          "ga": 0,
-          "gd": 0
-        },
-        {
-          "pos": 12,
+          "pos": 11,
           "team": "Ad Machico",
           "points": 0,
           "played": 1,
@@ -9621,8 +9609,20 @@
           "gd": -1
         },
         {
-          "pos": 13,
+          "pos": 12,
           "team": "Cd Nacional",
+          "points": 0,
+          "played": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "gf": 1,
+          "ga": 3,
+          "gd": -2
+        },
+        {
+          "pos": 12,
+          "team": "Sc Santacruzense",
           "points": 0,
           "played": 1,
           "wins": 0,
@@ -10055,13 +10055,13 @@
         {
           "pos": 8,
           "team": "G.R.D. Rans",
-          "points": 12,
-          "played": 8,
+          "points": 13,
+          "played": 9,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 2,
-          "gf": 12,
-          "ga": 8,
+          "gf": 13,
+          "ga": 9,
           "gd": 4
         },
         {
@@ -10078,6 +10078,18 @@
         },
         {
           "pos": 10,
+          "team": "F.C. Vila Boa Bispo",
+          "points": 10,
+          "played": 9,
+          "wins": 3,
+          "draws": 1,
+          "losses": 5,
+          "gf": 16,
+          "ga": 18,
+          "gd": -2
+        },
+        {
+          "pos": 11,
           "team": "A.D. Freixo Cima",
           "points": 10,
           "played": 8,
@@ -10089,7 +10101,7 @@
           "gd": -2
         },
         {
-          "pos": 11,
+          "pos": 12,
           "team": "G.D. Livração",
           "points": 8,
           "played": 8,
@@ -10101,39 +10113,27 @@
           "gd": -1
         },
         {
-          "pos": 12,
+          "pos": 13,
           "team": "G.D.C. S. Salvador Castelões",
           "points": 8,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 2,
-          "losses": 4,
-          "gf": 7,
-          "ga": 13,
-          "gd": -6
-        },
-        {
-          "pos": 13,
-          "team": "F.C. Vila Boa Bispo",
-          "points": 7,
-          "played": 8,
-          "wins": 2,
-          "draws": 1,
           "losses": 5,
-          "gf": 12,
+          "gf": 8,
           "ga": 17,
-          "gd": -5
+          "gd": -9
         },
         {
           "pos": 14,
           "team": "U.F.C. Sousa",
-          "points": 5,
-          "played": 8,
+          "points": 6,
+          "played": 9,
           "wins": 1,
-          "draws": 2,
+          "draws": 3,
           "losses": 5,
-          "gf": 11,
-          "ga": 16,
+          "gf": 12,
+          "ga": 17,
           "gd": -5
         },
         {
@@ -10184,17 +10184,29 @@
         {
           "pos": 2,
           "team": "Folgosa Maia F.C.",
-          "points": 18,
-          "played": 8,
+          "points": 19,
+          "played": 9,
           "wins": 5,
-          "draws": 3,
+          "draws": 4,
           "losses": 0,
-          "gf": 15,
-          "ga": 9,
+          "gf": 17,
+          "ga": 11,
           "gd": 6
         },
         {
           "pos": 3,
+          "team": "C.R. Ataense",
+          "points": 18,
+          "played": 9,
+          "wins": 5,
+          "draws": 3,
+          "losses": 1,
+          "gf": 28,
+          "ga": 12,
+          "gd": 16
+        },
+        {
+          "pos": 4,
           "team": "S.C. Nun'álvares",
           "points": 16,
           "played": 8,
@@ -10206,7 +10218,7 @@
           "gd": 10
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "I.S.C. Sobreirense",
           "points": 15,
           "played": 8,
@@ -10218,31 +10230,31 @@
           "gd": 6
         },
         {
-          "pos": 5,
-          "team": "C.R. Ataense",
-          "points": 15,
-          "played": 8,
-          "wins": 4,
-          "draws": 3,
-          "losses": 1,
-          "gf": 24,
-          "ga": 12,
-          "gd": 12
-        },
-        {
           "pos": 6,
           "team": "C.D. Sobrado",
           "points": 14,
-          "played": 8,
+          "played": 9,
           "wins": 4,
           "draws": 2,
-          "losses": 2,
-          "gf": 18,
-          "ga": 8,
-          "gd": 10
+          "losses": 3,
+          "gf": 19,
+          "ga": 10,
+          "gd": 9
         },
         {
           "pos": 7,
+          "team": "U.S.C. Baltar",
+          "points": 13,
+          "played": 9,
+          "wins": 3,
+          "draws": 4,
+          "losses": 2,
+          "gf": 16,
+          "ga": 17,
+          "gd": -1
+        },
+        {
+          "pos": 8,
           "team": "Atl. C. Alfenense",
           "points": 12,
           "played": 8,
@@ -10254,28 +10266,16 @@
           "gd": 4
         },
         {
-          "pos": 8,
-          "team": "U.S.C. Baltar",
-          "points": 12,
-          "played": 8,
-          "wins": 3,
-          "draws": 3,
-          "losses": 2,
-          "gf": 14,
-          "ga": 15,
-          "gd": -1
-        },
-        {
           "pos": 9,
           "team": "Spg. C. Campo",
           "points": 11,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 2,
-          "losses": 3,
+          "losses": 4,
           "gf": 11,
-          "ga": 10,
-          "gd": 1
+          "ga": 14,
+          "gd": -3
         },
         {
           "pos": 10,
@@ -10303,6 +10303,18 @@
         },
         {
           "pos": 12,
+          "team": "F.C. Parada",
+          "points": 9,
+          "played": 9,
+          "wins": 2,
+          "draws": 3,
+          "losses": 4,
+          "gf": 13,
+          "ga": 15,
+          "gd": -2
+        },
+        {
+          "pos": 13,
           "team": "C.U.D. Leverense",
           "points": 8,
           "played": 8,
@@ -10312,18 +10324,6 @@
           "gf": 16,
           "ga": 17,
           "gd": -1
-        },
-        {
-          "pos": 13,
-          "team": "F.C. Parada",
-          "points": 6,
-          "played": 8,
-          "wins": 1,
-          "draws": 3,
-          "losses": 4,
-          "gf": 11,
-          "ga": 14,
-          "gd": -3
         },
         {
           "pos": 14,
@@ -10373,17 +10373,29 @@
         {
           "pos": 1,
           "team": "Spg. C. Arcozelo",
-          "points": 22,
-          "played": 8,
-          "wins": 7,
+          "points": 25,
+          "played": 9,
+          "wins": 8,
           "draws": 1,
           "losses": 0,
-          "gf": 23,
-          "ga": 8,
-          "gd": 15
+          "gf": 25,
+          "ga": 9,
+          "gd": 16
         },
         {
           "pos": 2,
+          "team": "G.D. Aldeia Nova",
+          "points": 20,
+          "played": 9,
+          "wins": 6,
+          "draws": 2,
+          "losses": 1,
+          "gf": 16,
+          "ga": 10,
+          "gd": 6
+        },
+        {
+          "pos": 3,
           "team": "Inter Milheirós F.C.",
           "points": 19,
           "played": 8,
@@ -10393,18 +10405,6 @@
           "gf": 12,
           "ga": 6,
           "gd": 6
-        },
-        {
-          "pos": 3,
-          "team": "G.D. Aldeia Nova",
-          "points": 17,
-          "played": 8,
-          "wins": 5,
-          "draws": 2,
-          "losses": 1,
-          "gf": 15,
-          "ga": 10,
-          "gd": 5
         },
         {
           "pos": 4,
@@ -10434,13 +10434,13 @@
           "pos": 6,
           "team": "C.F. Canelas 2010",
           "points": 12,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 3,
-          "losses": 2,
-          "gf": 13,
-          "ga": 9,
-          "gd": 4
+          "losses": 3,
+          "gf": 14,
+          "ga": 11,
+          "gd": 3
         },
         {
           "pos": 7,
@@ -10456,18 +10456,30 @@
         },
         {
           "pos": 8,
-          "team": "C.F. S. Félix Marinha",
+          "team": "Panteras Negras F.C.",
           "points": 11,
-          "played": 8,
-          "wins": 2,
-          "draws": 5,
-          "losses": 1,
-          "gf": 13,
-          "ga": 12,
-          "gd": 1
+          "played": 9,
+          "wins": 3,
+          "draws": 2,
+          "losses": 4,
+          "gf": 16,
+          "ga": 16,
+          "gd": 0
         },
         {
           "pos": 9,
+          "team": "C.F. S. Félix Marinha",
+          "points": 11,
+          "played": 9,
+          "wins": 2,
+          "draws": 5,
+          "losses": 2,
+          "gf": 13,
+          "ga": 13,
+          "gd": 0
+        },
+        {
+          "pos": 10,
           "team": "A.D.C. Balasar",
           "points": 10,
           "played": 8,
@@ -10479,19 +10491,19 @@
           "gd": 0
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "Os Lusitanos F.C. Stª Cruz",
           "points": 10,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 1,
-          "losses": 4,
-          "gf": 9,
-          "ga": 11,
-          "gd": -2
+          "losses": 5,
+          "gf": 10,
+          "ga": 14,
+          "gd": -4
         },
         {
-          "pos": 11,
+          "pos": 12,
           "team": "G.D. Águas Santas",
           "points": 10,
           "played": 8,
@@ -10501,18 +10513,6 @@
           "gf": 8,
           "ga": 14,
           "gd": -6
-        },
-        {
-          "pos": 12,
-          "team": "Panteras Negras F.C.",
-          "points": 8,
-          "played": 8,
-          "wins": 2,
-          "draws": 2,
-          "losses": 4,
-          "gf": 13,
-          "ga": 15,
-          "gd": -2
         },
         {
           "pos": 13,
@@ -10609,6 +10609,18 @@
         },
         {
           "pos": 4,
+          "team": "Gens S.C.",
+          "points": 18,
+          "played": 10,
+          "wins": 5,
+          "draws": 3,
+          "losses": 2,
+          "gf": 23,
+          "ga": 15,
+          "gd": 8
+        },
+        {
+          "pos": 5,
           "team": "F.C. Lixa",
           "points": 18,
           "played": 9,
@@ -10618,18 +10630,6 @@
           "gf": 18,
           "ga": 13,
           "gd": 5
-        },
-        {
-          "pos": 5,
-          "team": "Gens S.C.",
-          "points": 17,
-          "played": 9,
-          "wins": 5,
-          "draws": 2,
-          "losses": 2,
-          "gf": 20,
-          "ga": 12,
-          "gd": 8
         },
         {
           "pos": 6,
@@ -10646,13 +10646,13 @@
         {
           "pos": 7,
           "team": "A.D.C. Várzea Douro",
-          "points": 14,
-          "played": 9,
+          "points": 15,
+          "played": 10,
           "wins": 3,
-          "draws": 5,
+          "draws": 6,
           "losses": 1,
-          "gf": 11,
-          "ga": 7,
+          "gf": 14,
+          "ga": 10,
           "gd": 4
         },
         {
@@ -10670,13 +10670,13 @@
         {
           "pos": 9,
           "team": "F.C. Termas S. Vicente 2020",
-          "points": 12,
-          "played": 9,
+          "points": 13,
+          "played": 10,
           "wins": 3,
-          "draws": 3,
+          "draws": 4,
           "losses": 3,
-          "gf": 13,
-          "ga": 13,
+          "gf": 14,
+          "ga": 14,
           "gd": 0
         },
         {
@@ -10694,13 +10694,13 @@
         {
           "pos": 11,
           "team": "F.C. Vilarinho",
-          "points": 9,
-          "played": 9,
+          "points": 10,
+          "played": 10,
           "wins": 2,
-          "draws": 3,
+          "draws": 4,
           "losses": 4,
-          "gf": 6,
-          "ga": 9,
+          "gf": 7,
+          "ga": 10,
           "gd": -3
         },
         {
@@ -10775,14 +10775,14 @@
         {
           "pos": 1,
           "team": "Valadares Gaia F.C. - Sad",
-          "points": 24,
-          "played": 9,
-          "wins": 8,
+          "points": 27,
+          "played": 10,
+          "wins": 9,
           "draws": 0,
           "losses": 1,
-          "gf": 16,
-          "ga": 2,
-          "gd": 14
+          "gf": 18,
+          "ga": 3,
+          "gd": 15
         },
         {
           "pos": 2,
@@ -10798,6 +10798,18 @@
         },
         {
           "pos": 3,
+          "team": "C.D. Candal",
+          "points": 20,
+          "played": 10,
+          "wins": 6,
+          "draws": 2,
+          "losses": 2,
+          "gf": 18,
+          "ga": 13,
+          "gd": 5
+        },
+        {
+          "pos": 4,
           "team": "Desp. Leça Balio",
           "points": 19,
           "played": 9,
@@ -10809,28 +10821,16 @@
           "gd": 12
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "A.R.D.C. Gondim Maia",
           "points": 19,
-          "played": 9,
+          "played": 10,
           "wins": 6,
           "draws": 1,
-          "losses": 2,
-          "gf": 18,
-          "ga": 11,
-          "gd": 7
-        },
-        {
-          "pos": 5,
-          "team": "C.D. Candal",
-          "points": 17,
-          "played": 9,
-          "wins": 5,
-          "draws": 2,
-          "losses": 2,
-          "gf": 15,
-          "ga": 12,
-          "gd": 3
+          "losses": 3,
+          "gf": 19,
+          "ga": 14,
+          "gd": 5
         },
         {
           "pos": 6,
@@ -10896,13 +10896,13 @@
           "pos": 11,
           "team": "C.F. Oliveira Douro",
           "points": 11,
-          "played": 9,
+          "played": 10,
           "wins": 3,
           "draws": 2,
-          "losses": 4,
-          "gf": 15,
-          "ga": 17,
-          "gd": -2
+          "losses": 5,
+          "gf": 16,
+          "ga": 19,
+          "gd": -3
         },
         {
           "pos": 12,
@@ -10976,14 +10976,14 @@
         {
           "pos": 1,
           "team": "A.D. Marco 09 \"B\" - Sad",
-          "points": 19,
-          "played": 7,
-          "wins": 6,
+          "points": 22,
+          "played": 8,
+          "wins": 7,
           "draws": 1,
           "losses": 0,
-          "gf": 31,
+          "gf": 32,
           "ga": 9,
-          "gd": 22
+          "gd": 23
         },
         {
           "pos": 2,
@@ -11025,16 +11025,28 @@
           "pos": 5,
           "team": "S.C. Salvadorense",
           "points": 16,
-          "played": 7,
+          "played": 8,
           "wins": 5,
           "draws": 1,
-          "losses": 1,
+          "losses": 2,
           "gf": 20,
-          "ga": 10,
-          "gd": 10
+          "ga": 11,
+          "gd": 9
         },
         {
           "pos": 6,
+          "team": "A.D. Várzea F.C. \"B\"",
+          "points": 13,
+          "played": 9,
+          "wins": 4,
+          "draws": 1,
+          "losses": 4,
+          "gf": 13,
+          "ga": 15,
+          "gd": -2
+        },
+        {
+          "pos": 7,
           "team": "C.C.R.D. Águias Figueiras",
           "points": 12,
           "played": 7,
@@ -11046,7 +11058,7 @@
           "gd": 2
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "A.D.R. Aveleda",
           "points": 11,
           "played": 7,
@@ -11056,18 +11068,6 @@
           "gf": 17,
           "ga": 10,
           "gd": 7
-        },
-        {
-          "pos": 8,
-          "team": "A.D. Várzea F.C. \"B\"",
-          "points": 10,
-          "played": 8,
-          "wins": 3,
-          "draws": 1,
-          "losses": 4,
-          "gf": 10,
-          "ga": 15,
-          "gd": -5
         },
         {
           "pos": 9,
@@ -11097,13 +11097,13 @@
           "pos": 11,
           "team": "F.C. Lixa \"B\"",
           "points": 3,
-          "played": 7,
+          "played": 8,
           "wins": 1,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "gf": 4,
-          "ga": 19,
-          "gd": -15
+          "ga": 22,
+          "gd": -18
         },
         {
           "pos": 12,
@@ -11330,26 +11330,26 @@
         {
           "pos": 1,
           "team": "Ud S. Mamede",
-          "points": 18,
-          "played": 8,
-          "wins": 5,
+          "points": 21,
+          "played": 9,
+          "wins": 6,
           "draws": 3,
           "losses": 0,
-          "gf": 24,
-          "ga": 5,
-          "gd": 19
+          "gf": 27,
+          "ga": 6,
+          "gd": 21
         },
         {
           "pos": 2,
           "team": "G.D.C. Ferreira",
-          "points": 16,
-          "played": 8,
-          "wins": 5,
+          "points": 19,
+          "played": 9,
+          "wins": 6,
           "draws": 1,
           "losses": 2,
-          "gf": 14,
+          "gf": 17,
           "ga": 8,
-          "gd": 6
+          "gd": 9
         },
         {
           "pos": 3,
@@ -11427,13 +11427,13 @@
           "pos": 9,
           "team": "C.D.C. Codessos",
           "points": 11,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 2,
-          "losses": 3,
-          "gf": 21,
-          "ga": 23,
-          "gd": -2
+          "losses": 4,
+          "gf": 22,
+          "ga": 26,
+          "gd": -4
         },
         {
           "pos": 10,
@@ -11475,13 +11475,13 @@
           "pos": 13,
           "team": "F.C. Termas S. Vicente 2020 \"B\"",
           "points": 1,
-          "played": 8,
+          "played": 9,
           "wins": 0,
           "draws": 1,
-          "losses": 7,
+          "losses": 8,
           "gf": 6,
-          "ga": 28,
-          "gd": -22
+          "ga": 31,
+          "gd": -25
         },
         {
           "pos": 14,
@@ -11506,27 +11506,27 @@
       "standings": [
         {
           "pos": 1,
-          "team": "A.D.R. S. Pedro Fins",
-          "points": 16,
-          "played": 7,
-          "wins": 5,
+          "team": "Moc. Sangemil Atl. C.",
+          "points": 19,
+          "played": 8,
+          "wins": 6,
           "draws": 1,
           "losses": 1,
-          "gf": 22,
-          "ga": 9,
-          "gd": 13
+          "gf": 24,
+          "ga": 10,
+          "gd": 14
         },
         {
           "pos": 2,
-          "team": "Moc. Sangemil Atl. C.",
+          "team": "A.D.R. S. Pedro Fins",
           "points": 16,
-          "played": 7,
+          "played": 8,
           "wins": 5,
           "draws": 1,
-          "losses": 1,
-          "gf": 21,
-          "ga": 9,
-          "gd": 12
+          "losses": 2,
+          "gf": 24,
+          "ga": 13,
+          "gd": 11
         },
         {
           "pos": 3,
@@ -11554,18 +11554,42 @@
         },
         {
           "pos": 5,
-          "team": "U. Nogueirense Fc \"B\"",
-          "points": 13,
+          "team": "F.C. Maia Lidador \"B\"",
+          "points": 14,
           "played": 8,
           "wins": 4,
-          "draws": 1,
-          "losses": 3,
-          "gf": 14,
-          "ga": 18,
-          "gd": -4
+          "draws": 2,
+          "losses": 2,
+          "gf": 20,
+          "ga": 14,
+          "gd": 6
         },
         {
           "pos": 6,
+          "team": "U. Nogueirense Fc \"B\"",
+          "points": 13,
+          "played": 9,
+          "wins": 4,
+          "draws": 1,
+          "losses": 4,
+          "gf": 15,
+          "ga": 21,
+          "gd": -6
+        },
+        {
+          "pos": 7,
+          "team": "Leões Valboenses F.C.",
+          "points": 13,
+          "played": 9,
+          "wins": 4,
+          "draws": 1,
+          "losses": 4,
+          "gf": 21,
+          "ga": 20,
+          "gd": 1
+        },
+        {
+          "pos": 8,
           "team": "Juventus Triana F.C.",
           "points": 12,
           "played": 7,
@@ -11577,19 +11601,7 @@
           "gd": 8
         },
         {
-          "pos": 7,
-          "team": "F.C. Maia Lidador \"B\"",
-          "points": 11,
-          "played": 7,
-          "wins": 3,
-          "draws": 2,
-          "losses": 2,
-          "gf": 15,
-          "ga": 12,
-          "gd": 3
-        },
-        {
-          "pos": 8,
+          "pos": 9,
           "team": "F.C. S. Romão",
           "points": 11,
           "played": 8,
@@ -11601,28 +11613,16 @@
           "gd": -3
         },
         {
-          "pos": 9,
-          "team": "Leões Valboenses F.C.",
-          "points": 10,
-          "played": 8,
-          "wins": 3,
-          "draws": 1,
-          "losses": 4,
-          "gf": 17,
-          "ga": 18,
-          "gd": -1
-        },
-        {
           "pos": 10,
           "team": "C.D. Flamengo",
           "points": 6,
-          "played": 7,
+          "played": 8,
           "wins": 2,
           "draws": 0,
-          "losses": 5,
-          "gf": 12,
-          "ga": 22,
-          "gd": -10
+          "losses": 6,
+          "gf": 14,
+          "ga": 27,
+          "gd": -13
         },
         {
           "pos": 11,
@@ -11836,39 +11836,39 @@
       "standings": [
         {
           "pos": 1,
-          "team": "Aparecida F.C.",
-          "points": 25,
-          "played": 11,
+          "team": "A.D. Baião - Sad",
+          "points": 27,
+          "played": 12,
           "wins": 8,
-          "draws": 1,
-          "losses": 2,
-          "gf": 24,
+          "draws": 3,
+          "losses": 1,
+          "gf": 26,
           "ga": 12,
-          "gd": 12
+          "gd": 14
         },
         {
           "pos": 2,
-          "team": "A.D. Baião - Sad",
-          "points": 24,
-          "played": 11,
-          "wins": 7,
-          "draws": 3,
-          "losses": 1,
+          "team": "Aparecida F.C.",
+          "points": 25,
+          "played": 12,
+          "wins": 8,
+          "draws": 1,
+          "losses": 3,
           "gf": 24,
-          "ga": 12,
-          "gd": 12
+          "ga": 14,
+          "gd": 10
         },
         {
           "pos": 3,
           "team": "U. Nogueirense F.C.",
           "points": 24,
-          "played": 11,
+          "played": 12,
           "wins": 7,
           "draws": 3,
-          "losses": 1,
-          "gf": 24,
-          "ga": 14,
-          "gd": 10
+          "losses": 2,
+          "gf": 25,
+          "ga": 18,
+          "gd": 7
         },
         {
           "pos": 4,
@@ -11909,29 +11909,41 @@
         {
           "pos": 7,
           "team": "Ermesinde S.C. 1936",
-          "points": 16,
-          "played": 11,
+          "points": 17,
+          "played": 12,
           "wins": 4,
-          "draws": 4,
+          "draws": 5,
           "losses": 3,
-          "gf": 21,
-          "ga": 16,
+          "gf": 22,
+          "ga": 17,
           "gd": 5
         },
         {
           "pos": 8,
           "team": "Gondomar S.C.",
-          "points": 16,
-          "played": 11,
+          "points": 17,
+          "played": 12,
           "wins": 4,
-          "draws": 4,
+          "draws": 5,
           "losses": 3,
-          "gf": 16,
-          "ga": 12,
+          "gf": 17,
+          "ga": 13,
           "gd": 4
         },
         {
           "pos": 9,
+          "team": "Aliados F.C. Lordelo",
+          "points": 17,
+          "played": 12,
+          "wins": 5,
+          "draws": 2,
+          "losses": 5,
+          "gf": 22,
+          "ga": 20,
+          "gd": 2
+        },
+        {
+          "pos": 10,
           "team": "F.C. Foz - Sad",
           "points": 15,
           "played": 11,
@@ -11943,7 +11955,7 @@
           "gd": 4
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "S.C. Freamunde",
           "points": 15,
           "played": 11,
@@ -11952,18 +11964,6 @@
           "losses": 6,
           "gf": 19,
           "ga": 20,
-          "gd": -1
-        },
-        {
-          "pos": 11,
-          "team": "Aliados F.C. Lordelo",
-          "points": 14,
-          "played": 11,
-          "wins": 4,
-          "draws": 2,
-          "losses": 5,
-          "gf": 18,
-          "ga": 19,
           "gd": -1
         },
         {
@@ -13502,41 +13502,53 @@
         {
           "pos": 1,
           "team": "Sport Clube De Vila Real - Sduq, Lda",
-          "points": 34,
-          "played": 12,
-          "wins": 11,
+          "points": 37,
+          "played": 13,
+          "wins": 12,
           "draws": 1,
           "losses": 0,
-          "gf": 66,
-          "ga": 9,
-          "gd": 57
+          "gf": 69,
+          "ga": 10,
+          "gd": 59
         },
         {
           "pos": 2,
           "team": "Sc Régua",
-          "points": 32,
-          "played": 12,
-          "wins": 10,
+          "points": 35,
+          "played": 13,
+          "wins": 11,
           "draws": 2,
           "losses": 0,
-          "gf": 37,
-          "ga": 3,
-          "gd": 34
+          "gf": 39,
+          "ga": 4,
+          "gd": 35
         },
         {
           "pos": 3,
           "team": "Juv. Pedras Salgadas Adrc",
           "points": 28,
-          "played": 12,
+          "played": 13,
           "wins": 9,
           "draws": 1,
-          "losses": 2,
-          "gf": 38,
-          "ga": 7,
-          "gd": 31
+          "losses": 3,
+          "gf": 39,
+          "ga": 10,
+          "gd": 29
         },
         {
           "pos": 4,
+          "team": "Gd Cerva",
+          "points": 27,
+          "played": 13,
+          "wins": 9,
+          "draws": 0,
+          "losses": 4,
+          "gf": 30,
+          "ga": 17,
+          "gd": 13
+        },
+        {
+          "pos": 5,
           "team": "Gd Vilar Perdizes",
           "points": 25,
           "played": 12,
@@ -13548,31 +13560,31 @@
           "gd": 24
         },
         {
-          "pos": 5,
-          "team": "Gd Cerva",
-          "points": 24,
-          "played": 12,
-          "wins": 8,
-          "draws": 0,
-          "losses": 4,
-          "gf": 28,
-          "ga": 16,
-          "gd": 12
-        },
-        {
           "pos": 6,
           "team": "Sc Mesão Frio",
-          "points": 22,
-          "played": 12,
-          "wins": 7,
+          "points": 25,
+          "played": 13,
+          "wins": 8,
           "draws": 1,
           "losses": 4,
-          "gf": 34,
+          "gf": 37,
           "ga": 23,
-          "gd": 11
+          "gd": 14
         },
         {
           "pos": 7,
+          "team": "Sc Vila Pouca De Aguiar, Sad",
+          "points": 20,
+          "played": 12,
+          "wins": 6,
+          "draws": 2,
+          "losses": 4,
+          "gf": 23,
+          "ga": 10,
+          "gd": 13
+        },
+        {
+          "pos": 8,
           "team": "Gd Valpaços",
           "points": 20,
           "played": 12,
@@ -13584,7 +13596,7 @@
           "gd": 7
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Afc Sta. Marta Penaguião",
           "points": 18,
           "played": 12,
@@ -13596,7 +13608,7 @@
           "gd": 4
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Adc Constantim",
           "points": 18,
           "played": 12,
@@ -13606,18 +13618,6 @@
           "gf": 17,
           "ga": 21,
           "gd": -4
-        },
-        {
-          "pos": 10,
-          "team": "Sc Vila Pouca De Aguiar, Sad",
-          "points": 17,
-          "played": 11,
-          "wins": 5,
-          "draws": 2,
-          "losses": 4,
-          "gf": 16,
-          "ga": 10,
-          "gd": 6
         },
         {
           "pos": 11,
@@ -13647,13 +13647,13 @@
           "pos": 13,
           "team": "Sc Cumieira",
           "points": 15,
-          "played": 12,
+          "played": 13,
           "wins": 4,
           "draws": 3,
-          "losses": 5,
-          "gf": 15,
-          "ga": 24,
-          "gd": -9
+          "losses": 6,
+          "gf": 16,
+          "ga": 26,
+          "gd": -10
         },
         {
           "pos": 14,
@@ -13683,37 +13683,37 @@
           "pos": 16,
           "team": "Fc Fontelas",
           "points": 6,
-          "played": 12,
+          "played": 13,
           "wins": 2,
           "draws": 0,
-          "losses": 10,
+          "losses": 11,
           "gf": 13,
-          "ga": 44,
-          "gd": -31
+          "ga": 47,
+          "gd": -34
         },
         {
           "pos": 17,
           "team": "Vidago Fc",
           "points": 1,
-          "played": 12,
+          "played": 13,
           "wins": 0,
           "draws": 1,
-          "losses": 11,
-          "gf": 12,
-          "ga": 46,
-          "gd": -34
+          "losses": 12,
+          "gf": 13,
+          "ga": 48,
+          "gd": -35
         },
         {
           "pos": 18,
           "team": "Gdc Salto",
           "points": 0,
-          "played": 12,
+          "played": 13,
           "wins": 0,
           "draws": 0,
-          "losses": 12,
+          "losses": 13,
           "gf": 9,
-          "ga": 88,
-          "gd": -79
+          "ga": 95,
+          "gd": -86
         }
       ]
     },
@@ -14089,18 +14089,6 @@
       "standings": [
         {
           "pos": 1,
-          "team": "Sc Penalva Castelo",
-          "points": 23,
-          "played": 9,
-          "wins": 7,
-          "draws": 2,
-          "losses": 0,
-          "gf": 15,
-          "ga": 3,
-          "gd": 12
-        },
-        {
-          "pos": 2,
           "team": "Carvalhais Fc",
           "points": 23,
           "played": 10,
@@ -14109,6 +14097,18 @@
           "losses": 1,
           "gf": 18,
           "ga": 9,
+          "gd": 9
+        },
+        {
+          "pos": 1,
+          "team": "Sc Penalva Castelo",
+          "points": 23,
+          "played": 10,
+          "wins": 7,
+          "draws": 2,
+          "losses": 1,
+          "gf": 15,
+          "ga": 6,
           "gd": 9
         },
         {
@@ -14126,26 +14126,26 @@
         {
           "pos": 4,
           "team": "Cf Carregal Sal",
-          "points": 16,
-          "played": 9,
-          "wins": 4,
+          "points": 19,
+          "played": 10,
+          "wins": 5,
           "draws": 4,
           "losses": 1,
-          "gf": 17,
+          "gf": 20,
           "ga": 13,
-          "gd": 4
+          "gd": 7
         },
         {
           "pos": 5,
           "team": "Acdr Lamelas",
-          "points": 15,
-          "played": 7,
-          "wins": 4,
+          "points": 18,
+          "played": 8,
+          "wins": 5,
           "draws": 3,
           "losses": 0,
-          "gf": 15,
+          "gf": 19,
           "ga": 8,
-          "gd": 7
+          "gd": 11
         },
         {
           "pos": 6,
@@ -14223,13 +14223,13 @@
           "pos": 12,
           "team": "Cdr Moimenta Beira",
           "points": 8,
-          "played": 9,
+          "played": 10,
           "wins": 2,
           "draws": 2,
-          "losses": 5,
+          "losses": 6,
           "gf": 11,
-          "ga": 14,
-          "gd": -3
+          "ga": 18,
+          "gd": -7
         },
         {
           "pos": 13,
@@ -14290,39 +14290,39 @@
       "standings": [
         {
           "pos": 1,
-          "team": "Gd Oliveira Frades",
-          "points": 28,
-          "played": 10,
-          "wins": 9,
-          "draws": 1,
-          "losses": 0,
-          "gf": 35,
+          "team": "Assrd Vila Chã Sá",
+          "points": 30,
+          "played": 11,
+          "wins": 10,
+          "draws": 0,
+          "losses": 1,
+          "gf": 32,
           "ga": 9,
-          "gd": 26
+          "gd": 23
         },
         {
           "pos": 2,
-          "team": "Assrd Vila Chã Sá",
-          "points": 27,
-          "played": 10,
+          "team": "Sc Penalva Castelo",
+          "points": 28,
+          "played": 11,
           "wins": 9,
-          "draws": 0,
+          "draws": 1,
           "losses": 1,
-          "gf": 29,
-          "ga": 7,
-          "gd": 22
+          "gf": 45,
+          "ga": 15,
+          "gd": 30
         },
         {
           "pos": 3,
-          "team": "Sc Penalva Castelo",
-          "points": 25,
-          "played": 10,
-          "wins": 8,
+          "team": "Gd Oliveira Frades",
+          "points": 28,
+          "played": 11,
+          "wins": 9,
           "draws": 1,
           "losses": 1,
-          "gf": 43,
-          "ga": 14,
-          "gd": 29
+          "gf": 36,
+          "ga": 11,
+          "gd": 25
         },
         {
           "pos": 4,
@@ -14352,13 +14352,13 @@
           "pos": 6,
           "team": "O Crasto",
           "points": 14,
-          "played": 10,
+          "played": 11,
           "wins": 4,
           "draws": 2,
-          "losses": 4,
-          "gf": 24,
-          "ga": 23,
-          "gd": 1
+          "losses": 5,
+          "gf": 26,
+          "ga": 26,
+          "gd": 0
         },
         {
           "pos": 7,
@@ -14374,6 +14374,18 @@
         },
         {
           "pos": 8,
+          "team": "Adr Tarouquense",
+          "points": 10,
+          "played": 11,
+          "wins": 3,
+          "draws": 1,
+          "losses": 7,
+          "gf": 14,
+          "ga": 26,
+          "gd": -12
+        },
+        {
+          "pos": 9,
           "team": "Ud Sampedrense",
           "points": 9,
           "played": 10,
@@ -14385,52 +14397,40 @@
           "gd": -15
         },
         {
-          "pos": 9,
-          "team": "Cf Os Repesenses",
-          "points": 8,
-          "played": 10,
-          "wins": 2,
-          "draws": 2,
-          "losses": 6,
-          "gf": 20,
-          "ga": 30,
-          "gd": -10
-        },
-        {
           "pos": 10,
-          "team": "Adr Tarouquense",
-          "points": 7,
-          "played": 10,
-          "wins": 2,
-          "draws": 1,
-          "losses": 7,
-          "gf": 10,
-          "ga": 26,
-          "gd": -16
+          "team": "Sc Vale Açores",
+          "points": 9,
+          "played": 11,
+          "wins": 3,
+          "draws": 0,
+          "losses": 8,
+          "gf": 14,
+          "ga": 27,
+          "gd": -13
         },
         {
           "pos": 11,
-          "team": "Gd Mangualde",
-          "points": 7,
-          "played": 10,
+          "team": "Cf Os Repesenses",
+          "points": 8,
+          "played": 11,
           "wins": 2,
-          "draws": 1,
+          "draws": 2,
           "losses": 7,
-          "gf": 17,
-          "ga": 36,
-          "gd": -19
+          "gf": 22,
+          "ga": 33,
+          "gd": -11
         },
         {
           "pos": 12,
-          "team": "Sc Vale Açores",
-          "points": 6,
-          "played": 10,
+          "team": "Gd Mangualde",
+          "points": 7,
+          "played": 11,
           "wins": 2,
-          "draws": 0,
+          "draws": 1,
           "losses": 8,
-          "gf": 11,
-          "ga": 25,
-          "gd": -14
+          "gf": 17,
+          "ga": 40,
+          "gd": -23
         }
       ]
     }
