@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:50:22.100Z",
+  "updatedAt": "2026-11-29T15:09:08.762Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -1603,6 +1603,18 @@
         },
         {
           "pos": 2,
+          "team": "Ud Messinense",
+          "points": 19,
+          "played": 8,
+          "wins": 6,
+          "draws": 1,
+          "losses": 1,
+          "gf": 14,
+          "ga": 4,
+          "gd": 10
+        },
+        {
+          "pos": 3,
           "team": "Udr Sambrasense",
           "points": 18,
           "played": 8,
@@ -1611,18 +1623,6 @@
           "losses": 2,
           "gf": 22,
           "ga": 13,
-          "gd": 9
-        },
-        {
-          "pos": 3,
-          "team": "Ud Messinense",
-          "points": 16,
-          "played": 7,
-          "wins": 5,
-          "draws": 1,
-          "losses": 1,
-          "gf": 13,
-          "ga": 4,
           "gd": 9
         },
         {
@@ -1665,13 +1665,13 @@
           "pos": 7,
           "team": "Padernense Clube",
           "points": 12,
-          "played": 7,
+          "played": 8,
           "wins": 4,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "gf": 7,
-          "ga": 9,
-          "gd": -2
+          "ga": 10,
+          "gd": -3
         },
         {
           "pos": 8,
@@ -11944,18 +11944,30 @@
         },
         {
           "pos": 10,
-          "team": "F.C. Foz - Sad",
-          "points": 15,
-          "played": 11,
+          "team": "Spg. C. Coimbrões",
+          "points": 16,
+          "played": 12,
           "wins": 4,
-          "draws": 3,
+          "draws": 4,
           "losses": 4,
-          "gf": 17,
-          "ga": 13,
-          "gd": 4
+          "gf": 16,
+          "ga": 19,
+          "gd": -3
         },
         {
           "pos": 11,
+          "team": "F.C. Foz - Sad",
+          "points": 15,
+          "played": 12,
+          "wins": 4,
+          "draws": 3,
+          "losses": 5,
+          "gf": 18,
+          "ga": 15,
+          "gd": 3
+        },
+        {
+          "pos": 12,
           "team": "S.C. Freamunde",
           "points": 15,
           "played": 11,
@@ -11965,18 +11977,6 @@
           "gf": 19,
           "ga": 20,
           "gd": -1
-        },
-        {
-          "pos": 12,
-          "team": "Spg. C. Coimbrões",
-          "points": 13,
-          "played": 11,
-          "wins": 3,
-          "draws": 4,
-          "losses": 4,
-          "gf": 14,
-          "ga": 18,
-          "gd": -4
         },
         {
           "pos": 13,
