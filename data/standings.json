@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:53:48.878Z",
+  "updatedAt": "2026-12-03T17:03:06.018Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -241,6 +241,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Sporting Cp, Sad",
+          "points": 26,
+          "played": 12,
+          "wins": 8,
+          "draws": 2,
+          "losses": 2,
+          "gf": 19,
+          "ga": 10,
+          "gd": 9
+        },
+        {
+          "pos": 2,
           "team": "Lusitânia Lourosa Fc",
           "points": 25,
           "played": 12,
@@ -252,19 +264,19 @@
           "gd": 8
         },
         {
-          "pos": 1,
-          "team": "Sporting Cp, Sad",
-          "points": 25,
-          "played": 11,
-          "wins": 8,
-          "draws": 1,
+          "pos": 3,
+          "team": "Sl Benfica, Sad",
+          "points": 24,
+          "played": 12,
+          "wins": 7,
+          "draws": 3,
           "losses": 2,
-          "gf": 18,
-          "ga": 9,
-          "gd": 9
+          "gf": 16,
+          "ga": 8,
+          "gd": 8
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "F.C. Penafiel - Sad",
           "points": 23,
           "played": 12,
@@ -274,18 +286,6 @@
           "gf": 23,
           "ga": 12,
           "gd": 11
-        },
-        {
-          "pos": 4,
-          "team": "Sl Benfica, Sad",
-          "points": 21,
-          "played": 11,
-          "wins": 6,
-          "draws": 3,
-          "losses": 2,
-          "gf": 14,
-          "ga": 8,
-          "gd": 6
         },
         {
           "pos": 5,
@@ -336,15 +336,15 @@
           "gd": 2
         },
         {
-          "pos": 9,
+          "pos": 6,
           "team": "Ud Leiria, Sad",
-          "points": 17,
-          "played": 11,
+          "points": 18,
+          "played": 12,
           "wins": 5,
-          "draws": 2,
+          "draws": 3,
           "losses": 4,
-          "gf": 16,
-          "ga": 14,
+          "gf": 17,
+          "ga": 15,
           "gd": 2
         },
         {
@@ -375,13 +375,13 @@
           "pos": 12,
           "team": "Avs - Futebol Sad",
           "points": 14,
-          "played": 11,
+          "played": 12,
           "wins": 3,
           "draws": 5,
-          "losses": 3,
+          "losses": 4,
           "gf": 16,
-          "ga": 15,
-          "gd": 1
+          "ga": 17,
+          "gd": -1
         },
         {
           "pos": 13,
@@ -6167,14 +6167,14 @@
         {
           "pos": 1,
           "team": "Cd Lousanense",
-          "points": 24,
-          "played": 8,
-          "wins": 8,
+          "points": 27,
+          "played": 9,
+          "wins": 9,
           "draws": 0,
           "losses": 0,
-          "gf": 31,
-          "ga": 5,
-          "gd": 26
+          "gf": 35,
+          "ga": 6,
+          "gd": 29
         },
         {
           "pos": 2,
@@ -6228,13 +6228,13 @@
           "pos": 6,
           "team": "Gd Moinhos",
           "points": 12,
-          "played": 9,
+          "played": 10,
           "wins": 3,
           "draws": 3,
-          "losses": 3,
-          "gf": 19,
-          "ga": 11,
-          "gd": 8
+          "losses": 4,
+          "gf": 20,
+          "ga": 15,
+          "gd": 5
         },
         {
           "pos": 7,
@@ -6346,7 +6346,7 @@
         },
         {
           "pos": 16,
-          "team": "Ad Ala-Arriba (DS)",
+          "team": "Ac Montemorense (DS)",
           "points": 0,
           "played": 0,
           "wins": 0,
@@ -6357,8 +6357,8 @@
           "gd": 0
         },
         {
-          "pos": 17,
-          "team": "Ac Montemorense (DS)",
+          "pos": 16,
+          "team": "Ad Ala-Arriba (DS)",
           "points": 0,
           "played": 0,
           "wins": 0,
@@ -8819,13 +8819,13 @@
         {
           "pos": 5,
           "team": "Estoril Praia",
-          "points": 15,
-          "played": 8,
+          "points": 16,
+          "played": 9,
           "wins": 4,
-          "draws": 3,
+          "draws": 4,
           "losses": 1,
-          "gf": 13,
-          "ga": 7,
+          "gf": 14,
+          "ga": 8,
           "gd": 6
         },
         {
@@ -8855,13 +8855,13 @@
         {
           "pos": 8,
           "team": "Talaíde",
-          "points": 10,
-          "played": 8,
+          "points": 11,
+          "played": 9,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 4,
-          "gf": 19,
-          "ga": 19,
+          "gf": 20,
+          "ga": 20,
           "gd": 0
         },
         {
