@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T09:31:23.510Z",
+  "updatedAt": "2026-12-04T20:22:45.119Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -9478,6 +9478,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Cf Caniçal",
+          "points": 4,
+          "played": 2,
+          "wins": 1,
+          "draws": 1,
+          "losses": 0,
+          "gf": 3,
+          "ga": 2,
+          "gd": 1
+        },
+        {
+          "pos": 2,
           "team": "Ad Porto Da Cruz",
           "points": 3,
           "played": 1,
@@ -9489,7 +9501,7 @@
           "gd": 4
         },
         {
-          "pos": 2,
+          "pos": 3,
           "team": "Cs Juventude Gaula",
           "points": 3,
           "played": 1,
@@ -9501,7 +9513,7 @@
           "gd": 3
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "Associação Aura",
           "points": 3,
           "played": 1,
@@ -9513,7 +9525,7 @@
           "gd": 2
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "Grc Canicense",
           "points": 3,
           "played": 1,
@@ -9525,7 +9537,7 @@
           "gd": 2
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "União Da Bola Fc",
           "points": 3,
           "played": 1,
@@ -9537,7 +9549,7 @@
           "gd": 1
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Cd Carvalheiro",
           "points": 1,
           "played": 1,
@@ -9549,16 +9561,16 @@
           "gd": 0
         },
         {
-          "pos": 6,
-          "team": "Cf Caniçal",
-          "points": 1,
+          "pos": 8,
+          "team": "Ad Machico",
+          "points": 0,
           "played": 1,
           "wins": 0,
-          "draws": 1,
-          "losses": 0,
-          "gf": 2,
-          "ga": 2,
-          "gd": 0
+          "draws": 0,
+          "losses": 1,
+          "gf": 0,
+          "ga": 1,
+          "gd": -1
         },
         {
           "pos": 8,
@@ -9574,30 +9586,6 @@
         },
         {
           "pos": 8,
-          "team": "Choupana Fc",
-          "points": 0,
-          "played": 0,
-          "wins": 0,
-          "draws": 0,
-          "losses": 0,
-          "gf": 0,
-          "ga": 0,
-          "gd": 0
-        },
-        {
-          "pos": 10,
-          "team": "Ad Machico",
-          "points": 0,
-          "played": 1,
-          "wins": 0,
-          "draws": 0,
-          "losses": 1,
-          "gf": 0,
-          "ga": 1,
-          "gd": -1
-        },
-        {
-          "pos": 11,
           "team": "Cd Nacional",
           "points": 0,
           "played": 1,
@@ -9609,7 +9597,19 @@
           "gd": -2
         },
         {
-          "pos": 11,
+          "pos": 8,
+          "team": "Choupana Fc",
+          "points": 0,
+          "played": 1,
+          "wins": 0,
+          "draws": 0,
+          "losses": 1,
+          "gf": 0,
+          "ga": 1,
+          "gd": -1
+        },
+        {
+          "pos": 8,
           "team": "Sc Santacruzense",
           "points": 0,
           "played": 1,
