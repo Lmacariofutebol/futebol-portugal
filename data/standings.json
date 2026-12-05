@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:46:57.416Z",
+  "updatedAt": "2026-12-05T11:31:58.150Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -492,13 +492,13 @@
         {
           "pos": 3,
           "team": "Ad Marco 09 Sad",
-          "points": 15,
-          "played": 10,
+          "points": 16,
+          "played": 11,
           "wins": 4,
-          "draws": 3,
+          "draws": 4,
           "losses": 3,
-          "gf": 10,
-          "ga": 9,
+          "gf": 11,
+          "ga": 10,
           "gd": 1
         },
         {
@@ -515,14 +515,14 @@
         },
         {
           "pos": 5,
-          "team": "Sc Vianense Sad",
-          "points": 12,
-          "played": 10,
-          "wins": 2,
-          "draws": 6,
-          "losses": 2,
-          "gf": 13,
-          "ga": 14,
+          "team": "Varzim Sc Sduq",
+          "points": 13,
+          "played": 11,
+          "wins": 4,
+          "draws": 1,
+          "losses": 6,
+          "gf": 14,
+          "ga": 15,
           "gd": -1
         },
         {
@@ -539,6 +539,18 @@
         },
         {
           "pos": 7,
+          "team": "Sc Vianense Sad",
+          "points": 12,
+          "played": 10,
+          "wins": 2,
+          "draws": 6,
+          "losses": 2,
+          "gf": 13,
+          "ga": 14,
+          "gd": -1
+        },
+        {
+          "pos": 8,
           "team": "Vitória Sc Sad \"B\"",
           "points": 12,
           "played": 10,
@@ -548,18 +560,6 @@
           "gf": 12,
           "ga": 11,
           "gd": 1
-        },
-        {
-          "pos": 8,
-          "team": "Varzim Sc Sduq",
-          "points": 12,
-          "played": 10,
-          "wins": 4,
-          "draws": 0,
-          "losses": 6,
-          "gf": 13,
-          "ga": 14,
-          "gd": -1
         },
         {
           "pos": 9,
