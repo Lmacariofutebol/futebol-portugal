@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T03:18:26.734Z",
+  "updatedAt": "2026-12-09T20:01:41.697Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -9490,18 +9490,6 @@
         },
         {
           "pos": 2,
-          "team": "União Da Bola Fc",
-          "points": 6,
-          "played": 2,
-          "wins": 2,
-          "draws": 0,
-          "losses": 0,
-          "gf": 4,
-          "ga": 2,
-          "gd": 2
-        },
-        {
-          "pos": 3,
           "team": "Ad Porto Da Cruz",
           "points": 4,
           "played": 2,
@@ -9513,7 +9501,7 @@
           "gd": 4
         },
         {
-          "pos": 4,
+          "pos": 3,
           "team": "Cf Caniçal",
           "points": 4,
           "played": 2,
@@ -9522,6 +9510,18 @@
           "losses": 0,
           "gf": 3,
           "ga": 2,
+          "gd": 1
+        },
+        {
+          "pos": 4,
+          "team": "União Da Bola Fc",
+          "points": 3,
+          "played": 1,
+          "wins": 1,
+          "draws": 0,
+          "losses": 0,
+          "gf": 1,
+          "ga": 0,
           "gd": 1
         },
         {
@@ -9609,16 +9609,16 @@
           "gd": -2
         },
         {
-          "pos": 12,
+          "pos": 11,
           "team": "Sc Santacruzense",
           "points": 0,
-          "played": 2,
+          "played": 1,
           "wins": 0,
           "draws": 0,
-          "losses": 2,
-          "gf": 3,
-          "ga": 6,
-          "gd": -3
+          "losses": 1,
+          "gf": 1,
+          "ga": 3,
+          "gd": -2
         },
         {
           "pos": 13,
