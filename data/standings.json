@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:23:06.884Z",
+  "updatedAt": "2026-12-11T22:56:41.194Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -621,6 +621,18 @@
         },
         {
           "pos": 3,
+          "team": "Cd Mafra Sad",
+          "points": 18,
+          "played": 12,
+          "wins": 5,
+          "draws": 3,
+          "losses": 4,
+          "gf": 22,
+          "ga": 15,
+          "gd": 7
+        },
+        {
+          "pos": 4,
           "team": "Ud Oliveirense Sad",
           "points": 17,
           "played": 11,
@@ -632,7 +644,7 @@
           "gd": 1
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Ud Santarém Sad",
           "points": 17,
           "played": 11,
@@ -642,18 +654,6 @@
           "gf": 15,
           "ga": 18,
           "gd": -3
-        },
-        {
-          "pos": 5,
-          "team": "Cd Mafra Sad",
-          "points": 15,
-          "played": 11,
-          "wins": 4,
-          "draws": 3,
-          "losses": 4,
-          "gf": 19,
-          "ga": 15,
-          "gd": 4
         },
         {
           "pos": 6,
@@ -671,13 +671,13 @@
           "pos": 7,
           "team": "Lgc Sad",
           "points": 14,
-          "played": 12,
+          "played": 13,
           "wins": 3,
           "draws": 5,
-          "losses": 4,
+          "losses": 5,
           "gf": 11,
-          "ga": 14,
-          "gd": -3
+          "ga": 17,
+          "gd": -6
         },
         {
           "pos": 8,
@@ -4489,30 +4489,18 @@
       "standings": [
         {
           "pos": 1,
-          "team": "Gdr Esporões",
-          "points": 17,
+          "team": "Cd Maximinense",
+          "points": 19,
           "played": 7,
-          "wins": 5,
-          "draws": 2,
+          "wins": 6,
+          "draws": 1,
           "losses": 0,
-          "gf": 21,
-          "ga": 9,
-          "gd": 12
+          "gf": 22,
+          "ga": 7,
+          "gd": 15
         },
         {
           "pos": 2,
-          "team": "Cd Maximinense",
-          "points": 17,
-          "played": 7,
-          "wins": 5,
-          "draws": 2,
-          "losses": 0,
-          "gf": 20,
-          "ga": 8,
-          "gd": 12
-        },
-        {
-          "pos": 3,
           "team": "Acd Serzedelo",
           "points": 17,
           "played": 7,
@@ -4522,6 +4510,18 @@
           "gf": 21,
           "ga": 5,
           "gd": 16
+        },
+        {
+          "pos": 3,
+          "team": "Gdr Esporões",
+          "points": 17,
+          "played": 7,
+          "wins": 5,
+          "draws": 2,
+          "losses": 0,
+          "gf": 21,
+          "ga": 9,
+          "gd": 12
         },
         {
           "pos": 4,
@@ -4562,14 +4562,14 @@
         {
           "pos": 7,
           "team": "Sc Maria Fonte \"B\"",
-          "points": 10,
+          "points": 9,
           "played": 6,
           "wins": 3,
-          "draws": 1,
-          "losses": 2,
-          "gf": 13,
-          "ga": 10,
-          "gd": 3
+          "draws": 0,
+          "losses": 3,
+          "gf": 12,
+          "ga": 12,
+          "gd": 0
         },
         {
           "pos": 8,
