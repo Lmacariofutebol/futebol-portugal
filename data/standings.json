@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:56:41.194Z",
+  "updatedAt": "2026-12-12T13:49:49.781Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -64,17 +64,29 @@
         {
           "pos": 5,
           "team": "Fc Arouca, Sduq",
-          "points": 21,
-          "played": 13,
+          "points": 22,
+          "played": 14,
           "wins": 6,
-          "draws": 3,
+          "draws": 4,
           "losses": 4,
-          "gf": 15,
-          "ga": 11,
+          "gf": 16,
+          "ga": 12,
           "gd": 4
         },
         {
-          "pos": 5,
+          "pos": 6,
+          "team": "Académico Viseu Fc, Futebol Sad",
+          "points": 21,
+          "played": 14,
+          "wins": 6,
+          "draws": 3,
+          "losses": 5,
+          "gf": 18,
+          "ga": 19,
+          "gd": -1
+        },
+        {
+          "pos": 6,
           "team": "Gil Vicente Fc, Sduq",
           "points": 21,
           "played": 13,
@@ -86,7 +98,7 @@
           "gd": 4
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Sc Braga Sad",
           "points": 21,
           "played": 13,
@@ -96,18 +108,6 @@
           "gf": 17,
           "ga": 14,
           "gd": 3
-        },
-        {
-          "pos": 8,
-          "team": "Académico Viseu Fc, Futebol Sad",
-          "points": 20,
-          "played": 13,
-          "wins": 6,
-          "draws": 2,
-          "losses": 5,
-          "gf": 17,
-          "ga": 18,
-          "gd": -1
         },
         {
           "pos": 9,
@@ -5068,6 +5068,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Santiago Mascotelos Fc",
+          "points": 32,
+          "played": 13,
+          "wins": 10,
+          "draws": 2,
+          "losses": 1,
+          "gf": 31,
+          "ga": 12,
+          "gd": 19
+        },
+        {
+          "pos": 2,
           "team": "Os Sandinenses Gdrc",
           "points": 31,
           "played": 12,
@@ -5079,7 +5091,7 @@
           "gd": 16
         },
         {
-          "pos": 2,
+          "pos": 3,
           "team": "Santa Maria Fc",
           "points": 30,
           "played": 12,
@@ -5091,28 +5103,16 @@
           "gd": 21
         },
         {
-          "pos": 3,
-          "team": "Santiago Mascotelos Fc",
-          "points": 29,
-          "played": 12,
-          "wins": 9,
-          "draws": 2,
-          "losses": 1,
-          "gf": 29,
-          "ga": 11,
-          "gd": 18
-        },
-        {
           "pos": 4,
           "team": "Ad Oliveirense 1952",
           "points": 28,
-          "played": 12,
+          "played": 13,
           "wins": 9,
           "draws": 1,
-          "losses": 2,
-          "gf": 23,
-          "ga": 12,
-          "gd": 11
+          "losses": 3,
+          "gf": 24,
+          "ga": 14,
+          "gd": 10
         },
         {
           "pos": 5,
