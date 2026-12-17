@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:27:58.518Z",
+  "updatedAt": "2026-12-17T19:32:45.627Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -13562,13 +13562,13 @@
         {
           "pos": 6,
           "team": "Sc Mesão Frio",
-          "points": 25,
-          "played": 14,
+          "points": 26,
+          "played": 15,
           "wins": 8,
-          "draws": 1,
+          "draws": 2,
           "losses": 5,
-          "gf": 38,
-          "ga": 25,
+          "gf": 39,
+          "ga": 26,
           "gd": 13
         },
         {
@@ -13622,13 +13622,13 @@
         {
           "pos": 11,
           "team": "Adc Constantim",
-          "points": 18,
-          "played": 14,
+          "points": 19,
+          "played": 15,
           "wins": 5,
-          "draws": 3,
+          "draws": 4,
           "losses": 6,
-          "gf": 17,
-          "ga": 26,
+          "gf": 18,
+          "ga": 27,
           "gd": -9
         },
         {
