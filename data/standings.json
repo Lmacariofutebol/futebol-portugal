@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T23:47:31.053Z",
+  "updatedAt": "2026-12-17T04:48:05.861Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -5317,7 +5317,7 @@
         },
         {
           "pos": 3,
-          "team": "Upb",
+          "team": "Ccd Minas Argozelo",
           "points": 13,
           "played": 7,
           "wins": 4,
@@ -5328,15 +5328,15 @@
           "gd": 1
         },
         {
-          "pos": 4,
-          "team": "Ccd Minas Argozelo",
-          "points": 12,
-          "played": 6,
+          "pos": 3,
+          "team": "Upb",
+          "points": 13,
+          "played": 7,
           "wins": 4,
-          "draws": 0,
+          "draws": 1,
           "losses": 2,
-          "gf": 9,
-          "ga": 8,
+          "gf": 11,
+          "ga": 10,
           "gd": 1
         },
         {
@@ -5378,13 +5378,13 @@
         {
           "pos": 8,
           "team": "Ca Macedo Cavaleiros",
-          "points": 4,
-          "played": 6,
+          "points": 5,
+          "played": 7,
           "wins": 1,
-          "draws": 1,
+          "draws": 2,
           "losses": 4,
-          "gf": 5,
-          "ga": 13,
+          "gf": 7,
+          "ga": 15,
           "gd": -8
         },
         {
@@ -8430,13 +8430,13 @@
           "pos": 2,
           "team": "Técnico Fc",
           "points": 24,
-          "played": 10,
+          "played": 11,
           "wins": 8,
           "draws": 0,
-          "losses": 2,
+          "losses": 3,
           "gf": 23,
-          "ga": 6,
-          "gd": 17
+          "ga": 7,
+          "gd": 16
         },
         {
           "pos": 3,
@@ -8477,14 +8477,14 @@
         {
           "pos": 6,
           "team": "Sanjoanense",
-          "points": 18,
-          "played": 10,
-          "wins": 5,
+          "points": 21,
+          "played": 11,
+          "wins": 6,
           "draws": 3,
           "losses": 2,
-          "gf": 25,
+          "gf": 26,
           "ga": 14,
-          "gd": 11
+          "gd": 12
         },
         {
           "pos": 7,
@@ -9784,6 +9784,18 @@
         },
         {
           "pos": 2,
+          "team": "Santiago F. C.",
+          "points": 10,
+          "played": 5,
+          "wins": 3,
+          "draws": 1,
+          "losses": 1,
+          "gf": 11,
+          "ga": 8,
+          "gd": 3
+        },
+        {
+          "pos": 3,
           "team": "Benfica Águia Sport",
           "points": 8,
           "played": 4,
@@ -9793,18 +9805,6 @@
           "gf": 15,
           "ga": 2,
           "gd": 13
-        },
-        {
-          "pos": 3,
-          "team": "Santiago F. C.",
-          "points": 7,
-          "played": 4,
-          "wins": 2,
-          "draws": 1,
-          "losses": 1,
-          "gf": 8,
-          "ga": 7,
-          "gd": 1
         },
         {
           "pos": 4,
@@ -9846,13 +9846,13 @@
           "pos": 7,
           "team": "G, D. Bota Fogo",
           "points": 1,
-          "played": 4,
+          "played": 5,
           "wins": 0,
           "draws": 1,
-          "losses": 3,
-          "gf": 2,
-          "ga": 18,
-          "gd": -16
+          "losses": 4,
+          "gf": 3,
+          "ga": 21,
+          "gd": -18
         }
       ]
     },
@@ -13006,6 +13006,18 @@
         },
         {
           "pos": 7,
+          "team": "Sc Vinhense",
+          "points": 15,
+          "played": 10,
+          "wins": 4,
+          "draws": 3,
+          "losses": 3,
+          "gf": 15,
+          "ga": 12,
+          "gd": 3
+        },
+        {
+          "pos": 8,
           "team": "Acru Trab. Zambujalense",
           "points": 13,
           "played": 10,
@@ -13015,18 +13027,6 @@
           "gf": 10,
           "ga": 10,
           "gd": 0
-        },
-        {
-          "pos": 8,
-          "team": "Sc Vinhense",
-          "points": 12,
-          "played": 9,
-          "wins": 3,
-          "draws": 3,
-          "losses": 3,
-          "gf": 11,
-          "ga": 12,
-          "gd": -1
         },
         {
           "pos": 9,
@@ -13044,13 +13044,13 @@
           "pos": 10,
           "team": "Paio Pires Fc",
           "points": 11,
-          "played": 9,
+          "played": 10,
           "wins": 2,
           "draws": 5,
-          "losses": 2,
+          "losses": 3,
           "gf": 12,
-          "ga": 14,
-          "gd": -2
+          "ga": 18,
+          "gd": -6
         },
         {
           "pos": 11,
