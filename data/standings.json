@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:38:56.044Z",
+  "updatedAt": "2026-12-19T04:00:14.384Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -253,6 +253,18 @@
         },
         {
           "pos": 2,
+          "team": "Sl Benfica, Sad",
+          "points": 28,
+          "played": 14,
+          "wins": 8,
+          "draws": 4,
+          "losses": 2,
+          "gf": 21,
+          "ga": 12,
+          "gd": 9
+        },
+        {
+          "pos": 3,
           "team": "Sporting Cp, Sad",
           "points": 26,
           "played": 14,
@@ -264,7 +276,19 @@
           "gd": 7
         },
         {
-          "pos": 3,
+          "pos": 4,
+          "team": "Académica Coimbra/Oaf Sduq",
+          "points": 25,
+          "played": 15,
+          "wins": 7,
+          "draws": 4,
+          "losses": 4,
+          "gf": 22,
+          "ga": 17,
+          "gd": 5
+        },
+        {
+          "pos": 4,
           "team": "F.C. Penafiel - Sad",
           "points": 25,
           "played": 14,
@@ -274,30 +298,6 @@
           "gf": 25,
           "ga": 14,
           "gd": 11
-        },
-        {
-          "pos": 3,
-          "team": "Sl Benfica, Sad",
-          "points": 25,
-          "played": 13,
-          "wins": 7,
-          "draws": 4,
-          "losses": 2,
-          "gf": 18,
-          "ga": 10,
-          "gd": 8
-        },
-        {
-          "pos": 5,
-          "team": "Académica Coimbra/Oaf Sduq",
-          "points": 24,
-          "played": 14,
-          "wins": 7,
-          "draws": 3,
-          "losses": 4,
-          "gf": 22,
-          "ga": 17,
-          "gd": 5
         },
         {
           "pos": 6,
@@ -325,6 +325,18 @@
         },
         {
           "pos": 8,
+          "team": "Avs - Futebol Sad",
+          "points": 19,
+          "played": 15,
+          "wins": 4,
+          "draws": 7,
+          "losses": 4,
+          "gf": 18,
+          "ga": 18,
+          "gd": 0
+        },
+        {
+          "pos": 8,
           "team": "Portimonense Futebol Sad",
           "points": 19,
           "played": 14,
@@ -348,28 +360,16 @@
           "gd": 0
         },
         {
-          "pos": 10,
-          "team": "Avs - Futebol Sad",
-          "points": 18,
-          "played": 14,
-          "wins": 4,
-          "draws": 6,
-          "losses": 4,
-          "gf": 18,
-          "ga": 18,
-          "gd": 0
-        },
-        {
           "pos": 11,
           "team": "Fc Vizela, Sad",
           "points": 16,
-          "played": 13,
+          "played": 14,
           "wins": 4,
           "draws": 4,
-          "losses": 5,
-          "gf": 15,
-          "ga": 16,
-          "gd": -1
+          "losses": 6,
+          "gf": 17,
+          "ga": 19,
+          "gd": -2
         },
         {
           "pos": 11,
@@ -385,6 +385,18 @@
         },
         {
           "pos": 13,
+          "team": "Scu Torreense, Sad",
+          "points": 15,
+          "played": 13,
+          "wins": 3,
+          "draws": 6,
+          "losses": 4,
+          "gf": 14,
+          "ga": 16,
+          "gd": -2
+        },
+        {
+          "pos": 14,
           "team": "Amarante F.C.",
           "points": 14,
           "played": 14,
@@ -396,43 +408,43 @@
           "gd": -3
         },
         {
-          "pos": 13,
-          "team": "Scu Torreense, Sad",
-          "points": 14,
-          "played": 12,
-          "wins": 3,
-          "draws": 5,
+          "pos": 15,
+          "team": "F.C. Felgueiras - Sad",
+          "points": 12,
+          "played": 14,
+          "wins": 1,
+          "draws": 9,
           "losses": 4,
-          "gf": 13,
-          "ga": 15,
-          "gd": -2
+          "gf": 17,
+          "ga": 20,
+          "gd": -3
         },
         {
           "pos": 15,
-          "team": "Gd Chaves, Sad",
+          "team": "F.C. Porto - Sad",
           "points": 12,
           "played": 13,
           "wins": 3,
           "draws": 3,
           "losses": 7,
-          "gf": 16,
-          "ga": 26,
+          "gf": 14,
+          "ga": 24,
           "gd": -10
         },
         {
-          "pos": 16,
-          "team": "F.C. Felgueiras - Sad",
-          "points": 11,
-          "played": 13,
-          "wins": 1,
-          "draws": 8,
-          "losses": 4,
+          "pos": 15,
+          "team": "Gd Chaves, Sad",
+          "points": 12,
+          "played": 14,
+          "wins": 3,
+          "draws": 3,
+          "losses": 8,
           "gf": 16,
-          "ga": 19,
-          "gd": -3
+          "ga": 27,
+          "gd": -11
         },
         {
-          "pos": 17,
+          "pos": 18,
           "team": "Cd Feirense, Sad",
           "points": 10,
           "played": 14,
@@ -442,18 +454,6 @@
           "gf": 7,
           "ga": 15,
           "gd": -8
-        },
-        {
-          "pos": 18,
-          "team": "F.C. Porto - Sad",
-          "points": 9,
-          "played": 12,
-          "wins": 2,
-          "draws": 3,
-          "losses": 7,
-          "gf": 13,
-          "ga": 24,
-          "gd": -11
         }
       ]
     },
@@ -11956,6 +11956,18 @@
         },
         {
           "pos": 11,
+          "team": "F.C. Foz - Sad",
+          "points": 18,
+          "played": 14,
+          "wins": 5,
+          "draws": 3,
+          "losses": 6,
+          "gf": 21,
+          "ga": 19,
+          "gd": 2
+        },
+        {
+          "pos": 12,
           "team": "S.C. Canidelo",
           "points": 17,
           "played": 14,
@@ -11967,7 +11979,7 @@
           "gd": -4
         },
         {
-          "pos": 12,
+          "pos": 13,
           "team": "Ermesinde S.C. 1936",
           "points": 17,
           "played": 14,
@@ -11977,18 +11989,6 @@
           "gf": 23,
           "ga": 22,
           "gd": 1
-        },
-        {
-          "pos": 13,
-          "team": "F.C. Foz - Sad",
-          "points": 15,
-          "played": 13,
-          "wins": 4,
-          "draws": 3,
-          "losses": 6,
-          "gf": 19,
-          "ga": 19,
-          "gd": 0
         },
         {
           "pos": 14,
@@ -12018,13 +12018,13 @@
           "pos": 16,
           "team": "S.C. Rio Tinto",
           "points": 12,
-          "played": 13,
+          "played": 14,
           "wins": 3,
           "draws": 3,
-          "losses": 7,
+          "losses": 8,
           "gf": 19,
-          "ga": 24,
-          "gd": -5
+          "ga": 26,
+          "gd": -7
         },
         {
           "pos": 17,
