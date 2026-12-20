@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:45:17.660Z",
+  "updatedAt": "2026-12-20T03:49:24.763Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -1688,26 +1688,26 @@
         {
           "pos": 9,
           "team": "Guia Fc",
-          "points": 14,
+          "points": 13,
           "played": 10,
           "wins": 4,
-          "draws": 2,
-          "losses": 4,
+          "draws": 1,
+          "losses": 5,
           "gf": 17,
-          "ga": 20,
-          "gd": -3
+          "ga": 21,
+          "gd": -4
         },
         {
           "pos": 10,
           "team": "Fc \"Os 11 Esperanças\"",
-          "points": 10,
+          "points": 12,
           "played": 10,
-          "wins": 3,
-          "draws": 1,
+          "wins": 4,
+          "draws": 0,
           "losses": 6,
-          "gf": 9,
+          "gf": 10,
           "ga": 11,
-          "gd": -2
+          "gd": -1
         },
         {
           "pos": 11,
@@ -3274,6 +3274,18 @@
         },
         {
           "pos": 2,
+          "team": "Sabóia Ac",
+          "points": 29,
+          "played": 12,
+          "wins": 9,
+          "draws": 2,
+          "losses": 1,
+          "gf": 34,
+          "ga": 4,
+          "gd": 30
+        },
+        {
+          "pos": 3,
           "team": "Alvorada Fce",
           "points": 28,
           "played": 11,
@@ -3285,7 +3297,7 @@
           "gd": 23
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "Cd Praia Milfontes B",
           "points": 27,
           "played": 12,
@@ -3295,18 +3307,6 @@
           "gf": 49,
           "ga": 14,
           "gd": 35
-        },
-        {
-          "pos": 4,
-          "team": "Sabóia Ac",
-          "points": 26,
-          "played": 11,
-          "wins": 8,
-          "draws": 2,
-          "losses": 1,
-          "gf": 29,
-          "ga": 4,
-          "gd": 25
         },
         {
           "pos": 5,
@@ -3324,13 +3324,13 @@
           "pos": 6,
           "team": "Ourique Dc",
           "points": 18,
-          "played": 11,
+          "played": 12,
           "wins": 6,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "gf": 34,
-          "ga": 21,
-          "gd": 13
+          "ga": 26,
+          "gd": 8
         },
         {
           "pos": 7,
@@ -3592,6 +3592,18 @@
         },
         {
           "pos": 3,
+          "team": "Gfc Pousa",
+          "points": 16,
+          "played": 8,
+          "wins": 5,
+          "draws": 1,
+          "losses": 2,
+          "gf": 18,
+          "ga": 6,
+          "gd": 12
+        },
+        {
+          "pos": 4,
           "team": "Ad Carreira",
           "points": 16,
           "played": 8,
@@ -3603,7 +3615,7 @@
           "gd": 11
         },
         {
-          "pos": 4,
+          "pos": 5,
           "team": "Fc Tadim",
           "points": 14,
           "played": 7,
@@ -3615,7 +3627,7 @@
           "gd": 8
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Cf Fão",
           "points": 14,
           "played": 7,
@@ -3625,18 +3637,6 @@
           "gf": 14,
           "ga": 9,
           "gd": 5
-        },
-        {
-          "pos": 6,
-          "team": "Gfc Pousa",
-          "points": 13,
-          "played": 7,
-          "wins": 4,
-          "draws": 1,
-          "losses": 2,
-          "gf": 16,
-          "ga": 6,
-          "gd": 10
         },
         {
           "pos": 7,
@@ -3678,13 +3678,13 @@
           "pos": 10,
           "team": "Ass. Merelim S. Paio",
           "points": 9,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 0,
-          "losses": 5,
+          "losses": 6,
           "gf": 12,
-          "ga": 14,
-          "gd": -2
+          "ga": 16,
+          "gd": -4
         },
         {
           "pos": 11,
@@ -3995,13 +3995,13 @@
         {
           "pos": 6,
           "team": "Gd Fradelos",
-          "points": 12,
-          "played": 8,
+          "points": 13,
+          "played": 9,
           "wins": 4,
-          "draws": 0,
+          "draws": 1,
           "losses": 4,
-          "gf": 12,
-          "ga": 23,
+          "gf": 15,
+          "ga": 26,
           "gd": -11
         },
         {
@@ -4067,13 +4067,13 @@
         {
           "pos": 12,
           "team": "Adj Mouquim",
-          "points": 3,
-          "played": 8,
+          "points": 4,
+          "played": 9,
           "wins": 1,
-          "draws": 0,
+          "draws": 1,
           "losses": 7,
-          "gf": 7,
-          "ga": 22,
+          "gf": 10,
+          "ga": 25,
           "gd": -15
         },
         {
@@ -9374,26 +9374,26 @@
         {
           "pos": 7,
           "team": "Gd Estreito",
-          "points": 15,
-          "played": 9,
-          "wins": 4,
+          "points": 18,
+          "played": 10,
+          "wins": 5,
           "draws": 3,
           "losses": 2,
-          "gf": 21,
+          "gf": 24,
           "ga": 11,
-          "gd": 10
+          "gd": 13
         },
         {
           "pos": 8,
           "team": "Cd Nacional \"B\"",
           "points": 15,
-          "played": 9,
+          "played": 10,
           "wins": 5,
           "draws": 0,
-          "losses": 4,
+          "losses": 5,
           "gf": 21,
-          "ga": 15,
-          "gd": 6
+          "ga": 18,
+          "gd": 3
         },
         {
           "pos": 9,
