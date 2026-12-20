@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:42:10.724Z",
+  "updatedAt": "2026-12-20T16:53:32.850Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -291,13 +291,13 @@
           "pos": 4,
           "team": "F.C. Penafiel - Sad",
           "points": 25,
-          "played": 14,
+          "played": 15,
           "wins": 7,
           "draws": 4,
-          "losses": 3,
-          "gf": 25,
-          "ga": 14,
-          "gd": 11
+          "losses": 4,
+          "gf": 27,
+          "ga": 17,
+          "gd": 10
         },
         {
           "pos": 6,
@@ -337,6 +337,18 @@
         },
         {
           "pos": 8,
+          "team": "Fc Vizela, Sad",
+          "points": 19,
+          "played": 15,
+          "wins": 5,
+          "draws": 4,
+          "losses": 6,
+          "gf": 20,
+          "ga": 21,
+          "gd": -1
+        },
+        {
+          "pos": 8,
           "team": "Portimonense Futebol Sad",
           "points": 19,
           "played": 14,
@@ -360,19 +372,7 @@
           "gd": 0
         },
         {
-          "pos": 11,
-          "team": "Fc Vizela, Sad",
-          "points": 16,
-          "played": 14,
-          "wins": 4,
-          "draws": 4,
-          "losses": 6,
-          "gf": 17,
-          "ga": 19,
-          "gd": -2
-        },
-        {
-          "pos": 11,
+          "pos": 12,
           "team": "Leixões S.C. - Sad",
           "points": 16,
           "played": 14,
@@ -3262,6 +3262,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Alvorada Fce",
+          "points": 31,
+          "played": 12,
+          "wins": 10,
+          "draws": 1,
+          "losses": 1,
+          "gf": 31,
+          "ga": 6,
+          "gd": 25
+        },
+        {
+          "pos": 2,
           "team": "Acd Santa Clara-A-Nova",
           "points": 31,
           "played": 12,
@@ -3273,7 +3285,7 @@
           "gd": 16
         },
         {
-          "pos": 2,
+          "pos": 3,
           "team": "Sabóia Ac",
           "points": 29,
           "played": 12,
@@ -3283,18 +3295,6 @@
           "gf": 34,
           "ga": 4,
           "gd": 30
-        },
-        {
-          "pos": 3,
-          "team": "Alvorada Fce",
-          "points": 28,
-          "played": 11,
-          "wins": 9,
-          "draws": 1,
-          "losses": 1,
-          "gf": 29,
-          "ga": 6,
-          "gd": 23
         },
         {
           "pos": 4,
@@ -3312,13 +3312,13 @@
           "pos": 5,
           "team": "Gdr Amoreiras-Gare",
           "points": 22,
-          "played": 11,
+          "played": 12,
           "wins": 7,
           "draws": 1,
-          "losses": 3,
+          "losses": 4,
           "gf": 14,
-          "ga": 11,
-          "gd": 3
+          "ga": 13,
+          "gd": 1
         },
         {
           "pos": 6,
@@ -5105,14 +5105,14 @@
         {
           "pos": 4,
           "team": "Ad Oliveirense 1952",
-          "points": 28,
-          "played": 13,
-          "wins": 9,
+          "points": 31,
+          "played": 14,
+          "wins": 10,
           "draws": 1,
           "losses": 3,
-          "gf": 24,
-          "ga": 14,
-          "gd": 10
+          "gf": 27,
+          "ga": 16,
+          "gd": 11
         },
         {
           "pos": 5,
@@ -5130,13 +5130,13 @@
           "pos": 6,
           "team": "Cd Ponte",
           "points": 20,
-          "played": 13,
+          "played": 14,
           "wins": 6,
           "draws": 2,
-          "losses": 5,
-          "gf": 25,
-          "ga": 24,
-          "gd": 1
+          "losses": 6,
+          "gf": 27,
+          "ga": 27,
+          "gd": 0
         },
         {
           "pos": 7,
@@ -5164,6 +5164,18 @@
         },
         {
           "pos": 9,
+          "team": "Merelinense Fc",
+          "points": 18,
+          "played": 14,
+          "wins": 5,
+          "draws": 3,
+          "losses": 6,
+          "gf": 23,
+          "ga": 26,
+          "gd": -3
+        },
+        {
+          "pos": 10,
           "team": "Ccd Santa Eulália",
           "points": 17,
           "played": 13,
@@ -5175,7 +5187,7 @@
           "gd": -2
         },
         {
-          "pos": 10,
+          "pos": 11,
           "team": "Berço Sdq",
           "points": 17,
           "played": 13,
@@ -5187,7 +5199,7 @@
           "gd": 4
         },
         {
-          "pos": 11,
+          "pos": 12,
           "team": "Ad Ninense",
           "points": 17,
           "played": 14,
@@ -5197,18 +5209,6 @@
           "gf": 16,
           "ga": 29,
           "gd": -13
-        },
-        {
-          "pos": 12,
-          "team": "Merelinense Fc",
-          "points": 15,
-          "played": 13,
-          "wins": 4,
-          "draws": 3,
-          "losses": 6,
-          "gf": 20,
-          "ga": 24,
-          "gd": -4
         },
         {
           "pos": 13,
@@ -5238,13 +5238,13 @@
           "pos": 15,
           "team": "Ad Esposende",
           "points": 13,
-          "played": 13,
+          "played": 14,
           "wins": 3,
           "draws": 4,
-          "losses": 6,
-          "gf": 14,
-          "ga": 20,
-          "gd": -6
+          "losses": 7,
+          "gf": 16,
+          "ga": 23,
+          "gd": -7
         },
         {
           "pos": 16,
@@ -13525,27 +13525,27 @@
         },
         {
           "pos": 3,
-          "team": "Juv. Pedras Salgadas Adrc",
-          "points": 34,
-          "played": 15,
-          "wins": 11,
+          "team": "Gd Vilar Perdizes",
+          "points": 37,
+          "played": 16,
+          "wins": 12,
           "draws": 1,
           "losses": 3,
-          "gf": 54,
-          "ga": 12,
-          "gd": 42
+          "gf": 46,
+          "ga": 14,
+          "gd": 32
         },
         {
           "pos": 4,
-          "team": "Gd Vilar Perdizes",
+          "team": "Juv. Pedras Salgadas Adrc",
           "points": 34,
-          "played": 15,
+          "played": 16,
           "wins": 11,
           "draws": 1,
-          "losses": 3,
-          "gf": 44,
-          "ga": 13,
-          "gd": 31
+          "losses": 4,
+          "gf": 55,
+          "ga": 14,
+          "gd": 41
         },
         {
           "pos": 5,
