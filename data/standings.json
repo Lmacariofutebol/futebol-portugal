@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:49:24.763Z",
+  "updatedAt": "2026-12-20T11:42:10.724Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -9773,13 +9773,13 @@
         {
           "pos": 1,
           "team": "S. C. Ideal",
-          "points": 10,
-          "played": 4,
+          "points": 11,
+          "played": 5,
           "wins": 3,
-          "draws": 1,
+          "draws": 2,
           "losses": 0,
-          "gf": 13,
-          "ga": 2,
+          "gf": 14,
+          "ga": 3,
           "gd": 11
         },
         {
@@ -9796,27 +9796,27 @@
         },
         {
           "pos": 3,
-          "team": "Benfica Águia Sport",
-          "points": 8,
-          "played": 4,
-          "wins": 2,
-          "draws": 2,
-          "losses": 0,
-          "gf": 15,
+          "team": "V. C. Pico Da Pedra",
+          "points": 10,
+          "played": 5,
+          "wins": 3,
+          "draws": 1,
+          "losses": 1,
+          "gf": 17,
           "ga": 2,
-          "gd": 13
+          "gd": 15
         },
         {
           "pos": 4,
-          "team": "V. C. Pico Da Pedra",
-          "points": 7,
-          "played": 4,
+          "team": "Benfica Águia Sport",
+          "points": 9,
+          "played": 5,
           "wins": 2,
-          "draws": 1,
-          "losses": 1,
-          "gf": 10,
-          "ga": 2,
-          "gd": 8
+          "draws": 3,
+          "losses": 0,
+          "gf": 16,
+          "ga": 3,
+          "gd": 13
         },
         {
           "pos": 5,
@@ -9846,13 +9846,13 @@
           "pos": 7,
           "team": "G, D. Bota Fogo",
           "points": 1,
-          "played": 5,
+          "played": 6,
           "wins": 0,
           "draws": 1,
-          "losses": 4,
+          "losses": 5,
           "gf": 3,
-          "ga": 21,
-          "gd": -18
+          "ga": 28,
+          "gd": -25
         }
       ]
     },
@@ -10695,13 +10695,13 @@
           "pos": 11,
           "team": "A. R. C. S. Lourenço Do Douro",
           "points": 13,
-          "played": 12,
+          "played": 13,
           "wins": 3,
           "draws": 4,
-          "losses": 5,
-          "gf": 15,
-          "ga": 20,
-          "gd": -5
+          "losses": 6,
+          "gf": 16,
+          "ga": 22,
+          "gd": -6
         },
         {
           "pos": 12,
@@ -10717,6 +10717,18 @@
         },
         {
           "pos": 13,
+          "team": "A.D. Várzea F.C.",
+          "points": 12,
+          "played": 13,
+          "wins": 2,
+          "draws": 6,
+          "losses": 5,
+          "gf": 12,
+          "ga": 22,
+          "gd": -10
+        },
+        {
+          "pos": 14,
           "team": "Citânia Sanfins F.C.",
           "points": 10,
           "played": 12,
@@ -10726,18 +10738,6 @@
           "gf": 12,
           "ga": 20,
           "gd": -8
-        },
-        {
-          "pos": 14,
-          "team": "A.D. Várzea F.C.",
-          "points": 9,
-          "played": 12,
-          "wins": 1,
-          "draws": 6,
-          "losses": 5,
-          "gf": 10,
-          "ga": 21,
-          "gd": -11
         },
         {
           "pos": 15,
