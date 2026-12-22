@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:37:32.701Z",
+  "updatedAt": "2026-12-22T20:42:53.778Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -4525,6 +4525,18 @@
         },
         {
           "pos": 4,
+          "team": "Gd Pedralva",
+          "points": 18,
+          "played": 9,
+          "wins": 6,
+          "draws": 0,
+          "losses": 3,
+          "gf": 29,
+          "ga": 10,
+          "gd": 19
+        },
+        {
+          "pos": 5,
           "team": "Fc Sobreposta",
           "points": 18,
           "played": 9,
@@ -4534,18 +4546,6 @@
           "gf": 23,
           "ga": 13,
           "gd": 10
-        },
-        {
-          "pos": 5,
-          "team": "Gd Pedralva",
-          "points": 15,
-          "played": 8,
-          "wins": 5,
-          "draws": 0,
-          "losses": 3,
-          "gf": 28,
-          "ga": 10,
-          "gd": 18
         },
         {
           "pos": 6,
@@ -4623,13 +4623,13 @@
           "pos": 12,
           "team": "Gd Sete Fontes",
           "points": 5,
-          "played": 8,
+          "played": 9,
           "wins": 1,
           "draws": 2,
-          "losses": 5,
+          "losses": 6,
           "gf": 10,
-          "ga": 14,
-          "gd": -4
+          "ga": 15,
+          "gd": -5
         },
         {
           "pos": 13,
@@ -4702,6 +4702,18 @@
         },
         {
           "pos": 4,
+          "team": "Este Fc",
+          "points": 20,
+          "played": 12,
+          "wins": 6,
+          "draws": 2,
+          "losses": 4,
+          "gf": 16,
+          "ga": 18,
+          "gd": -2
+        },
+        {
+          "pos": 5,
           "team": "Sc Ucha",
           "points": 20,
           "played": 12,
@@ -4713,7 +4725,7 @@
           "gd": 3
         },
         {
-          "pos": 5,
+          "pos": 6,
           "team": "Cd Celeirós",
           "points": 19,
           "played": 12,
@@ -4725,7 +4737,7 @@
           "gd": 7
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Vieira Sc",
           "points": 18,
           "played": 12,
@@ -4735,18 +4747,6 @@
           "gf": 22,
           "ga": 16,
           "gd": 6
-        },
-        {
-          "pos": 7,
-          "team": "Este Fc",
-          "points": 17,
-          "played": 11,
-          "wins": 5,
-          "draws": 2,
-          "losses": 4,
-          "gf": 14,
-          "ga": 17,
-          "gd": -3
         },
         {
           "pos": 8,
@@ -4776,13 +4776,13 @@
           "pos": 10,
           "team": "Gcdr Lanhas",
           "points": 14,
-          "played": 11,
+          "played": 12,
           "wins": 3,
           "draws": 5,
-          "losses": 3,
-          "gf": 20,
-          "ga": 19,
-          "gd": 1
+          "losses": 4,
+          "gf": 21,
+          "ga": 21,
+          "gd": 0
         },
         {
           "pos": 11,
@@ -7911,13 +7911,13 @@
           "pos": 7,
           "team": "Carregado",
           "points": 18,
-          "played": 12,
+          "played": 13,
           "wins": 5,
           "draws": 3,
-          "losses": 4,
-          "gf": 33,
-          "ga": 26,
-          "gd": 7
+          "losses": 5,
+          "gf": 36,
+          "ga": 30,
+          "gd": 6
         },
         {
           "pos": 8,
@@ -7969,6 +7969,18 @@
         },
         {
           "pos": 12,
+          "team": "Bucelenses",
+          "points": 12,
+          "played": 13,
+          "wins": 4,
+          "draws": 0,
+          "losses": 9,
+          "gf": 14,
+          "ga": 32,
+          "gd": -18
+        },
+        {
+          "pos": 13,
           "team": "Catujalense",
           "points": 10,
           "played": 12,
@@ -7980,7 +7992,7 @@
           "gd": -5
         },
         {
-          "pos": 13,
+          "pos": 14,
           "team": "Ponte Frielas",
           "points": 10,
           "played": 13,
@@ -7990,18 +8002,6 @@
           "gf": 20,
           "ga": 25,
           "gd": -5
-        },
-        {
-          "pos": 14,
-          "team": "Bucelenses",
-          "points": 9,
-          "played": 12,
-          "wins": 3,
-          "draws": 0,
-          "losses": 9,
-          "gf": 10,
-          "ga": 29,
-          "gd": -19
         },
         {
           "pos": 15,
@@ -8428,6 +8428,18 @@
         },
         {
           "pos": 2,
+          "team": "Técnico Fc",
+          "points": 27,
+          "played": 12,
+          "wins": 9,
+          "draws": 0,
+          "losses": 3,
+          "gf": 26,
+          "ga": 8,
+          "gd": 18
+        },
+        {
+          "pos": 3,
           "team": "Vilafranquense",
           "points": 27,
           "played": 12,
@@ -8439,7 +8451,7 @@
           "gd": 19
         },
         {
-          "pos": 3,
+          "pos": 4,
           "team": "Mirantense",
           "points": 26,
           "played": 12,
@@ -8449,18 +8461,6 @@
           "gf": 35,
           "ga": 17,
           "gd": 18
-        },
-        {
-          "pos": 4,
-          "team": "Técnico Fc",
-          "points": 24,
-          "played": 11,
-          "wins": 8,
-          "draws": 0,
-          "losses": 3,
-          "gf": 23,
-          "ga": 7,
-          "gd": 16
         },
         {
           "pos": 5,
@@ -8574,13 +8574,13 @@
           "pos": 14,
           "team": "Encarnação Olivais",
           "points": 3,
-          "played": 11,
+          "played": 12,
           "wins": 0,
           "draws": 3,
-          "losses": 8,
-          "gf": 5,
-          "ga": 33,
-          "gd": -28
+          "losses": 9,
+          "gf": 6,
+          "ga": 36,
+          "gd": -30
         }
       ]
     },
@@ -11341,6 +11341,18 @@
         },
         {
           "pos": 2,
+          "team": "F.C. Cristelo",
+          "points": 27,
+          "played": 12,
+          "wins": 8,
+          "draws": 3,
+          "losses": 1,
+          "gf": 34,
+          "ga": 11,
+          "gd": 23
+        },
+        {
+          "pos": 3,
           "team": "G.D.C. Ferreira",
           "points": 25,
           "played": 12,
@@ -11350,18 +11362,6 @@
           "gf": 22,
           "ga": 13,
           "gd": 9
-        },
-        {
-          "pos": 3,
-          "team": "F.C. Cristelo",
-          "points": 24,
-          "played": 11,
-          "wins": 7,
-          "draws": 3,
-          "losses": 1,
-          "gf": 30,
-          "ga": 11,
-          "gd": 19
         },
         {
           "pos": 4,
@@ -11415,13 +11415,13 @@
           "pos": 8,
           "team": "Monte Córdova F.C.",
           "points": 18,
-          "played": 11,
+          "played": 12,
           "wins": 5,
           "draws": 3,
-          "losses": 3,
+          "losses": 4,
           "gf": 25,
-          "ga": 17,
-          "gd": 8
+          "ga": 21,
+          "gd": 4
         },
         {
           "pos": 9,
@@ -11896,6 +11896,18 @@
         },
         {
           "pos": 6,
+          "team": "S.C. Freamunde",
+          "points": 25,
+          "played": 15,
+          "wins": 8,
+          "draws": 1,
+          "losses": 6,
+          "gf": 30,
+          "ga": 26,
+          "gd": 4
+        },
+        {
+          "pos": 7,
           "team": "U.D. Lavrense",
           "points": 25,
           "played": 15,
@@ -11907,7 +11919,7 @@
           "gd": 7
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Spg. C. Coimbrões",
           "points": 23,
           "played": 15,
@@ -11917,18 +11929,6 @@
           "gf": 22,
           "ga": 21,
           "gd": 1
-        },
-        {
-          "pos": 8,
-          "team": "S.C. Freamunde",
-          "points": 22,
-          "played": 14,
-          "wins": 7,
-          "draws": 1,
-          "losses": 6,
-          "gf": 28,
-          "ga": 25,
-          "gd": 3
         },
         {
           "pos": 9,
@@ -12030,13 +12030,13 @@
           "pos": 17,
           "team": "S.C. Rio Tinto",
           "points": 12,
-          "played": 14,
+          "played": 15,
           "wins": 3,
           "draws": 3,
-          "losses": 8,
-          "gf": 19,
-          "ga": 26,
-          "gd": -7
+          "losses": 9,
+          "gf": 20,
+          "ga": 28,
+          "gd": -8
         },
         {
           "pos": 18,
