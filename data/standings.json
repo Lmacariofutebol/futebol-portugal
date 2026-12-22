@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:42:45.065Z",
+  "updatedAt": "2026-12-22T13:37:32.701Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -1126,8 +1126,8 @@
           "draws": 3,
           "losses": 3,
           "gf": 17,
-          "ga": 13,
-          "gd": 4
+          "ga": 14,
+          "gd": 3
         },
         {
           "pos": 5,
@@ -1185,9 +1185,9 @@
           "wins": 4,
           "draws": 4,
           "losses": 4,
-          "gf": 16,
+          "gf": 17,
           "ga": 15,
-          "gd": 1
+          "gd": 2
         },
         {
           "pos": 10,
@@ -8051,14 +8051,14 @@
         {
           "pos": 2,
           "team": "Tires",
-          "points": 25,
-          "played": 12,
-          "wins": 8,
+          "points": 28,
+          "played": 13,
+          "wins": 9,
           "draws": 1,
           "losses": 3,
-          "gf": 26,
+          "gf": 30,
           "ga": 13,
-          "gd": 13
+          "gd": 17
         },
         {
           "pos": 3,
@@ -8124,13 +8124,13 @@
           "pos": 8,
           "team": "Santa Maria",
           "points": 19,
-          "played": 11,
+          "played": 12,
           "wins": 6,
           "draws": 1,
-          "losses": 4,
+          "losses": 5,
           "gf": 30,
-          "ga": 24,
-          "gd": 6
+          "ga": 28,
+          "gd": 2
         },
         {
           "pos": 9,
