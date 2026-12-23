@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:04:38.392Z",
+  "updatedAt": "2026-12-23T09:37:44.161Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -3805,6 +3805,18 @@
         },
         {
           "pos": 5,
+          "team": "Gd Adaúfe",
+          "points": 16,
+          "played": 9,
+          "wins": 5,
+          "draws": 1,
+          "losses": 3,
+          "gf": 26,
+          "ga": 12,
+          "gd": 14
+        },
+        {
+          "pos": 6,
           "team": "Agd Cabanelas",
           "points": 15,
           "played": 9,
@@ -3816,7 +3828,7 @@
           "gd": -5
         },
         {
-          "pos": 6,
+          "pos": 7,
           "team": "Mj Póvoa",
           "points": 14,
           "played": 9,
@@ -3826,18 +3838,6 @@
           "gf": 15,
           "ga": 13,
           "gd": 2
-        },
-        {
-          "pos": 7,
-          "team": "Gd Adaúfe",
-          "points": 13,
-          "played": 8,
-          "wins": 4,
-          "draws": 1,
-          "losses": 3,
-          "gf": 25,
-          "ga": 12,
-          "gd": 13
         },
         {
           "pos": 8,
@@ -3867,13 +3867,13 @@
           "pos": 10,
           "team": "Gd Gerês",
           "points": 10,
-          "played": 8,
+          "played": 9,
           "wins": 3,
           "draws": 1,
-          "losses": 4,
+          "losses": 5,
           "gf": 15,
-          "ga": 17,
-          "gd": -2
+          "ga": 18,
+          "gd": -3
         },
         {
           "pos": 11,
