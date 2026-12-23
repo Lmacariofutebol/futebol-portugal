@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:37:44.161Z",
+  "updatedAt": "2026-12-23T18:43:23.165Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -4563,13 +4563,13 @@
           "pos": 7,
           "team": "Sc Maria Fonte \"B\"",
           "points": 12,
-          "played": 7,
+          "played": 8,
           "wins": 4,
           "draws": 0,
-          "losses": 3,
+          "losses": 4,
           "gf": 14,
-          "ga": 13,
-          "gd": 1
+          "ga": 14,
+          "gd": 0
         },
         {
           "pos": 8,
@@ -4585,6 +4585,18 @@
         },
         {
           "pos": 9,
+          "team": "Gd Guisande",
+          "points": 10,
+          "played": 9,
+          "wins": 3,
+          "draws": 1,
+          "losses": 5,
+          "gf": 17,
+          "ga": 19,
+          "gd": -2
+        },
+        {
+          "pos": 10,
           "team": "Gd Os Alegrienses",
           "points": 9,
           "played": 9,
@@ -4594,18 +4606,6 @@
           "gf": 16,
           "ga": 18,
           "gd": -2
-        },
-        {
-          "pos": 10,
-          "team": "Gd Guisande",
-          "points": 7,
-          "played": 8,
-          "wins": 2,
-          "draws": 1,
-          "losses": 5,
-          "gf": 16,
-          "ga": 19,
-          "gd": -3
         },
         {
           "pos": 11,
@@ -7897,6 +7897,18 @@
         },
         {
           "pos": 6,
+          "team": "Tojal",
+          "points": 20,
+          "played": 13,
+          "wins": 6,
+          "draws": 2,
+          "losses": 5,
+          "gf": 19,
+          "ga": 19,
+          "gd": 0
+        },
+        {
+          "pos": 7,
           "team": "Venda Pinheiro",
           "points": 19,
           "played": 13,
@@ -7908,7 +7920,7 @@
           "gd": 2
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Carregado",
           "points": 18,
           "played": 13,
@@ -7920,7 +7932,7 @@
           "gd": 6
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Ponterrolense",
           "points": 18,
           "played": 13,
@@ -7930,18 +7942,6 @@
           "gf": 18,
           "ga": 16,
           "gd": 2
-        },
-        {
-          "pos": 9,
-          "team": "Tojal",
-          "points": 17,
-          "played": 12,
-          "wins": 5,
-          "draws": 2,
-          "losses": 5,
-          "gf": 17,
-          "ga": 18,
-          "gd": -1
         },
         {
           "pos": 10,
@@ -7959,13 +7959,13 @@
           "pos": 11,
           "team": "Coutada",
           "points": 14,
-          "played": 12,
+          "played": 13,
           "wins": 4,
           "draws": 2,
-          "losses": 6,
-          "gf": 11,
-          "ga": 23,
-          "gd": -12
+          "losses": 7,
+          "gf": 12,
+          "ga": 25,
+          "gd": -13
         },
         {
           "pos": 12,
@@ -8464,6 +8464,18 @@
         },
         {
           "pos": 5,
+          "team": "Sanjoanense",
+          "points": 22,
+          "played": 12,
+          "wins": 6,
+          "draws": 4,
+          "losses": 2,
+          "gf": 29,
+          "ga": 17,
+          "gd": 12
+        },
+        {
+          "pos": 6,
           "team": "Camarate",
           "points": 22,
           "played": 12,
@@ -8473,18 +8485,6 @@
           "gf": 23,
           "ga": 19,
           "gd": 4
-        },
-        {
-          "pos": 6,
-          "team": "Sanjoanense",
-          "points": 21,
-          "played": 11,
-          "wins": 6,
-          "draws": 3,
-          "losses": 2,
-          "gf": 26,
-          "ga": 14,
-          "gd": 12
         },
         {
           "pos": 7,
@@ -8561,13 +8561,13 @@
         {
           "pos": 13,
           "team": "Sacavenense \"B\"",
-          "points": 3,
-          "played": 11,
+          "points": 4,
+          "played": 12,
           "wins": 1,
-          "draws": 0,
+          "draws": 1,
           "losses": 10,
-          "gf": 10,
-          "ga": 31,
+          "gf": 13,
+          "ga": 34,
           "gd": -21
         },
         {
