@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T20:42:53.778Z",
+  "updatedAt": "2026-12-23T01:04:38.392Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -40,14 +40,14 @@
         {
           "pos": 3,
           "team": "Sporting Cp, Sad",
-          "points": 30,
-          "played": 14,
-          "wins": 9,
+          "points": 33,
+          "played": 15,
+          "wins": 10,
           "draws": 3,
           "losses": 2,
-          "gf": 31,
-          "ga": 15,
-          "gd": 16
+          "gf": 34,
+          "ga": 16,
+          "gd": 18
         },
         {
           "pos": 4,
@@ -74,7 +74,19 @@
           "gd": 1
         },
         {
-          "pos": 6,
+          "pos": 5,
+          "team": "Sc Braga Sad",
+          "points": 24,
+          "played": 15,
+          "wins": 7,
+          "draws": 3,
+          "losses": 5,
+          "gf": 22,
+          "ga": 19,
+          "gd": 3
+        },
+        {
+          "pos": 7,
           "team": "Fc Arouca, Sduq",
           "points": 23,
           "played": 15,
@@ -86,28 +98,16 @@
           "gd": 4
         },
         {
-          "pos": 7,
+          "pos": 8,
           "team": "Académico Viseu Fc, Futebol Sad",
           "points": 21,
-          "played": 14,
+          "played": 15,
           "wins": 6,
           "draws": 3,
-          "losses": 5,
-          "gf": 18,
-          "ga": 19,
-          "gd": -1
-        },
-        {
-          "pos": 7,
-          "team": "Sc Braga Sad",
-          "points": 21,
-          "played": 14,
-          "wins": 6,
-          "draws": 3,
-          "losses": 5,
-          "gf": 19,
-          "ga": 17,
-          "gd": 2
+          "losses": 6,
+          "gf": 20,
+          "ga": 22,
+          "gd": -2
         },
         {
           "pos": 9,
@@ -221,13 +221,13 @@
           "pos": 18,
           "team": "Estoril Praia, Sad",
           "points": 6,
-          "played": 13,
+          "played": 14,
           "wins": 1,
           "draws": 3,
-          "losses": 9,
-          "gf": 8,
-          "ga": 23,
-          "gd": -15
+          "losses": 10,
+          "gf": 9,
+          "ga": 26,
+          "gd": -17
         }
       ]
     },
@@ -252,7 +252,19 @@
           "gd": 12
         },
         {
-          "pos": 2,
+          "pos": 1,
+          "team": "Sporting Cp, Sad",
+          "points": 29,
+          "played": 15,
+          "wins": 9,
+          "draws": 2,
+          "losses": 4,
+          "gf": 25,
+          "ga": 17,
+          "gd": 8
+        },
+        {
+          "pos": 3,
           "team": "Sl Benfica, Sad",
           "points": 28,
           "played": 14,
@@ -262,18 +274,6 @@
           "gf": 21,
           "ga": 12,
           "gd": 9
-        },
-        {
-          "pos": 3,
-          "team": "Sporting Cp, Sad",
-          "points": 26,
-          "played": 14,
-          "wins": 8,
-          "draws": 2,
-          "losses": 4,
-          "gf": 23,
-          "ga": 16,
-          "gd": 7
         },
         {
           "pos": 4,
@@ -435,13 +435,13 @@
           "pos": 16,
           "team": "F.C. Porto - Sad",
           "points": 12,
-          "played": 13,
+          "played": 14,
           "wins": 3,
           "draws": 3,
-          "losses": 7,
-          "gf": 14,
-          "ga": 24,
-          "gd": -10
+          "losses": 8,
+          "gf": 15,
+          "ga": 26,
+          "gd": -11
         },
         {
           "pos": 18,
@@ -3770,14 +3770,14 @@
         {
           "pos": 2,
           "team": "Adrc Terras Bouro",
-          "points": 18,
-          "played": 8,
-          "wins": 5,
+          "points": 21,
+          "played": 9,
+          "wins": 6,
           "draws": 3,
           "losses": 0,
-          "gf": 20,
+          "gf": 22,
           "ga": 3,
-          "gd": 17
+          "gd": 19
         },
         {
           "pos": 3,
@@ -3879,13 +3879,13 @@
           "pos": 11,
           "team": "Crdc Rendufe Fut.",
           "points": 6,
-          "played": 8,
+          "played": 9,
           "wins": 2,
           "draws": 0,
-          "losses": 6,
+          "losses": 7,
           "gf": 13,
-          "ga": 20,
-          "gd": -7
+          "ga": 22,
+          "gd": -9
         },
         {
           "pos": 12,
