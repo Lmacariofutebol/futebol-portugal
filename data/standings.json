@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:43:23.165Z",
+  "updatedAt": "2026-12-24T01:11:54.168Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -243,13 +243,25 @@
           "pos": 1,
           "team": "Lusitânia Lourosa Fc",
           "points": 29,
-          "played": 14,
+          "played": 15,
           "wins": 8,
           "draws": 5,
-          "losses": 1,
+          "losses": 2,
           "gf": 25,
-          "ga": 13,
-          "gd": 12
+          "ga": 14,
+          "gd": 11
+        },
+        {
+          "pos": 1,
+          "team": "Sl Benfica, Sad",
+          "points": 29,
+          "played": 15,
+          "wins": 8,
+          "draws": 5,
+          "losses": 2,
+          "gf": 23,
+          "ga": 14,
+          "gd": 9
         },
         {
           "pos": 1,
@@ -262,18 +274,6 @@
           "gf": 25,
           "ga": 17,
           "gd": 8
-        },
-        {
-          "pos": 3,
-          "team": "Sl Benfica, Sad",
-          "points": 28,
-          "played": 14,
-          "wins": 8,
-          "draws": 4,
-          "losses": 2,
-          "gf": 21,
-          "ga": 12,
-          "gd": 9
         },
         {
           "pos": 4,
@@ -302,17 +302,29 @@
         {
           "pos": 6,
           "team": "Cd Tondela, Sad",
-          "points": 21,
-          "played": 14,
+          "points": 22,
+          "played": 15,
           "wins": 6,
-          "draws": 3,
+          "draws": 4,
           "losses": 5,
-          "gf": 17,
-          "ga": 17,
+          "gf": 19,
+          "ga": 19,
           "gd": 0
         },
         {
           "pos": 6,
+          "team": "Portimonense Futebol Sad",
+          "points": 22,
+          "played": 15,
+          "wins": 6,
+          "draws": 4,
+          "losses": 5,
+          "gf": 10,
+          "ga": 12,
+          "gd": -2
+        },
+        {
+          "pos": 8,
           "team": "Sc Farense Sad",
           "points": 21,
           "played": 15,
@@ -324,7 +336,7 @@
           "gd": 0
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Avs - Futebol Sad",
           "points": 19,
           "played": 15,
@@ -336,7 +348,7 @@
           "gd": 0
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Fc Vizela, Sad",
           "points": 19,
           "played": 15,
@@ -348,7 +360,7 @@
           "gd": -1
         },
         {
-          "pos": 8,
+          "pos": 9,
           "team": "Leixões S.C. - Sad",
           "points": 19,
           "played": 15,
@@ -360,19 +372,7 @@
           "gd": -2
         },
         {
-          "pos": 8,
-          "team": "Portimonense Futebol Sad",
-          "points": 19,
-          "played": 14,
-          "wins": 5,
-          "draws": 4,
-          "losses": 5,
-          "gf": 9,
-          "ga": 12,
-          "gd": -3
-        },
-        {
-          "pos": 8,
+          "pos": 9,
           "team": "Ud Leiria, Sad",
           "points": 19,
           "played": 14,
