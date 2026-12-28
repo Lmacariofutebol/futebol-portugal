@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:27:58.426Z",
+  "updatedAt": "2026-12-28T00:38:18.244Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -279,13 +279,13 @@
           "pos": 4,
           "team": "Académica Coimbra/Oaf Sduq",
           "points": 25,
-          "played": 15,
+          "played": 16,
           "wins": 7,
           "draws": 4,
-          "losses": 4,
-          "gf": 22,
-          "ga": 17,
-          "gd": 5
+          "losses": 5,
+          "gf": 23,
+          "ga": 19,
+          "gd": 4
         },
         {
           "pos": 4,
@@ -301,6 +301,18 @@
         },
         {
           "pos": 6,
+          "team": "Portimonense Futebol Sad",
+          "points": 23,
+          "played": 16,
+          "wins": 6,
+          "draws": 5,
+          "losses": 5,
+          "gf": 11,
+          "ga": 13,
+          "gd": -2
+        },
+        {
+          "pos": 7,
           "team": "Cd Tondela, Sad",
           "points": 22,
           "played": 15,
@@ -312,27 +324,15 @@
           "gd": 0
         },
         {
-          "pos": 6,
-          "team": "Portimonense Futebol Sad",
+          "pos": 7,
+          "team": "Sc Farense Sad",
           "points": 22,
-          "played": 15,
+          "played": 16,
           "wins": 6,
           "draws": 4,
-          "losses": 5,
-          "gf": 10,
-          "ga": 12,
-          "gd": -2
-        },
-        {
-          "pos": 8,
-          "team": "Sc Farense Sad",
-          "points": 21,
-          "played": 15,
-          "wins": 6,
-          "draws": 3,
           "losses": 6,
-          "gf": 19,
-          "ga": 19,
+          "gf": 20,
+          "ga": 20,
           "gd": 0
         },
         {
@@ -397,6 +397,18 @@
         },
         {
           "pos": 14,
+          "team": "F.C. Felgueiras - Sad",
+          "points": 15,
+          "played": 15,
+          "wins": 2,
+          "draws": 9,
+          "losses": 4,
+          "gf": 19,
+          "ga": 21,
+          "gd": -2
+        },
+        {
+          "pos": 14,
           "team": "F.C. Porto - Sad",
           "points": 15,
           "played": 15,
@@ -420,7 +432,7 @@
           "gd": -11
         },
         {
-          "pos": 16,
+          "pos": 17,
           "team": "Amarante F.C.",
           "points": 14,
           "played": 15,
@@ -430,18 +442,6 @@
           "gf": 14,
           "ga": 19,
           "gd": -5
-        },
-        {
-          "pos": 17,
-          "team": "F.C. Felgueiras - Sad",
-          "points": 12,
-          "played": 14,
-          "wins": 1,
-          "draws": 9,
-          "losses": 4,
-          "gf": 17,
-          "ga": 20,
-          "gd": -3
         },
         {
           "pos": 18,
@@ -13338,13 +13338,13 @@
           "pos": 4,
           "team": "Adc Correlhã",
           "points": 30,
-          "played": 13,
+          "played": 14,
           "wins": 10,
           "draws": 0,
-          "losses": 3,
-          "gf": 36,
-          "ga": 22,
-          "gd": 14
+          "losses": 4,
+          "gf": 38,
+          "ga": 25,
+          "gd": 13
         },
         {
           "pos": 5,
@@ -13360,6 +13360,30 @@
         },
         {
           "pos": 6,
+          "team": "Ad Fachense",
+          "points": 22,
+          "played": 14,
+          "wins": 6,
+          "draws": 4,
+          "losses": 4,
+          "gf": 28,
+          "ga": 18,
+          "gd": 10
+        },
+        {
+          "pos": 7,
+          "team": "Desp. Monção",
+          "points": 21,
+          "played": 14,
+          "wins": 6,
+          "draws": 3,
+          "losses": 5,
+          "gf": 27,
+          "ga": 21,
+          "gd": 6
+        },
+        {
+          "pos": 8,
           "team": "Gd Castelense",
           "points": 19,
           "played": 14,
@@ -13369,30 +13393,6 @@
           "gf": 26,
           "ga": 31,
           "gd": -5
-        },
-        {
-          "pos": 7,
-          "team": "Ad Fachense",
-          "points": 19,
-          "played": 13,
-          "wins": 5,
-          "draws": 4,
-          "losses": 4,
-          "gf": 26,
-          "ga": 17,
-          "gd": 9
-        },
-        {
-          "pos": 8,
-          "team": "Desp. Monção",
-          "points": 18,
-          "played": 13,
-          "wins": 5,
-          "draws": 3,
-          "losses": 5,
-          "gf": 24,
-          "ga": 19,
-          "gd": 5
         },
         {
           "pos": 9,
@@ -13420,27 +13420,39 @@
         },
         {
           "pos": 11,
-          "team": "Sc Melgacense",
+          "team": "Ad Chafé",
           "points": 13,
-          "played": 13,
+          "played": 14,
           "wins": 3,
           "draws": 4,
-          "losses": 6,
-          "gf": 16,
-          "ga": 29,
-          "gd": -13
+          "losses": 7,
+          "gf": 22,
+          "ga": 32,
+          "gd": -10
         },
         {
           "pos": 12,
+          "team": "Sc Melgacense",
+          "points": 13,
+          "played": 14,
+          "wins": 3,
+          "draws": 4,
+          "losses": 7,
+          "gf": 18,
+          "ga": 32,
+          "gd": -14
+        },
+        {
+          "pos": 13,
           "team": "Acr Arcozelo",
           "points": 13,
-          "played": 13,
+          "played": 14,
           "wins": 4,
           "draws": 1,
-          "losses": 8,
-          "gf": 23,
-          "ga": 32,
-          "gd": -9
+          "losses": 9,
+          "gf": 24,
+          "ga": 34,
+          "gd": -10
         },
         {
           "pos": 13,
@@ -13455,40 +13467,28 @@
           "gd": -16
         },
         {
-          "pos": 14,
-          "team": "Ad Chafé",
-          "points": 10,
-          "played": 13,
-          "wins": 2,
-          "draws": 4,
-          "losses": 7,
-          "gf": 19,
-          "ga": 30,
-          "gd": -11
-        },
-        {
-          "pos": 14,
+          "pos": 13,
           "team": "Su Cardielense",
-          "points": 10,
-          "played": 13,
-          "wins": 3,
+          "points": 13,
+          "played": 14,
+          "wins": 4,
           "draws": 1,
           "losses": 9,
-          "gf": 14,
-          "ga": 32,
-          "gd": -18
+          "gf": 16,
+          "ga": 33,
+          "gd": -17
         },
         {
           "pos": 16,
           "team": "Ud Lanheses",
           "points": 8,
-          "played": 13,
+          "played": 14,
           "wins": 2,
           "draws": 2,
-          "losses": 9,
-          "gf": 16,
-          "ga": 36,
-          "gd": -20
+          "losses": 10,
+          "gf": 17,
+          "ga": 38,
+          "gd": -21
         }
       ]
     },
@@ -13786,6 +13786,18 @@
         },
         {
           "pos": 6,
+          "team": "Adr Tarouquense",
+          "points": 18,
+          "played": 14,
+          "wins": 5,
+          "draws": 3,
+          "losses": 6,
+          "gf": 30,
+          "ga": 29,
+          "gd": 1
+        },
+        {
+          "pos": 7,
           "team": "Sc Paivense",
           "points": 17,
           "played": 14,
@@ -13797,27 +13809,15 @@
           "gd": 3
         },
         {
-          "pos": 7,
-          "team": "Adr Tarouquense",
-          "points": 17,
-          "played": 13,
-          "wins": 5,
-          "draws": 2,
-          "losses": 6,
-          "gf": 27,
-          "ga": 26,
-          "gd": 1
-        },
-        {
           "pos": 8,
           "team": "Ad Piães",
-          "points": 16,
-          "played": 13,
+          "points": 17,
+          "played": 14,
           "wins": 4,
-          "draws": 4,
+          "draws": 5,
           "losses": 5,
-          "gf": 14,
-          "ga": 20,
+          "gf": 17,
+          "ga": 23,
           "gd": -6
         },
         {
