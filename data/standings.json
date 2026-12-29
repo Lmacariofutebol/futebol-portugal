@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:58:48.311Z",
+  "updatedAt": "2026-12-29T23:09:34.344Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -122,7 +122,19 @@
           "gd": 0
         },
         {
-          "pos": 10,
+          "pos": 9,
+          "team": "Fc Famalicão Sad",
+          "points": 18,
+          "played": 16,
+          "wins": 4,
+          "draws": 6,
+          "losses": 6,
+          "gf": 25,
+          "ga": 27,
+          "gd": -2
+        },
+        {
+          "pos": 11,
           "team": "Cd Nacional, Sad",
           "points": 17,
           "played": 16,
@@ -132,18 +144,6 @@
           "gf": 16,
           "ga": 28,
           "gd": -12
-        },
-        {
-          "pos": 10,
-          "team": "Fc Famalicão Sad",
-          "points": 17,
-          "played": 15,
-          "wins": 4,
-          "draws": 5,
-          "losses": 6,
-          "gf": 23,
-          "ga": 25,
-          "gd": -2
         },
         {
           "pos": 12,
@@ -183,6 +183,18 @@
         },
         {
           "pos": 15,
+          "team": "Casa Pia Atlético Clube, Futebol Sduq, Lda",
+          "points": 12,
+          "played": 16,
+          "wins": 2,
+          "draws": 6,
+          "losses": 8,
+          "gf": 12,
+          "ga": 27,
+          "gd": -15
+        },
+        {
+          "pos": 15,
           "team": "Rio Ave F.C. - Sad",
           "points": 12,
           "played": 15,
@@ -192,18 +204,6 @@
           "gf": 15,
           "ga": 32,
           "gd": -17
-        },
-        {
-          "pos": 16,
-          "team": "Casa Pia Atlético Clube, Futebol Sduq, Lda",
-          "points": 11,
-          "played": 15,
-          "wins": 2,
-          "draws": 5,
-          "losses": 8,
-          "gf": 10,
-          "ga": 25,
-          "gd": -15
         },
         {
           "pos": 17,
@@ -277,6 +277,18 @@
         },
         {
           "pos": 4,
+          "team": "F.C. Penafiel - Sad",
+          "points": 26,
+          "played": 16,
+          "wins": 7,
+          "draws": 5,
+          "losses": 4,
+          "gf": 28,
+          "ga": 18,
+          "gd": 10
+        },
+        {
+          "pos": 5,
           "team": "Académica Coimbra/Oaf Sduq",
           "points": 25,
           "played": 16,
@@ -286,18 +298,6 @@
           "gf": 23,
           "ga": 19,
           "gd": 4
-        },
-        {
-          "pos": 4,
-          "team": "F.C. Penafiel - Sad",
-          "points": 25,
-          "played": 15,
-          "wins": 7,
-          "draws": 4,
-          "losses": 4,
-          "gf": 27,
-          "ga": 17,
-          "gd": 10
         },
         {
           "pos": 6,
@@ -397,6 +397,18 @@
         },
         {
           "pos": 14,
+          "team": "Amarante F.C.",
+          "points": 15,
+          "played": 16,
+          "wins": 3,
+          "draws": 6,
+          "losses": 7,
+          "gf": 15,
+          "ga": 20,
+          "gd": -5
+        },
+        {
+          "pos": 14,
           "team": "F.C. Felgueiras - Sad",
           "points": 15,
           "played": 15,
@@ -430,18 +442,6 @@
           "gf": 18,
           "ga": 29,
           "gd": -11
-        },
-        {
-          "pos": 17,
-          "team": "Amarante F.C.",
-          "points": 14,
-          "played": 15,
-          "wins": 3,
-          "draws": 5,
-          "losses": 7,
-          "gf": 14,
-          "ga": 19,
-          "gd": -5
         },
         {
           "pos": 18,
