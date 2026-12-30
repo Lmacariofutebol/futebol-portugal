@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:09:34.344Z",
+  "updatedAt": "2026-12-30T05:07:12.248Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -28,26 +28,26 @@
         {
           "pos": 2,
           "team": "Sl Benfica, Sad",
-          "points": 40,
-          "played": 15,
-          "wins": 13,
+          "points": 43,
+          "played": 16,
+          "wins": 14,
           "draws": 1,
           "losses": 1,
-          "gf": 46,
-          "ga": 14,
-          "gd": 32
+          "gf": 49,
+          "ga": 15,
+          "gd": 34
         },
         {
           "pos": 3,
           "team": "Sporting Cp, Sad",
           "points": 33,
-          "played": 15,
+          "played": 16,
           "wins": 10,
           "draws": 3,
-          "losses": 2,
-          "gf": 34,
-          "ga": 16,
-          "gd": 18
+          "losses": 3,
+          "gf": 35,
+          "ga": 19,
+          "gd": 16
         },
         {
           "pos": 4,
