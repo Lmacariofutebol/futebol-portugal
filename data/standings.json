@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T05:07:12.248Z",
+  "updatedAt": "2026-12-30T13:44:25.102Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -2731,6 +2731,18 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Ad Argoncilhe",
+          "points": 31,
+          "played": 14,
+          "wins": 9,
+          "draws": 4,
+          "losses": 1,
+          "gf": 29,
+          "ga": 11,
+          "gd": 18
+        },
+        {
+          "pos": 2,
           "team": "Fiães Sc",
           "points": 30,
           "played": 15,
@@ -2742,31 +2754,7 @@
           "gd": 15
         },
         {
-          "pos": 2,
-          "team": "Adc Lobão",
-          "points": 28,
-          "played": 14,
-          "wins": 8,
-          "draws": 4,
-          "losses": 2,
-          "gf": 28,
-          "ga": 19,
-          "gd": 9
-        },
-        {
           "pos": 3,
-          "team": "Ad Argoncilhe",
-          "points": 28,
-          "played": 14,
-          "wins": 8,
-          "draws": 4,
-          "losses": 2,
-          "gf": 26,
-          "ga": 12,
-          "gd": 14
-        },
-        {
-          "pos": 4,
           "team": "Recreio Desp. Águeda",
           "points": 25,
           "played": 14,
@@ -2776,6 +2764,18 @@
           "gf": 23,
           "ga": 14,
           "gd": 9
+        },
+        {
+          "pos": 4,
+          "team": "Adc Lobão",
+          "points": 25,
+          "played": 14,
+          "wins": 7,
+          "draws": 4,
+          "losses": 3,
+          "gf": 27,
+          "ga": 22,
+          "gd": 5
         },
         {
           "pos": 5,
