@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:04:38.529Z",
+  "updatedAt": "2026-12-31T05:11:12.243Z",
   "timezone": "Europe/Lisbon",
   "source": "Centro de Resultados FPF",
   "competitionCount": 85,
@@ -112,17 +112,17 @@
         {
           "pos": 9,
           "team": "Alverca Sad",
-          "points": 18,
-          "played": 15,
+          "points": 19,
+          "played": 16,
           "wins": 5,
-          "draws": 3,
+          "draws": 4,
           "losses": 7,
-          "gf": 21,
-          "ga": 21,
+          "gf": 22,
+          "ga": 22,
           "gd": 0
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Fc Famalicão Sad",
           "points": 18,
           "played": 16,
@@ -220,13 +220,13 @@
         {
           "pos": 18,
           "team": "Estoril Praia, Sad",
-          "points": 6,
-          "played": 14,
+          "points": 7,
+          "played": 15,
           "wins": 1,
-          "draws": 3,
+          "draws": 4,
           "losses": 10,
-          "gf": 9,
-          "ga": 26,
+          "gf": 10,
+          "ga": 27,
           "gd": -17
         }
       ]
@@ -241,39 +241,39 @@
       "standings": [
         {
           "pos": 1,
+          "team": "Sporting Cp, Sad",
+          "points": 32,
+          "played": 16,
+          "wins": 10,
+          "draws": 2,
+          "losses": 4,
+          "gf": 27,
+          "ga": 17,
+          "gd": 10
+        },
+        {
+          "pos": 2,
           "team": "Lusitânia Lourosa Fc",
-          "points": 29,
-          "played": 15,
+          "points": 30,
+          "played": 16,
           "wins": 8,
-          "draws": 5,
+          "draws": 6,
           "losses": 2,
-          "gf": 25,
-          "ga": 14,
+          "gf": 28,
+          "ga": 17,
           "gd": 11
         },
         {
-          "pos": 1,
+          "pos": 3,
           "team": "Sl Benfica, Sad",
           "points": 29,
-          "played": 15,
+          "played": 16,
           "wins": 8,
           "draws": 5,
-          "losses": 2,
+          "losses": 3,
           "gf": 23,
-          "ga": 14,
-          "gd": 9
-        },
-        {
-          "pos": 1,
-          "team": "Sporting Cp, Sad",
-          "points": 29,
-          "played": 15,
-          "wins": 9,
-          "draws": 2,
-          "losses": 4,
-          "gf": 25,
-          "ga": 17,
-          "gd": 8
+          "ga": 16,
+          "gd": 7
         },
         {
           "pos": 4,
@@ -300,7 +300,19 @@
           "gd": 4
         },
         {
-          "pos": 6,
+          "pos": 5,
+          "team": "Cd Tondela, Sad",
+          "points": 25,
+          "played": 16,
+          "wins": 7,
+          "draws": 4,
+          "losses": 5,
+          "gf": 22,
+          "ga": 21,
+          "gd": 1
+        },
+        {
+          "pos": 7,
           "team": "Portimonense Futebol Sad",
           "points": 23,
           "played": 16,
@@ -312,19 +324,7 @@
           "gd": -2
         },
         {
-          "pos": 7,
-          "team": "Cd Tondela, Sad",
-          "points": 22,
-          "played": 15,
-          "wins": 6,
-          "draws": 4,
-          "losses": 5,
-          "gf": 19,
-          "ga": 19,
-          "gd": 0
-        },
-        {
-          "pos": 7,
+          "pos": 8,
           "team": "Sc Farense Sad",
           "points": 22,
           "played": 16,
@@ -337,6 +337,18 @@
         },
         {
           "pos": 9,
+          "team": "Ud Leiria, Sad",
+          "points": 20,
+          "played": 15,
+          "wins": 5,
+          "draws": 5,
+          "losses": 5,
+          "gf": 22,
+          "ga": 22,
+          "gd": 0
+        },
+        {
+          "pos": 10,
           "team": "Avs - Futebol Sad",
           "points": 19,
           "played": 16,
@@ -348,7 +360,7 @@
           "gd": -1
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Fc Vizela, Sad",
           "points": 19,
           "played": 15,
@@ -360,7 +372,7 @@
           "gd": -1
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Leixões S.C. - Sad",
           "points": 19,
           "played": 15,
@@ -372,7 +384,7 @@
           "gd": -2
         },
         {
-          "pos": 9,
+          "pos": 10,
           "team": "Scu Torreense, Sad",
           "points": 19,
           "played": 15,
@@ -381,18 +393,6 @@
           "losses": 4,
           "gf": 17,
           "ga": 17,
-          "gd": 0
-        },
-        {
-          "pos": 9,
-          "team": "Ud Leiria, Sad",
-          "points": 19,
-          "played": 14,
-          "wins": 5,
-          "draws": 4,
-          "losses": 5,
-          "gf": 19,
-          "ga": 19,
           "gd": 0
         },
         {
@@ -447,13 +447,13 @@
           "pos": 18,
           "team": "Cd Feirense, Sad",
           "points": 11,
-          "played": 15,
+          "played": 16,
           "wins": 2,
           "draws": 5,
-          "losses": 8,
-          "gf": 8,
-          "ga": 16,
-          "gd": -8
+          "losses": 9,
+          "gf": 10,
+          "ga": 19,
+          "gd": -9
         }
       ]
     },
